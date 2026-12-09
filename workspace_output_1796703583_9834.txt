@@ -1,0 +1,8 @@
+trading.html: href="styles.css" 
+bank.html: href="styles.css" 
+mining.html: href="styles.css" 
+login.html: href="styles.css" 
+account.html: href="styles.css" 
+regulatory.html: href="styles.css" 
+assistant.html: href="styles.css" 
+payment.html: 

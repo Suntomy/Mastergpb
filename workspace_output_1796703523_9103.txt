@@ -1,0 +1,30 @@
+1058:.modal {
+1059-  display: none;
+1060-  position: fixed;
+1061-  inset: 0;
+1062-  z-index: 2000;
+1063-  background: rgba(2, 6, 12, 0.82);
+1064-  backdrop-filter: blur(8px);
+1065-  padding: 24px;
+1066-  overflow-y: auto;
+1067-}
+1068:.modal.active { display: grid; place-items: center; }
+1069:.modal-content {
+1070-  position: relative;
+1071-  width: 100%;
+1072-  max-width: 460px;
+1073-  background: linear-gradient(170deg, #0d1c33, #071021);
+1074-  border: 1px solid var(--line);
+1075-  border-radius: var(--r-lg);
+1076-  box-shadow: var(--sh-lg);
+1077-  padding: 34px 32px 30px;
+1078-  animation: modalIn var(--slow);
+1079-}
+1080:.modal-content--wide { max-width: 620px; }
+1081-@keyframes modalIn {
+1082-  from { opacity: 0; transform: translateY(14px) scale(0.985); }
+1083-  to { opacity: 1; transform: none; }
+1084-}
+1085:.modal-content h2 {
+1086-  font-size: 1.4rem;
+1087-  margin-bottom: 6px;

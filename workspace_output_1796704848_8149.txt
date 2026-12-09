@@ -1,0 +1,41 @@
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">GP</div>
+
+    <div>
+      <h2>GLOBAL PILGRIM BANK PLC</h2>
+      <small>Universal Account & Payment Gateway</small>
+      <div id="sessionStatus">Checking account session...</div>
+    </div>
+
+    <div class="header-right">
+      <button id="logout" class="action danger">
+        Logout
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav id="navigation">
+  <button class="active" data-page="dashboard">Dashboard</button>
+  <button data-page="providers">Providers</button>
+  <button data-page="deposit">Deposit</button>
+  <button data-page="transactions">Transactions</button>
+  <button data-page="settings">Settings</button>
+</nav>
+
+<main class="container">
+
+<!-- GLOBAL ALERT SYSTEM -->
+
+<div id="message" role="alert"></div>
+
+<!-- SESSION EXPIRED -->
+
+<section id="expiredSession" class="session-expired">
+
+  <h3>Your session has expired</h3>
+
+  <p>

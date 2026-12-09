@@ -1,0 +1,20 @@
+=== BROWSER STATE ===
+URL: http://localhost:8080/payments-console.html
+Title: Global Pilgrim Pay — Merchant Console
+Result: Text from #sec-ledger: This section failed to render.
+list is not defined
+
+Interactive elements (18):
+  [0] button "Test"
+  [1] button "Live"
+  [2] a "Overview" -> #ov
+  [3] a "Ledger" -> #ledger
+  [4] a "Collections" -> #collect
+  [5] a "Disbursements" -> #disburse
+  [6] a "API keys" -> #keys
+  [7] a "Webhooks" -> #webhooks
+  [8] a "API reference" -> #api
+  [9] a "KYC & KYB" -> #kyc
+  [10] a "Balance control" -> #admin
+  [11] a "Alarms & voice" -> #alarms
+  [12] a "Payment slips" -> #slips

@@ -1,0 +1,10 @@
+https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT             451 {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. E
+https://api.coinbase.com/v2/prices/BTC-USD/spot                        200 {"data":{"amount":"47218.825","base":"BTC","currency":"USD"}}
+https://api.kraken.com/0/public/Ticker?pair=XBTUSD                     200 {"error":[],"result":{"XXBTZUSD":{"a":["47214.90000","1","1.000"],"b":["47214.80000","2","
+https://api.exchangerate.host/latest?base=USD                          301 <html>
+<head><title>301 Moved Permanently</title></head>
+<body>
+<center><h1>301 Moved P
+https://open.er-api.com/v6/latest/USD                                  200 {"result":"success","provider":"https://www.exchangerate-api.com","documentation":"https:/

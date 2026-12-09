@@ -1,0 +1,12 @@
+410:.navbar {
+421:.navbar.scrolled {
+466:.nav-menu { display: flex; align-items: center; gap: 4px; }
+467:.nav-menu a {
+476:.nav-menu a::after {
+486:.nav-menu a:hover { color: var(--ink); background: rgba(255, 255, 255, 0.035); }
+487:.nav-menu a:hover::after,
+488:.nav-menu a.active::after { transform: scaleX(1); }
+489:.nav-menu a.active { color: var(--gold-300); }
+1252:  .nav-menu { display: none; }
+1253:  .nav-menu.open {
+1306:  body::before, .navbar, .ticker, .footer, .hero-visual, .message { display: none !important; }

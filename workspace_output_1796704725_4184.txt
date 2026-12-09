@@ -1,0 +1,3 @@
+Result: Screenshot saved to /workspace/.screenshots/ledger.png
+Screenshot: /workspace/.screenshots/step_145.png
+Use see-image to view: /workspace/.screenshots/step_145.png

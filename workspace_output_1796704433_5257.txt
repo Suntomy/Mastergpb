@@ -1,0 +1,22 @@
+api/auth/session
+api/customer/accounts
+api/customer/dashboard
+api/customer/deposit-intents
+api/customer/transactions
+api/health
+---
+354:    authenticated GPB server.
+359:<!-- PROVIDERS -->
+403:    <label>GPB Customer Account Number</label>
+472:    <label>GPB Backend API URL</label>
+508:    the GPB account interface.
+516:// GPB CONFIGURATION
+519:const GPB = {
+524:    {id:"opay",name:"OPay",account:"9030277275"},
+525:    {id:"palmpay",name:"PalmPay",account:"9030277275"},
+526:    {id:"moniepoint",name:"Moniepoint",account:"9030277275"},
+527:    {id:"minipay",name:"MiniPay",account:"9030277275"}
+575:      "Connect the GPB login system to configure the reauthentication address",
+587:    expireSession("Please login to access your GPB account");
+711:  GPB.providers.forEach(provider=>{
+812:    notify("Enter a valid GPB account number","error");

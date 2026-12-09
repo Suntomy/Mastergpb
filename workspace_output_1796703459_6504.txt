@@ -1,0 +1,2 @@
+Title: Global Pilgrim Trader — Multi-Asset Trading Terminal
+Title: INSTRUMENT SIDE LOTS ENTRY MARK P&L MODE EUR/USD BUY 0.10 1.07640 1.07640 +$0.00 MANUAL

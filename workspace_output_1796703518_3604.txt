@@ -1,0 +1,4 @@
+451:.modal-content h3 {
+455:.modal-content form { margin-top: 4px; }
+456:.modal-actions {
+461:.modal-actions button { flex: 1; }

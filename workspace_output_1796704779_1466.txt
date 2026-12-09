@@ -1,0 +1,11 @@
+  async function verifyChain() {
+    let prev = 'GENESIS';
+    for (let i = 0; i < S.entries.length; i++) {
+      const e = S.entries[i];
+      const expect = await sha256hex(prev + '|' + canonical(e));
+      if (e.prev !== prev) return { ok: false, at: e.seq, why: 'Previous-hash pointer mismatch' };
+      if (e.hash !== expect) return { ok: false, at: e.seq, why: 'Contents do not match stored hash — entry was edited' };
+      prev = e.hash;
+    }
+    return { ok: true, count: list.length };
+  }

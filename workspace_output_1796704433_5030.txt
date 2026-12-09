@@ -1,0 +1,116 @@
+total 3644
+drwxr-xr-x 11 user user    4096 Dec  8 04:21 .
+drwxr-xr-x 20 root root    4096 Nov 20 19:51 ..
+drwxr-xr-x  4 user user    4096 Nov 20 03:29 .agent_hooks
+drwxr-xr-x 10 root root    4096 Dec  8 03:30 .browser_data
+drwxr-xr-x  3 root root    4096 Nov 20 19:49 .psiphon_data
+drwxr-xr-x  2 root root    4096 Dec  8 04:21 .screenshots
+-rw-r--r--  1 root root  383238 Dec  8 03:27 .trashed-1798966341-Screenshot_2026-12-04-09-51-43-536_com.openai.chatgpt.jpg
+-rw-r--r--  1 root root   17492 Dec  8 04:18 COMPONENTS.md
+-rw-r--r--  1 root root    7611 Dec  8 04:18 DEPLOYMENT.md
+-rw-r--r--  1 root root    7065 Dec  8 04:18 ENHANCEMENTS_SUMMARY.md
+-rw-r--r--  1 root root 2552565 Dec  8 03:27 Global_certifitcate.jpg
+-rw-r--r--  1 root root    5858 Dec  8 04:17 README.md
+-rw-r--r--  1 root root   24119 Dec  8 04:13 account.html
+-rw-r--r--  1 root root   12967 Dec  8 04:19 admin.css
+-rw-r--r--  1 root root   12484 Dec  8 04:13 admin.html
+-rw-r--r--  1 root root   19229 Dec  8 04:18 admin.js
+-rw-r--r--  1 root root   15778 Dec  8 04:04 app.js
+-rw-r--r--  1 root root   13881 Dec  8 04:13 assistant.html
+-rw-r--r--  1 root root   15142 Dec  8 03:52 auth.js
+-rw-r--r--  1 root root   23858 Dec  8 04:16 backend.js
+-rw-r--r--  1 root root    9697 Dec  8 04:13 bank.html
+-rw-r--r--  1 root root    5823 Dec  8 03:41 console.ninja.js
+drwxr-xr-x  2 root root    4096 Dec  8 04:20 dist
+-rw-r--r--  1 root root   38445 Dec  8 04:17 frontend.js
+-rw-r--r--  1 root root   52533 Dec  8 03:56 global-pilgrim-build.zip
+-rw-r--r--  1 root root    8715 Dec  8 03:37 guard.js
+-rw-r--r--  1 root root   22216 Dec  8 04:13 index.html
+-rw-r--r--  1 root root   13569 Dec  8 04:20 indexss.html
+-rw-r--r--  1 root root   10236 Dec  8 04:11 integration.js
+-rw-r--r--  1 root root   11208 Dec  8 04:13 login.html
+-rw-r--r--  1 root root    7268 Dec  8 04:13 mining.html
+drwxr-xr-x  2 root root   16384 Dec  8 04:33 outputs
+-rw-r--r--  1 root root   21201 Dec  8 04:13 payment.html
+-rw-r--r--  1 root root  175112 Dec  8 04:13 payment4.html
+drwxr-xr-x  2 root root    4096 Dec  8 03:55 publish
+drwxr-xr-x  3 root root    4096 Dec  8 03:51 ref
+-rw-r--r--  1 root root   11377 Dec  8 04:13 regulatory.html
+-rw-r--r--  1 root root   37205 Dec  8 04:07 styles.css
+drwxr-xr-x  2 root root    4096 Dec  8 04:33 summarized_conversations
+-rw-r--r--  1 root root   30799 Dec  8 04:20 test.html
+-rw-r--r--  1 root root    2516 Dec  8 04:19 todo.md
+-rw-r--r--  1 root root    9142 Dec  8 04:13 trading.html
+-rw-r--r--  1 root root   11904 Dec  8 04:11 wallet-backend.js
+-rw-r--r--  1 root root   19221 Dec  8 04:05 wallet-frontend.js
+-rw-r--r--  1 root root       0 Dec  8 04:05 workspace_output_1772124848_6561.txt
+-rw-r--r--  1 root root       0 Dec  8 04:05 workspace_output_1772126871_7477.txt
+-rw-r--r--  1 root root       0 Dec  8 04:05 workspace_output_1772126887_3056.txt
+---
+ 24119 account.html
+ 12484 admin.html
+ 13881 assistant.html
+  9697 bank.html
+ 22216 index.html
+ 13569 indexss.html
+ 11208 login.html
+  7268 mining.html
+ 21201 payment.html
+175112 payment4.html
+ 11377 regulatory.html
+ 30799 test.html
+  9142 trading.html
+ 19229 admin.js
+ 15778 app.js
+ 15142 auth.js
+ 23858 backend.js
+  5823 console.ninja.js
+ 38445 frontend.js
+  8715 guard.js
+ 10236 integration.js
+ 11904 wallet-backend.js
+ 19221 wallet-frontend.js
+ 12967 admin.css
+ 37205 styles.css
+580596 total
+---
+# Global Pilgrim Trader — Full Visual Redesign
+
+## Phase 0 — Audit
+- [x] Inventory every uploaded file
+- [x] Map the render dependency chain (frontend.js → #dashboard, admin.js → list containers)
+- [x] Confirm this is a different codebase from the completed Global Pilgrim build
+
+## Phase 1 — Design system
+- [x] Rewrite `styles.css` as a single premium design system (21 sections, full token set)
+- [x] Rewrite `admin.css` to extend the same tokens
+
+## Phase 2 — Public pages
+- [x] Rebuild `index.html` — hero, live ticker, trust bar, features, markets, CTA, footer, auth modals
+- [x] Replace `indexss.html` junk link farm with a clean branded portal directory
+- [x] Restyle `test.html` integration harness on the shared tokens
+- [x] Remove the fake VPN test card and the duplicate `wallet-frontend.js` include
+
+## Phase 3 — Application shell
+- [x] Rewrite `frontend.js` dashboard builders with `simBanner()`, `sidebar()`, admin/user dashboards
+- [x] Fix `updateDashboardStats()` to use `#statBalance` / `#statProfit` / `#statPositions`
+- [x] Rewrite `loadActiveTrades()` to render tables into `#positionsBody` / `#adminTradesBody`
+- [x] Add `setAppMode()` so the dashboard hides the marketing page cleanly
+- [x] Fix modal open/close to use `.modal.active` in both `frontend.js` and `admin.js`
+- [x] Rewrite `showMessage()` to use the `.message.show` toast component
+- [x] Export `getTradingData` / `getPaymentData` from `GPTBackend`
+- [x] Patch `admin.html` — fonts, nav toggle, badge, honest terminal lines
+- [x] Add missing `.payment-actions` styles to `admin.css`
+
+## Phase 4 — Integrity fixes in the data layer
+- [x] Remove `admin123` seeded backdoor from `backend.js`
+- [x] Remove profit-bias price simulation; make outcomes symmetric
+- [x] Remove the guaranteed reinvest loop
+- [x] Add explicit simulation labelling to wallet + trading ledgers
+- [x] Remove the fake VPN module from `wallet-backend.js`
+- [x] Rename the browser-generated "private key" to `demoPrivateKey` and document it
+- [x] Mark every gateway payload `simulated: true`
+- [x] Stop `makeRequest()` inventing a random balance
+- [x] Verify no fabricated "real profit" crediting remains
+
+## Phase 5 — Verify & ship

@@ -1,0 +1,8 @@
+211:.btn-ghost,
+227:.btn-danger {
+270:.btn-ghost {
+275:.btn-ghost:hover { color: var(--ink); border-color: var(--line); }
+334:.btn-danger { background: var(--down-dim); color: var(--down); border-color: rgba(255, 107, 107, 0.3); }
+336:.btn-sm { padding: 0.45rem 0.85rem; font-size: 0.78rem; }
+337:.btn-block { width: 100%; }
+1208:.badge {

@@ -1,0 +1,11 @@
+817:.dashboard {
+824:.dashboard.active { display: grid; }
+826:.dashboard-sidebar {
+839:.dashboard-sidebar .logo { padding: 0 8px 22px; border-bottom: 1px solid var(--line-soft); margin-bottom: 12px; }
+868:.dashboard-main {
+872:.dashboard-header {
+880:.dashboard-header h2 { font-size: 1.55rem; }
+881:.dashboard-header p { font-size: 0.86rem; color: var(--ink-3); margin-top: 4px; }
+882:.dashboard-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+884:.dashboard-stats {
+1267:  .dashboard { grid-template-columns: 1fr; }

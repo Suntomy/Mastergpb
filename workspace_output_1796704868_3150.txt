@@ -1,0 +1,11 @@
+202-        </a>
+203-
+204:        <a href="payment.html" class="portal-card">
+205-            <div class="pc-icon"><i class="fas fa-credit-card"></i></div>
+206-            <h3>Payments</h3>
+207-            <p>Payment collection interface. Provider integration is optional and disabled in this build.</p>
+208-            <div class="pc-go">Open payments <i class="fas fa-arrow-right"></i></div>
+209-        </a>
+210-
+211-        <a href="assistant.html" class="portal-card">
+212-            <div class="pc-icon"><i class="fas fa-comment-dots"></i></div>

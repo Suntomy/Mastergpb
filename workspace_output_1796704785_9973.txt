@@ -1,0 +1,14 @@
+  async function verifyChain(entries) {
+    const list = entries || S.entries;
+    let prev = 'GENESIS';
+    for (let i = 0; i < list.length; i++) {
+      const e = list[i];
+      const expect = await sha256hex(prev + '|' + canonical(e));
+=== BROWSER STATE ===
+URL: http://localhost:8080/payments-console.html
+Title: Global Pilgrim Pay — Merchant Console
+Result: Text from #sec-ledger: Immutable double-entry journal. Each entry stores the hash of the previous entry plus its own contents, so altering any historical line invalidates every hash after it.
+
+Chain verified
+— 4 entries · debits ₦5,025,150.00 = credits ₦5,025,150.00
+Chart of accounts

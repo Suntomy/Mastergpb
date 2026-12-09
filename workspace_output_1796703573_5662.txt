@@ -1,0 +1,15 @@
+                <div class="form-group">
+                    <label>Initial Balance</label>
+                    <input type="number" id="newUserBalance" value="0" min="0">
+                </div>
+                <div class="form-group">
+                    <label>Auto-generate Password</label>
+                    <input type="checkbox" id="autoGeneratePassword" checked>
+                </div>
+                <div class="form-group" id="passwordGroup" style="display: none;">
+                    <label>Password</label>
+                    <input type="password" id="newUserPassword">
+                </div>
+                <button type="submit" class="btn-submit">Create User</button>
+            </form>
+        </div>

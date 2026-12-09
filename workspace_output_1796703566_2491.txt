@@ -1,0 +1,2 @@
+styles.css:400:.checkbox-row {
+styles.css:407:.checkbox-row input { width: auto; margin-top: 3px; accent-color: var(--gold-500); }

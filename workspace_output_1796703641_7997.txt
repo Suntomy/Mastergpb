@@ -1,0 +1,6 @@
+index.html:20:  <div class="nav-container">
+index.html:34:    <div class="nav-buttons">
+indexss.html:133:    <div class="nav-inner">
+indexss.html:146:        <div class="nav-actions">
+test.html:134:        <div class="nav-inner">
+test.html:146:            <div class="nav-actions">

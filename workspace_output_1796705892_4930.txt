@@ -1,0 +1,33 @@
+# Global Pilgrim Pay — Payment-as-a-Service Console
+
+## Phase 0 — Reality check (user asked: "check if all this is there")
+- [x] Audit every component named in the brief
+- [x] Classify: free/open-source vs commercial vs not-a-real-product
+- [x] Classify: buildable static vs requires server + licence
+- [x] Classify: impossible or unlawful
+- [x] Publish `ARCHITECTURE_REALITY_CHECK.md`
+
+## Phase 1 — Design system extension
+- [x] `payments.css` on the existing navy/gold tokens
+
+## Phase 2 — Console build (`payments-console.html` + `payments.js`)
+- [x] Overview: settlement balance, volume, success rate, ledger integrity badge
+- [x] Double-entry ledger: derived balances, hash-chained entries, non-destructive tamper test
+- [x] Collections: virtual NUBANs, deposit intent, provider callback posts balanced entries
+- [x] Disbursements: name enquiry (CBN codes), single transfer, bulk CSV
+- [x] Webhooks: real HMAC-SHA512 via WebCrypto (verified 128-hex), delivery log
+- [x] API keys: test/live public+secret, generate/reveal/roll/revoke, KYC gate
+- [x] KYC/KYB onboarding with computed risk score
+- [x] Admin: credit/debit with maker-checker + contra entry (verified ₦5,000 credit)
+- [x] Alarms + voice on verified posted events only
+- [x] Payment slips: upload, capture, maker-checker queue (verified approval posts)
+- [x] Security telemetry: real session data, honest notice
+- [x] API reference section
+
+## Phase 3 — Integrate supplied `payment.html`
+- [x] Link console <-> customer payments page, add portal card
+
+## Phase 4 — Verify & ship
+- [x] `node --check` payments.js
+- [x] Browser-verify all 12 sections render, plus collection/transfer/settlement/adjustment/KYC/slip flows
+- [x] Build `dist/`, strip sandbox script, deploy

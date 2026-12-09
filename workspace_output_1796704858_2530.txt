@@ -1,0 +1,26 @@
+.header-right {
+  margin-left:auto;
+}
+
+nav {
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  background:white;
+  padding:12px;
+  border-bottom:1px solid #ddd;
+}
+
+}
+
+button.action {
+  background:var(--blue);
+  color:white;
+  padding:12px 17px;
+  border:0;
+  border-radius:7px;
+  cursor:pointer;
+  margin-top:12px;
+}
+
+button.secondary {

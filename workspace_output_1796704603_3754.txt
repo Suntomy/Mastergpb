@@ -1,0 +1,25 @@
+  [7] a "Webhooks" -> #webhooks
+  [8] a "API reference" -> #api
+  [9] a "KYC & KYB" -> #kyc
+  [10] a "Balance control" -> #admin
+  [11] a "Alarms & voice" -> #alarms
+  [12] a "Payment slips" -> #slips
+  [13] a "Security" -> #security
+  [14] a "Customer payments" -> payment.html
+  [15] a "All platforms" -> indexss.html
+  [16] a "Architecture reality check" -> ARCHITECTURE_REALITY_CHECK.md
+  [18] a "Checkout" -> payment.html
+  [20] button "Issue"
+  [21] input type="text"
+  [22] input type="email"
+  [23] input type="number"
+  [24] select "Bank transferCardUSSDHosted checkout"
+  [25] button "Create intent"
+  [26] button "Copy checkout link"
+
+Accessibility tree:
+Page text: Global Pilgrim PAY · CONSOLE TEST LIVE CONSOLE Overview MONEY Ledger Collections Disbursements DEVELOPERS API keys Webhooks API reference COMPLIANCE KYC & KYB OPERATIONS Balance control Alarms & voice Payment slips Security AG Adegan Global Merchant · test mode Customer payments All platforms Architecture reality check MONEY Collections Simulated rail Checkout Accept money through reserved virtual accounts, hosted checkout, cards, USSD and bank transfer. A collection only becomes real when the provider callback posts a balanced entry. Virtual NUBAN Issue No virtual account issued yet. Create deposit intent CUSTOMER NAME EMAIL AMOUNT (NGN) CHANNEL Bank transfer Card USSD Hosted checkout Create intent Copy checkout link Fee is 1.5%, capped at ₦2,000. The fee is posted to account 4000, never netted silently. Deposit intents 0 total No deposit intents yet.
+
+Screenshot: /workspace/.screenshots/step_098.png
+Use see-image to view: /workspace/.screenshots/step_098.png
+=== END ===

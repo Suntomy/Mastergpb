@@ -1,0 +1,32 @@
+=== BROWSER STATE ===
+URL: http://localhost:8080/payments-console.html
+Title: Global Pilgrim Pay — Merchant Console
+Result: Navigated to http://localhost:8080/payments-console.html (title: Global Pilgrim Pay — Merchant Console, status: 200)
+
+Interactive elements (19):
+  [0] button "Test"
+  [1] button "Live"
+  [2] a "Overview" -> #ov
+  [3] a "Ledger" -> #ledger
+  [4] a "Collections" -> #collect
+  [5] a "Disbursements" -> #disburse
+  [6] a "API keys" -> #keys
+  [7] a "Webhooks" -> #webhooks
+  [8] a "API reference" -> #api
+  [9] a "KYC & KYB" -> #kyc
+  [10] a "Balance control" -> #admin
+  [11] a "Alarms & voice" -> #alarms
+  [12] a "Payment slips" -> #slips
+  [13] a "Security" -> #security
+  [14] a "Customer payments" -> payment.html
+  [15] a "All platforms" -> indexss.html
+  [16] a "Architecture reality check" -> ARCHITECTURE_REALITY_CHECK.md
+  [18] a "Checkout" -> payment.html
+  [19] button "Voice on"
+
+Accessibility tree:
+Page text: Global Pilgrim PAY · CONSOLE TEST LIVE CONSOLE Overview MONEY Ledger Collections Disbursements DEVELOPERS API keys Webhooks API reference COMPLIANCE KYC & KYB OPERATIONS Balance control Alarms & voice Payment slips Security AG Adegan Global Merchant · test mode Customer payments All platforms Architecture reality check CONSOLE Overview Simulated rail Checkout Every figure below is derived from posted double-entry lines. Nothing is typed in by hand and no balance is stored as a single column. SETTLEMENT BALANCE ₦5,000,000.00 Account 2000 · derived COLLECTED (TEST) ₦0.00 0 intents PENDING PAYOUTS ₦0.00 0 awaiting settlement SUCCESS RATE 0% 0 of 0 attempts FEE INCOME ₦0.00 Account 4000 JOURNAL ENTRIES 1 Hash-chained Ledger chain intact — 1 entries verified · trial balance balanced Live event feed Voice on No events yet. Create a deposit intent to see one. Rail status Upstream rail Simulated adapter NUBAN issuance Not connected Name enquiry (NIBSS) Not connected Webhook signing HMAC-SHA512 · live Ledger integrity Verified This console has no licensed rail attached. It will not move real money. See ARCHITECTURE_REALITY_CHECK.md.
+
+Screenshot: /workspace/.screenshots/step_097.png
+Use see-image to view: /workspace/.screenshots/step_097.png
+=== END ===

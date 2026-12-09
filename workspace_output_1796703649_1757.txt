@@ -1,0 +1,13 @@
+490:.nav-buttons { display: flex; align-items: center; gap: 10px; }
+491-
+492-.nav-toggle {
+493-  display: none;
+494-  width: 40px; height: 40px;
+495-  border-radius: var(--r-sm);
+496-  border: 1px solid var(--line-soft);
+--
+1266:  .nav-buttons .btn-login { display: none; }
+1267-  .dashboard { grid-template-columns: 1fr; }
+211:.btn-ghost,
+270:.btn-ghost {
+275:.btn-ghost:hover { color: var(--ink); border-color: var(--line); }

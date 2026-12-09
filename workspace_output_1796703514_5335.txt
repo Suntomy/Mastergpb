@@ -1,0 +1,8 @@
+50:                passwordGroup.style.display = 'none';
+52:                passwordGroup.style.display = 'block';
+60:            event.target.style.display = 'none';
+77:    document.getElementById(sectionId).classList.add('active');
+80:    document.querySelector(`.nav-menu a[href="#${sectionId}"]`).classList.add('active');
+191:    document.getElementById('addUserModal').style.display = 'block';
+270:    document.getElementById('editBalanceModal').style.display = 'block';
+448:    document.getElementById(modalId).style.display = 'none';

@@ -1,0 +1,8 @@
+== https://api.coinbase.com/v2/prices/BTC-USD/spot
+HTTP/2 200 
+access-control-allow-origin: *
+== https://api.kraken.com/0/public/Ticker?pair=XBTUSD
+HTTP/2 200 
+== https://open.er-api.com/v6/latest/USD
+HTTP/2 200 
+access-control-allow-origin: *

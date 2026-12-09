@@ -1,0 +1,6 @@
+ok
+OK
+219:    <div id="addUserModal" class="modal">
+221:            <span class="close" onclick="closeModal('addUserModal')">&times;</span>
+254:    <div id="editBalanceModal" class="modal">
+256:            <span class="close" onclick="closeModal('editBalanceModal')">&times;</span>

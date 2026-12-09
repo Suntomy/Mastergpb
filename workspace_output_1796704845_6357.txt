@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071b35">
+
+<title>Global Pilgrim Bank Plc | Payments</title>
+
+<style>
+:root {
+  --navy:#071b35;
+  --blue:#1264c0;
+  --gold:#d9ad50;
+  --bg:#f2f5f9;
+  --white:#fff;
+  --green:#14834a;
+  --red:#c53030;
+  --muted:#718096;
+}
+
+* {box-sizing:border-box}
+
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:#182b43;
+}
+
+header {
+  background:var(--navy);
+  color:white;
+  padding:18px;
+  border-bottom:4px solid var(--gold);
+}
+
+.brand {
+  display:flex;
+---
+13:  --navy:#071b35;
+32:header {
+33:  background:var(--navy);
+45:.logo {
+51:  color:var(--navy);
+57:header h2 {margin:0;font-size:19px}
+58:header small {color:#d5dfeb}
+60:.header-right {
+64:nav {
+73:nav button {
+82:nav button.active {
+164:  color:var(--navy);
+254:  header {padding:14px}
+262:<header>
+264:    <div class="logo">GP</div>
+272:    <div class="header-right">
+273:      <button id="logout" class="action danger">
+278:</header>
+280:<nav id="navigation">
+286:</nav>
