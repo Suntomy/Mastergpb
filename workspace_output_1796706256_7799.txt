@@ -1,0 +1,22 @@
+105:        const currencyPairs = [
+114:        const cryptocurrencies = [
+122:        return { currencyPairs, cryptocurrencies };
+323:        const pair = marketData.currencyPairs[Math.floor(Math.random() * marketData.currencyPairs.length)];
+537:        tradingData.marketData.currencyPairs.forEach(pair => {
+544:        // Update cryptocurrencies
+545:        tradingData.marketData.cryptocurrencies.forEach(crypto => {
+---
+106:            { symbol: 'EUR/USD', bid: 1.0850, ask: 1.0852, change: 0.15 },
+107:            { symbol: 'GBP/USD', bid: 1.2650, ask: 1.2652, change: -0.08 },
+108:            { symbol: 'USD/JPY', bid: 149.50, ask: 149.52, change: 0.22 },
+109:            { symbol: 'AUD/USD', bid: 0.6540, ask: 0.6542, change: 0.05 },
+110:            { symbol: 'USD/CAD', bid: 1.3550, ask: 1.3552, change: -0.12 },
+111:            { symbol: 'USD/CHF', bid: 0.8750, ask: 0.8752, change: 0.03 }
+115:            { symbol: 'BTC/USD', price: 43500, change: 2.5 },
+116:            { symbol: 'ETH/USD', price: 2280, change: 1.8 },
+117:            { symbol: 'XRP/USD', price: 0.52, change: -0.5 },
+118:            { symbol: 'LTC/USD', price: 72, change: 0.8 },
+119:            { symbol: 'BCH/USD', price: 235, change: 1.2 }
+240:            symbol: tradeData.symbol,
+251:                symbol: tradeData.symbol,
+331:            symbol: pair.symbol,

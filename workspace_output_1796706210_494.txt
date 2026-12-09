@@ -1,0 +1,16 @@
+./payments.js
+./wallet-frontend.js
+./indexss.html
+./backend.js
+./index.html
+./ref/bank.html
+./ref/admin.html
+./test.html
+./wallet-backend.js
+./styles.css
+./integration.js
+./payments-console.html
+./frontend.js
+./payment4.html
+./admin.html
+./app.js

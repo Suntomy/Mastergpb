@@ -1,0 +1,36 @@
+=== payments.js
+12:   WHAT IS SIMULATED
+14:     acquiring). Every simulated result is tagged `simulated:true` and the UI
+15:     labels it. Replace the SimulatedRail adapter with a provider adapter to
+44:     Reference list for UI demonstration. VERIFY against the current CBN/NIBSS
+131:      demo: !!opts.demo, lines: lines, prev: prev, hash: ''
+191:      simulated: true,
+192:      note: 'No network request was made. Signature is real; delivery is simulated.'
+200:  /* ---------------------------------------------------------------- simulated rail */
+=== admin.js
+=== wallet-frontend.js
+307:    // Simulate processing
+325:        addressText.textContent = currentWallet.address; // For demo, using same address
+400:        // Simulate other deposit methods
+453:        // Simulate other withdrawal methods
+566:        // Simulate balance updates
+=== wallet-backend.js
+5:// SIMULATION ONLY.
+28:                // demo look complete. It controls no funds and must be treated
+171:        // Simulate blockchain transaction
+175:                    simulated: true,
+185:        // Simulate Opay API call
+189:                    simulated: true,
+199:        // Simulate Palmpay API call
+203:                    simulated: true,
+=== integration.js
+4:// SIMULATION ONLY.
+7:// payload is marked simulated: true. A balance reported by this module is the
+8:// local demo wallet balance, never a figure returned by a real broker.
+23:            // Simulate API connection
+242:        // be exercised. The balance reported is read from the local demo wallet
+255:                    simulated: true,
+257:                    message: 'Simulated response — no request was sent',
+275:            simulated: true,
+=== payments-console.html
+87:        <span class="status"><span class="dot warn"></span> Simulated rail</span>

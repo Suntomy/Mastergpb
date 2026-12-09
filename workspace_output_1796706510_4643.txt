@@ -1,0 +1,1 @@
+F=adj-customer:text,adj-type:select-one,adj-amount:number,adj-reason:select-one,adj-note:text,BUTTON:create-adj

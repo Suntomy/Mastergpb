@@ -1,0 +1,17 @@
+/* demo / simulation banner */
+.sim-banner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 9px 18px;
+  background: linear-gradient(90deg, rgba(245, 165, 36, 0.14), rgba(245, 165, 36, 0.06));
+  border-bottom: 1px solid rgba(245, 165, 36, 0.25);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--warn);
+  text-align: center;
+}

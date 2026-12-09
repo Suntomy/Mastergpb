@@ -1,0 +1,5 @@
+wallet-backend.js OK
+integration.js OK
+integration.js:301:window.GPB_INTEGRATION_SIMULATION = true;
+integration.js:305:console.log('Environment: SIMULATION — makeRequest() sends nothing over the network.');
+done

@@ -1,0 +1,31 @@
+      return { simulated: true, accountNumber: n, bank: 'Providus Bank', bankCode: '101', accountName: 'GPB / ' + merchant };
+    },
+    async initiateTransfer(t) {
+      return { simulated: true, providerRef: uid('nip'), status: 'pending', note: 'Queued to the rail. Settlement is confirmed by webhook, not by this response.' };
+    }
+  };
+
+  /* ---------------------------------------------------------------- seed */
+  async function boot() {
+    const raw = localStorage.getItem(LS_KEY);
+    if (raw) {
+      try { S = JSON.parse(raw); } catch (e) { S = null; }
+    }
+    if (!S || !S.entries) {
+      S = freshState();
+      await seed();
+    }
+    if (!S.settings) S.settings = { env: 'test', voice: true };
+    renderAll();
+  }
+
+  async function seed() {
+    S.seq = 0; S.entries = [];
+    // Opening float — explicitly demo, test-mode only. Not real money.
+    await post({
+      desc: 'DEMO opening float — test mode, simulated funds',
+      ref: 'OPEN-TEST-001', kind: 'opening', demo: true,
+      lines: [{ a: '1000', dr: kobo(5000000) }, { a: '2000', cr: kobo(5000000) }]
+    });
+    S.merchant.status = 'pending';
+    S.kyc.status = 'pending';

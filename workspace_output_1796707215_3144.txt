@@ -1,0 +1,40 @@
+209:.btn-primary,
+210:.btn-secondary,
+211:.btn-ghost,
+212:.btn-login,
+213:.btn-register,
+214:.btn-submit,
+215:.btn-buy,
+216:.btn-sell,
+217:.btn-deposit,
+218:.btn-withdraw,
+219:.btn-transfer,
+220:.btn-start-robot,
+221:.btn-stop-robot,
+222:.btn-approve,
+223:.btn-delete,
+224:.btn-edit,
+225:.btn-password,
+226:.btn-logout,
+227:.btn-danger {
+242:.btn-primary:active,
+243:.btn-secondary:active,
+244:.btn-submit:active { transform: translateY(1px); }
+246:.btn-primary {
+251:.btn-primary:hover {
+257:.btn-secondary {
+263:.btn-secondary:hover {
+270:.btn-ghost {
+275:.btn-ghost:hover { color: var(--ink); border-color: var(--line); }
+277:.btn-login {
+283:.btn-login:hover { color: var(--gold-300); border-color: var(--line); }
+285:.btn-register {
+291:.btn-register:hover { color: #201703; transform: translateY(-1px); }
+293:.btn-submit {
+300:.btn-submit:hover { transform: translateY(-2px); color: #201703; }
+302:.btn-buy {
+307:.btn-buy:hover { transform: translateY(-2px); color: #04231a; }
+309:.btn-sell {
+314:.btn-sell:hover { transform: translateY(-2px); color: #2a0707; }
+316:.btn-deposit { background: var(--up-dim); color: var(--up); border-color: rgba(61, 220, 151, 0.3); }
+317:.btn-deposit:hover { background: rgba(61, 220, 151, 0.2); color: var(--up); }

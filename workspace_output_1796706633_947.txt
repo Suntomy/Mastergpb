@@ -1,0 +1,2 @@
+CHK|on=true|state=idle|trades=2|profit=0.0200|m3=-0.000007628044675620708
+CHK|on=true|state=idle|trades=2|profit=0.0200|m3=-0.000007628044675620708

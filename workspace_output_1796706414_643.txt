@@ -1,0 +1,1 @@
+-rw-r--r-- 1 root root 281258 Dec  8 05:06 .screenshots/gr.png

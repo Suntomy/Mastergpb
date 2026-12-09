@@ -1,0 +1,70 @@
+// Global Pilgrim Trader - Enhanced Backend JavaScript
+// Owner: Olawale Abdul-Ganiyu
+// Contact: adeganglobal@gmail.com, +2349030277275
+
+// Local database layer using localStorage
+class Database {
+    constructor() {
+        this.initializeDatabase();
+    }
+
+    initializeDatabase() {
+        if (!localStorage.getItem('gpt_initialized')) {
+            // Owner account.
+            // No default password is seeded. The owner must claim this account
+            // on first run via claimOwner(), which sets the password locally.
+            // A hardcoded credential would be identical for every deployment
+            // and could never be revoked, so there is deliberately none here.
+            const adminAccount = {
+                id: 'ADMIN001',
+                accountNumber: '0022345678',
+                name: 'Olawale Abdul-Ganiyu',
+                email: 'adeganglobal@gmail.com',
+                phone: '+2349030277275',
+                password: null,
+                mustSetPassword: true,
+                role: 'admin',
+                balance: 0,
+                profit: 0,
+                status: 'approved',
+                serialNumber: this.generateSerialNumber(),
+                createdAt: new Date().toISOString()
+            };
+
+            // Initialize users array
+            const users = [adminAccount];
+
+            // Initialize trading data
+            const tradingData = {
+                activeTrades: [],
+                tradeHistory: [],
+                marketData: this.generateMarketData(),
+                metaTraderConnected: false,
+                metaTraderTerminalId: null
+            };
+
+            // Initialize payment data
+            const paymentData = {
+                transactions: [],
+                pendingDeposits: [],
+                pendingWithdrawals: []
+            };
+
+            // Save to localStorage
+            localStorage.setItem('gpt_users', JSON.stringify(users));
+            localStorage.setItem('gpt_trading', JSON.stringify(tradingData));
+            localStorage.setItem('gpt_payments', JSON.stringify(paymentData));
+            localStorage.setItem('gpt_initialized', 'true');
+        }
+    }
+
+    // NOT cryptographic. Base64 is an encoding, not a hash: anyone with the
+    // stored value can recover the password. This exists only so the demo does
+    // not store plaintext. A real deployment must hash server-side with
+    // bcrypt/scrypt/Argon2 and never send the digest to the browser.
+    hashPassword(password) {
+        return btoa(unescape(encodeURIComponent(String(password))));
+    }
+
+    // First-run owner claim. There is no default credential to guess.
+    claimOwner(password) {

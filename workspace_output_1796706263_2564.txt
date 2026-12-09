@@ -1,0 +1,23 @@
+    showMessage('Robot trading stopped', 'success');
+}
+
+// Market Data Functions
+function startMarketUpdates() {
+    marketUpdateInterval = setInterval(() => {
+        GPTBackend.updateMarketData();
+        if (currentUser && currentUser.role === 'user') {
+            updateMarketPrices();
+        }
+    }, 1000);
+}
+
+function updateMarketPrices() {
+    const marketData = GPTBackend.getMarketData();
+    const selectedPair = document.getElementById('currencyPair');
+    
+    if (!selectedPair) return;
+    
+    const pair = marketData.currencyPairs.find(p => p.symbol === selectedPair.value);
+    
+    if (pair) {
+        const priceDisplay = document.getElementById('currentPrice');

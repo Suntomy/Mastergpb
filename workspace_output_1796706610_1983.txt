@@ -1,0 +1,5 @@
+Screenshot: /workspace/.screenshots/step_234.png
+Use see-image to view: /workspace/.screenshots/step_234.png
+=== END ===
+CHK|idle|0|$0.00|—
+CHK|idle|0|$0.00|—

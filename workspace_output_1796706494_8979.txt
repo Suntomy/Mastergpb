@@ -1,0 +1,1 @@
+LEDGER=Immutable double-entry journal. Each entry stores the hash of the previous entry plus its own contents, so altering any historical line invalidates every hash after it. ~ Chain verified ~ — 0 entries · debits ₦0.00 = credits ₦0.00 ~ Chart of accounts ~ Re-verify chain ~ Tamper test ~ CODE ACCOUNT TY

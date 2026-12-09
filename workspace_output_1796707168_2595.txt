@@ -1,0 +1,54 @@
+indexss.html:264:            <p>Approvals, balance adjustments and the system event stream. Owner password is claimed on first run.</p>
+=== login script ===
+  var tabReg = document.getElementById('tabReg');
+
+  function mode(which){
+    var login = which === 'login';
+    paneLogin.classList.toggle('hide', !login);
+    paneReg.classList.toggle('hide', login);
+    tabLogin.classList.toggle('on', login);
+    tabReg.classList.toggle('on', !login);
+    clearErr();
+  }
+  tabLogin.onclick = function(){ mode('login'); };
+  tabReg.onclick = function(){ mode('reg'); };
+  document.getElementById('toReg').onclick = function(e){ e.preventDefault(); mode('reg'); };
+  document.getElementById('toLogin').onclick = function(e){ e.preventDefault(); mode('login'); };
+
+  var next = new URLSearchParams(location.search).get('next') || 'account.html';
+
+  document.getElementById('loginForm').addEventListener('submit', function(e){
+    e.preventDefault(); clearErr();
+    var btn = this.querySelector('button');
+    btn.disabled = true; btn.textContent = 'Verifying…';
+    GP_AUTH.login(document.getElementById('lemail').value, document.getElementById('lpass').value)
+      .then(function(r){
+        btn.disabled = false; btn.textContent = 'Sign in';
+        if (!r.ok) return showErr(r.error);
+        location.href = next;
+      });
+  });
+
+  document.getElementById('regForm').addEventListener('submit', function(e){
+    e.preventDefault(); clearErr();
+    var btn = this.querySelector('button');
+    btn.disabled = true; btn.textContent = 'Securing…';
+    GP_AUTH.register({
+      firstName: document.getElementById('rfirst').value,
+      lastName: document.getElementById('rlast').value,
+      email: document.getElementById('remail').value,
+      phone: document.getElementById('rphone').value,
+      country: document.getElementById('rcountry').value,
+      password: document.getElementById('rpass').value,
+      confirm: document.getElementById('rconfirm').value,
+      consent: document.getElementById('rconsent').checked
+    }).then(function(r){
+      btn.disabled = false; btn.textContent = 'Create profile';
+      if (!r.ok) return showErr(r.error);
+      location.href = next;
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+      tells you the truth about your exposure.
+    </p>
+
+    <div class="hero-buttons">
+      <button class="btn-primary" onclick="showRegister()">
+        <i class="fas fa-arrow-right"></i> Open an account
+      </button>
+      <button class="btn-secondary" onclick="showDemo()">
+        <i class="fas fa-play"></i> Explore the terminal
+      </button>
+    </div>
+
+    <div class="hero-stats">
+--- 205-215
+      <span class="eyebrow">About</span>
+      <h2 style="margin:16px 0 20px">Built by traders who got tired of noise.</h2>
+      <p class="lede" style="margin-bottom:18px">
+        Global Pilgrim Trader is a trading technology platform. We build the terminal,
+        the connectivity and the reporting layer. We do not promise returns, and we do
+        not present simulated results as if they were achieved.
+      </p>
+      <p class="lede">
+        The platform is operated by Global Pilgrim Group, owned by
+        <strong style="color:var(--ink)">Olawale Abdul-Ganiyu Adeshina</strong>,
+        in association with Adegan Global Enterprise.
+--- 230-240
+          <div><strong style="font-size:.9rem">Show the real number</strong>
+          <div class="muted" style="font-size:.84rem">Balances and P&L reflect the ledger, not a projection.</div></div>
+        </div>
+        <div class="flex gap-12">
+          <i class="fas fa-check" style="color:var(--up);margin-top:4px"></i>
+          <div><strong style="font-size:.9rem">Label simulations</strong>
+          <div class="muted" style="font-size:.84rem">Practice accounts are marked as practice, everywhere.</div></div>
+        </div>
+        <div class="flex gap-12">
+          <i class="fas fa-check" style="color:var(--up);margin-top:4px"></i>
+          <div><strong style="font-size:.9rem">Keep records</strong>
+--- 305-320
+        <li><a href="#">Licensing</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Global Pilgrim Group. Owner: Olawale Abdul-Ganiyu Adeshina. All rights reserved.</span>
+    <span>Demonstration environment — no real funds are held or transferred.</span>
+  </div>
+</footer>
+
+<!-- ══════════════ LOGIN MODAL ══════════════ -->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <button class="close" onclick="closeModal('loginModal')" aria-label="Close">&times;</button>
+    <h2>Welcome back</h2>
+--- 370-382
+        <div class="form-group">
+          <label for="regConfirmPassword">Confirm password</label>
+          <input type="password" id="regConfirmPassword" placeholder="Repeat password" required minlength="8" autocomplete="new-password">
+        </div>
+      </div>
+      <label class="checkbox-row" style="margin-bottom:20px">
+        <input type="checkbox" id="regConsent" required>
+        <span>I understand that trading carries risk of loss and that this environment is a demonstration.</span>
+      </label>
+      <button type="submit" class="btn-submit">Create account</button>
+      <div class="form-footer">
+        Already registered? <a href="#" onclick="closeModal('registerModal');showLogin();return false">Sign in</a>
+      </div>

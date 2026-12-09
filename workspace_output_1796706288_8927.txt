@@ -1,0 +1,3 @@
+ok
+backend OK
+742:console.log('Environment: SIMULATION — no real funds. Balances are local and reset with browser storage.');

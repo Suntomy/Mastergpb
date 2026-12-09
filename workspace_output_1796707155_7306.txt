@@ -1,0 +1,5 @@
+261:        <a href="admin.html" class="portal-card">
+328:            <a href="admin.html">Owner console</a>
+=== admin.html script refs ===
+284:    <script src="backend.js"></script>
+285:    <script src="admin.js"></script>

@@ -1,0 +1,4 @@
+13:   no hardcoded administrator, and no payment credential anywhere in this file.
+--- admin.html login refs
+244:                <div class="form-group" id="passwordGroup" style="display: none;">
+246:                    <input type="password" id="newUserPassword">

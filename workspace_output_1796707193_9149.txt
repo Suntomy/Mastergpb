@@ -1,0 +1,24 @@
+            </form>
+        </div>
+    </div>
+
+    <script src="backend.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>=== admin.js logout ===
+    }, 3000);
+}
+
+function logout() {
+    localStorage.removeItem('gpt_session');
+    window.location.href = 'index.html';
+}
+
+// Add CSS animations
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes slideIn {
+        from {
+            transform: translateX(100%);
+            opacity: 0;
+        }

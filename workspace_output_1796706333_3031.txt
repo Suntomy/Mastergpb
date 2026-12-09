@@ -1,0 +1,12 @@
+done
+OK
+44:     Reference list for UI demonstration. VERIFY against the current CBN/NIBSS
+251:    S.webhook.secret = 'whsec_' + randomKey('demo').slice(5, 29);
+321:            railRow('Upstream rail', 'Simulated adapter', 'warn') +
+360:      return '<tr><td class="mono">#' + e.seq + '</td><td>' + dt(e.ts) + '</td><td class="strong">' + esc(e.desc) + (e.demo ? ' <span class="badge badge--warn">demo</span>' : '') + '</td>' +
+382:      '<td>' + (i.status === 'pending' ? '<button class="btn btn-ghost btn-sm" data-act="settle-intent" data-id="' + i.id + '">Simulate callback</button>' : '<span class="hash">' + esc(i.entryRef || '—') + '</span>') + '</td></tr>');
+393:              '<div class="field hint" style="margin-top:10px">Simulated issuance. In production this is a BaaS call to Providus/Wema/Sterling or a Monnify reserved account.</div></div>'
+418:      '<div class="notice notice--warn"><i class="fa-solid fa-triangle-exclamation"></i><div><strong>Name enquiry is simulated here.</strong> Real NIBSS/Paystack/Monnify name enquiry requires a licensed integration. The bank codes below are a reference list and must be checked against the current CBN directory before production.</div></div>' +
+462:      '<div class="panel"><div class="panel-head"><div class="panel-title"><i class="fa-solid fa-clock-rotate-left"></i>Delivery log</div><div class="panel-sub">simulated delivery · real signature</div></div>' +
+501:      '<p class="pay-lead">Customer due diligence and business verification. The risk score is computed from the answers below — it is a demonstration of the control, not a substitute for a compliance officer.</p>' +
+543:      '<div class="notice notice--warn"><i class="fa-solid fa-user-lock"></i><div><strong>Maker-checker is enforced.</strong> The operator who creates an adjustment cannot approve it. In this demo both actions run in one browser; in production they are two Keycloak identities with different roles.</div></div>' +

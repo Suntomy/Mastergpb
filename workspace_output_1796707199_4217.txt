@@ -1,0 +1,7 @@
+9:document.addEventListener('DOMContentLoaded', function() {
+10-    checkAdminSession();
+11-    initializeEventListeners();
+12-    loadDashboardStats();
+13-    startMarketUpdates();
+14-});
+15-

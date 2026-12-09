@@ -1,0 +1,80 @@
+total 3896
+drwxr-xr-x 11 user user    4096 Dec  8 05:07 .
+drwxr-xr-x 20 root root    4096 Nov 20 19:51 ..
+drwxr-xr-x  4 user user    4096 Nov 20 03:29 .agent_hooks
+drwxr-xr-x 10 root root    4096 Dec  8 03:30 .browser_data
+drwxr-xr-x  3 root root    4096 Nov 20 19:49 .psiphon_data
+drwxr-xr-x  2 root root   12288 Dec  8 05:08 .screenshots
+-rw-r--r--  1 root root  383238 Dec  8 03:27 .trashed-1798966341-Screenshot_2026-12-04-09-51-43-536_com.openai.chatgpt.jpg
+-rw-r--r--  1 root root   17259 Dec  8 04:34 ARCHITECTURE_REALITY_CHECK.md
+-rw-r--r--  1 root root   17492 Dec  8 04:18 COMPONENTS.md
+-rw-r--r--  1 root root    7611 Dec  8 04:18 DEPLOYMENT.md
+-rw-r--r--  1 root root    7065 Dec  8 04:18 ENHANCEMENTS_SUMMARY.md
+-rw-r--r--  1 root root 2552565 Dec  8 03:27 Global_certifitcate.jpg
+-rw-r--r--  1 root root    1064 Dec  8 04:57 LICENSE
+-rw-r--r--  1 root root    9678 Dec  8 05:07 LIVE_DATA_AND_LICENCE.md
+-rw-r--r--  1 root root    5858 Dec  8 04:17 README.md
+-rw-r--r--  1 root root   24119 Dec  8 04:13 account.html
+-rw-r--r--  1 root root   12967 Dec  8 04:19 admin.css
+-rw-r--r--  1 root root   12484 Dec  8 05:04 admin.html
+-rw-r--r--  1 root root   19229 Dec  8 04:18 admin.js
+-rw-r--r--  1 root root   15689 Dec  8 05:05 app.js
+-rw-r--r--  1 root root   13881 Dec  8 04:13 assistant.html
+-rw-r--r--  1 root root   15142 Dec  8 03:52 auth.js
+-rw-r--r--  1 root root   27104 Dec  8 05:06 backend.js
+-rw-r--r--  1 root root    9697 Dec  8 04:13 bank.html
+-rw-r--r--  1 root root    5823 Dec  8 03:41 console.ninja.js
+drwxr-xr-x  2 root root    4096 Dec  8 04:42 dist
+-rw-r--r--  1 root root   38426 Dec  8 05:04 frontend.js
+-rw-r--r--  1 root root   52533 Dec  8 03:56 global-pilgrim-build.zip
+-rw-r--r--  1 root root    4573 Dec  8 05:06 global-rails.html
+-rw-r--r--  1 root root   12665 Dec  8 05:06 global-rails.js
+-rw-r--r--  1 root root    8715 Dec  8 03:37 guard.js
+-rw-r--r--  1 root root   22228 Dec  8 05:04 index.html
+-rw-r--r--  1 root root   14806 Dec  8 05:07 indexss.html
+-rw-r--r--  1 root root   10203 Dec  8 05:06 integration.js
+-rw-r--r--  1 root root   14119 Dec  8 05:06 live-trading.css
+-rw-r--r--  1 root root   28388 Dec  8 05:00 live-trading.js
+-rw-r--r--  1 root root   11208 Dec  8 04:13 login.html
+-rw-r--r--  1 root root    7268 Dec  8 04:13 mining.html
+drwxr-xr-x  2 root root   24576 Dec  8 05:09 outputs
+-rw-r--r--  1 root root   21616 Dec  8 04:41 payment.html
+-rw-r--r--  1 root root  175112 Dec  8 04:13 payment4.html
+-rw-r--r--  1 root root    4975 Dec  8 05:06 payments-console.html
+-rw-r--r--  1 root root   20592 Dec  8 04:36 payments.css
+-rw-r--r--  1 root root   82645 Dec  8 05:05 payments.js
+drwxr-xr-x  2 root root    4096 Dec  8 03:55 publish
+drwxr-xr-x  3 root root    4096 Dec  8 03:51 ref
+-rw-r--r--  1 root root   11377 Dec  8 04:13 regulatory.html
+-rw-r--r--  1 root root   37617 Dec  8 05:05 styles.css
+drwxr-xr-x  2 root root    4096 Dec  8 05:09 summarized_conversations
+-rw-r--r--  1 root root   30799 Dec  8 04:20 test.html
+-rw-r--r--  1 root root    2911 Dec  8 05:08 todo.md
+-rw-r--r--  1 root root    8175 Dec  8 05:00 trading-live.html
+-rw-r--r--  1 root root    9142 Dec  8 04:13 trading.html
+-rw-r--r--  1 root root   11803 Dec  8 05:06 wallet-backend.js
+-rw-r--r--  1 root root   19177 Dec  8 05:05 wallet-frontend.js
+-rw-r--r--  1 root root       0 Dec  8 04:05 workspace_output_1772124848_6561.txt
+-rw-r--r--  1 root root       0 Dec  8 04:05 workspace_output_1772126871_7477.txt
+-rw-r--r--  1 root root       0 Dec  8 04:05 workspace_output_1772126887_3056.txt
+---
+- [x] Activity feed
+
+## Phase 4 — Global rails
+- [x] `global-rails.html` — 8 rails with send + receive references
+- [x] `global-rails.js` — request queue, shared balance with terminal
+- [x] International, ATM deposit, ATM withdrawal, PayPal, Western Union,
+      bank-to-bank, bank-to-wallet, crypto-to-crypto
+- [x] Distinct receive references per rail
+- [x] Honest per-rail "what is missing" line
+
+## Phase 5 — Documents
+- [x] `LICENSE` — MIT, Copyright (c) 2026 Suntomy
+- [x] `LIVE_DATA_AND_LICENCE.md` — what is live, what needs a licence, what MIT covers
+
+## Phase 6 — Verify & ship
+- [x] `node --check` on every modified JS file
+- [x] Browser-verify live feed, robot trades, withdrawal, transfer, rails
+- [x] Browser-verify all 12 console sections still render on an empty ledger
+- [x] Portal cards for Live Terminal and Global Rails
+- [ ] Build `dist/`, strip sandbox script, deploy

@@ -1,0 +1,70 @@
+=== claimOwner ===
+        return btoa(unescape(encodeURIComponent(String(password))));
+    }
+
+    // First-run owner claim. There is no default credential to guess.
+    claimOwner(password) {
+        const admin = this.getUserById('ADMIN001');
+        if (!admin) return { success: false, message: 'Owner account missing' };
+        if (!admin.mustSetPassword) {
+            return { success: false, message: 'Owner account already claimed' };
+        }
+        if (!password || String(password).length < 10) {
+            return { success: false, message: 'Use at least 10 characters' };
+        }
+        this.updateUser('ADMIN001', {
+            password: this.hashPassword(password),
+            mustSetPassword: false,
+            claimedAt: new Date().toISOString()
+        });
+        return { success: true };
+    }
+
+    ownerNeedsSetup() {
+        const admin = this.getUserById('ADMIN001');
+        return !!(admin && admin.mustSetPassword);
+    }
+
+    generateSerialNumber() {
+        return 'GPT-' + Math.random().toString(36).substr(2, 9).toUpperCase();
+    }
+
+    generateAccountNumber() {
+        let accountNumber;
+        do {
+            accountNumber = Math.floor(1000000000 + Math.random() * 9000000000).toString();
+        } while (this.getUserByAccountNumber(accountNumber));
+        return accountNumber;
+    }
+
+    generateMarketData() {
+        const currencyPairs = [
+            { symbol: 'EUR/USD', bid: 1.0850, ask: 1.0852, change: 0.15 },
+            { symbol: 'GBP/USD', bid: 1.2650, ask: 1.2652, change: -0.08 },
+            { symbol: 'USD/JPY', bid: 149.50, ask: 149.52, change: 0.22 },
+            { symbol: 'AUD/USD', bid: 0.6540, ask: 0.6542, change: 0.05 },
+            { symbol: 'USD/CAD', bid: 1.3550, ask: 1.3552, change: -0.12 },
+=== login.html form ===
+92:        <button id="tabLogin" class="on">Sign in</button>
+93:        <button id="tabReg">Create profile</button>
+96:      <div class="err" id="err"></div>
+99:      <div id="paneLogin">
+102:        <form id="loginForm" autocomplete="on">
+105:            <input id="lemail" type="email" autocomplete="username" placeholder="you@company.com" required>
+109:            <input id="lpass" type="password" autocomplete="current-password" placeholder="Your password" required>
+113:        <p class="alt">No profile yet? <a href="#" id="toReg">Create one</a></p>
+117:      <div id="paneReg" class="hide">
+120:        <form id="regForm" autocomplete="on">
+124:              <input id="rfirst" autocomplete="given-name" placeholder="Olawale" required>
+128:              <input id="rlast" autocomplete="family-name" placeholder="Adeshina" required>
+133:            <input id="remail" type="email" autocomplete="email" placeholder="you@company.com" required>
+137:            <input id="rphone" type="tel" autocomplete="tel" placeholder="+234 800 000 0000">
+141:            <select id="rcountry">
+153:            <input id="rpass" type="password" autocomplete="new-password" placeholder="Min. 10 chars, 1 uppercase, 1 number" required>
+157:            <input id="rconfirm" type="password" autocomplete="new-password" placeholder="Repeat password" required>
+160:            <input type="checkbox" id="rconsent">
+165:        <p class="alt">Already registered? <a href="#" id="toLogin">Sign in</a></p>
+200:  tabLogin.onclick = function(){ mode('login'); };
+201:  tabReg.onclick = function(){ mode('reg'); };
+202:  document.getElementById('toReg').onclick = function(e){ e.preventDefault(); mode('reg'); };
+203:  document.getElementById('toLogin').onclick = function(e){ e.preventDefault(); mode('login'); };

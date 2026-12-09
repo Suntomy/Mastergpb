@@ -1,0 +1,56 @@
+        <section id="settings" class="admin-section">
+            <h1>System Settings</h1>
+            <div class="settings-grid">
+                <div class="setting-card">
+                    <h3>Platform Settings</h3>
+                    <div class="setting-item">
+                        <label>Platform Name</label>
+                        <input type="text" value="Global Pilgrim Trader" readonly>
+                    </div>
+                    <div class="setting-item">
+                        <label>Owner Name</label>
+                        <input type="text" value="Olawale Abdul-Ganiyu" readonly>
+                    </div>
+                    <div class="setting-item">
+                        <label>Admin Account</label>
+                        <input type="text" value="0022345678" readonly>
+                    </div>
+                </div>
+                <div class="setting-card">
+                    <h3>Contact Information</h3>
+                    <div class="setting-item">
+                        <label>Email</label>
+                        <input type="email" value="adeganglobal@gmail.com" readonly>
+                    </div>
+                    <div class="setting-item">
+                        <label>Phone</label>
+                        <input type="tel" value="+2349030277275" readonly>
+                    </div>
+                </div>
+                <div class="setting-card">
+                    <h3>Trading Settings</h3>
+                    <div class="setting-item">
+                        <label>Maximum Lot Size</label>
+                        <input type="number" value="500" readonly>
+                    </div>
+                    <div class="setting-item">
+                        <label>Robot Trading Interval</label>
+                        <input type="number" value="6" readonly>
+                        <span>seconds</span>
+                    </div>
+                    <div class="setting-item">
+                        <label>Profit Threshold</label>
+                        <input type="number" value="0.02" readonly>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Add User Modal -->
+    <div id="addUserModal" class="modal">
+        <div class="modal-content">
+=== does anything set gpt_session? ===
+frontend.js:21:    const session = localStorage.getItem('gpt_session');
+frontend.js:29:    localStorage.setItem('gpt_session', JSON.stringify(user));
+frontend.js:34:    localStorage.removeItem('gpt_session');

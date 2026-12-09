@@ -1,0 +1,1 @@
+STATE=long ON=true TRADES=2 PROFIT=-0.0393 SIG=Long BTC/USD @ 47,348.37 · +0.004% · 3s 0.006%

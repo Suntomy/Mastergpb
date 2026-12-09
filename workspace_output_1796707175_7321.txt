@@ -1,0 +1,54 @@
+8:   via WebCrypto, session handling, profile storage, notification centre,
+21:   >>> API  Replace store/session functions with calls to your identity service.
+27:  var SESSION_KEY = 'gp.session.v1';
+101:  /* ---------------------------------------------------------------- session */
+103:    try { sessionStorage.setItem(SESSION_KEY, id); } catch (e) {}
+107:    try { sessionStorage.removeItem(SESSION_KEY); } catch (e) {}
+112:    try { id = sessionStorage.getItem(SESSION_KEY); } catch (e) { return null; }
+396:  global.GP_AUTH = {
+=== admin.html 1-45 ===
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Global Pilgrim Trader</title>
+    <meta name="theme-color" content="#050b14">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Admin Navigation -->
+    <nav class="admin-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-chart-line"></i>
+                <span>Global Pilgrim<small>Admin</small></span>
+                <span class="admin-badge">ADMIN</span>
+            </div>
+            <ul class="nav-menu" id="adminNavMenu">
+                <li><a href="#dashboard" class="active">Dashboard</a></li>
+                <li><a href="#users">Users</a></li>
+                <li><a href="#trades">Trades</a></li>
+                <li><a href="#payments">Payments</a></li>
+                <li><a href="#settings">Settings</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <span id="adminName">Admin</span>
+                <button class="btn-logout" onclick="logout()">Logout</button>
+                <button class="nav-toggle" id="adminNavToggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Admin Dashboard Content -->
+    <div class="admin-content">
+        <!-- Dashboard Overview -->
+        <section id="dashboard" class="admin-section active">
+            <h1>Admin Dashboard</h1>
+            <p class="owner-info">Owner: Olawale Abdul-Ganiyu | Account: 0022345678</p>
+            

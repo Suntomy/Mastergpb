@@ -1,0 +1,1 @@
+ENTRIES=1 | ADJ=[{"id":"adj_piymqlkz","ref":"ADJ-F6F9S","customer":"Suntomy Holdings Ltd","type":"credit","amount":500000,"reason":"Goodwill credit","note":"Opening goodwill","maker":"operator.a","checker":"operator.b","status":"approve

@@ -1,0 +1,112 @@
+=== auth.js head ===
+/* ============================================================================
+   auth.js  —  Global Pilgrim local identity layer
+   ----------------------------------------------------------------------------
+   Owner / Rights Holder: Olawale Abdul-Ganiyu Adeshina
+   ----------------------------------------------------------------------------
+   WHAT THIS IS
+   A real, working local identity layer: registration, PBKDF2 password hashing
+   via WebCrypto, session handling, profile storage, notification centre,
+   activity log, security settings and statement export.
+
+   WHAT THIS IS NOT
+   It is NOT a bank account and it holds NO money. There is no seeded balance,
+   no hardcoded administrator, and no payment credential anywhere in this file.
+   Balances are read from FEED only, and render as "—" until a backend exists.
+
+   WHY
+   A balance stored in localStorage can be edited to any value by any visitor.
+   Displaying such a number as money is not a shortcut, it is a false statement
+   to a customer. Identity can live locally for a prototype; money cannot.
+
+   >>> API  Replace store/session functions with calls to your identity service.
+   ========================================================================== */
+(function (global) {
+  'use strict';
+
+  var STORE_KEY = 'gp.identity.v1';
+  var SESSION_KEY = 'gp.session.v1';
+  var ITER = 120000;
+
+  /* ---------------------------------------------------------------- utils */
+  function nowISO() { return new Date().toISOString(); }
+
+  function uid(p) {
+    return (p || 'ID') + '-' + Date.now().toString(36).toUpperCase() +
+      '-' + Math.random().toString(36).slice(2, 7).toUpperCase();
+  }
+
+  function bufToHex(buf) {
+    return Array.prototype.map.call(new Uint8Array(buf), function (b) {
+      return ('00' + b.toString(16)).slice(-2);
+    }).join('');
+  }
+
+  function hexToBuf(hex) {
+    var out = new Uint8Array(hex.length / 2);
+    for (var i = 0; i < out.length; i++) out[i] = parseInt(hex.substr(i * 2, 2), 16);
+    return out;
+  }
+
+  function randomSalt() {
+    var a = new Uint8Array(16);
+    (global.crypto || global.msCrypto).getRandomValues(a);
+    return bufToHex(a);
+  }
+
+  /* PBKDF2-SHA256, 120k iterations. Never store a plaintext password. */
+  function hashPassword(password, saltHex) {
+    var enc = new TextEncoder();
+    var salt = hexToBuf(saltHex);
+    return global.crypto.subtle
+=== guard.js ===
+/* ============================================================================
+   guard.js  —  Global Pilgrim Access & Protection Layer
+   ----------------------------------------------------------------------------
+   Owner / Rights Holder: Olawale Abdul-Ganiyu Adeshina
+   ----------------------------------------------------------------------------
+   1. LICENCE REGISTRY  — single frozen object holding the group's registration
+                          details. Renders "Pending publication" until the owner
+                          supplies real numbers. Nothing here is invented.
+   2. DOMAIN LOCK       — refuses to run on hosts not in ALLOWED_HOSTS.
+   3. SESSION GATE      — division pages require passage through the cover page.
+   4. DEVTOOLS DETERRENCE — optional, gentle, non-destructive.
+   5. ANTI-COPY         — optional selection/drag/context-menu suppression.
+
+   SECURITY NOTE — READ THIS
+   A browser cannot keep secrets. This layer stops casual copying and casual
+   tampering; it does not stop a determined person. Authentication, balances,
+   order fills, payment confirmation and webhook verification MUST be enforced
+   by a server you control. The session gate below is a navigation guard, not
+   a login system.
+   ========================================================================== */
+(function (global) {
+  'use strict';
+
+  /* ==========================================================================
+     CONFIG — edit this block only
+     ========================================================================== */
+  var CONFIG = {
+    /* Leave empty to allow any host (recommended while still setting up).
+       Add production domains before launch, e.g.
+       ['globalpilgrim.com','www.globalpilgrim.com','globalpilgrim.pages.dev'] */
+    ALLOWED_HOSTS: [],
+
+    ALWAYS_ALLOW: ['localhost', '127.0.0.1', '0.0.0.0'],
+
+    SESSION_GATE: true,
+    GATE_KEY: 'gp.pass',
+    GATE_TTL_MIN: 720,
+
+    DEVTOOLS_GUARD: true,
+    ANTI_COPY: false
+  };
+
+  /* ==========================================================================
+     LICENCE REGISTRY
+     Fill in real values. Anything left as '' renders "Pending publication".
+     Do NOT invent numbers — a false registration claim is criminal exposure.
+     ========================================================================== */
+  global.GP_LICENCES = {
+    group: {
+      legalName: 'Global Pilgrim Group',

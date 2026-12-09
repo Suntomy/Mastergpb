@@ -1,0 +1,35 @@
+// Global Pilgrim Bank Wallet - Backend JavaScript
+// Owner: Olawale Abdul-Ganiyu
+// Contact: adeganglobal@gmail.com, +2349030277275
+//
+// SIMULATION ONLY.
+// Every balance, address, key, transaction and gateway response in this file is
+// generated locally in the browser. Nothing here connects to a blockchain, a
+// payment provider or a bank. No real funds exist, move or settle. Do not deploy
+// this file as-is for real custody: it would hold customer value in localStorage
+// with no server, no authentication and no reconciliation.
+
+// Wallet Database Class
+---
+// Global Pilgrim Bank - Trading Platform Integration
+// This file handles the integration between the wallet and trading platform
+//
+// SIMULATION ONLY.
+// makeRequest() below does not perform a network call. It resolves a canned
+// response after a short delay so the UI can be exercised end to end. Every
+// payload is marked simulated: true. A balance reported by this module is the
+// local demo wallet balance, never a figure returned by a real broker.
+
+// Integration Manager
+class IntegrationManager {
+    constructor() {
+---
+            const walletData = {
+                address: walletAddress,
+                // A real private key must never be generated in, or stored by, a
+                // browser. This value is a random string used only to make the
+                // demo look complete. It controls no funds and must be treated
+                // as public.
+                demoPrivateKey: this.generatePrivateKey(),
+                balance: {
+                    USD: 0,

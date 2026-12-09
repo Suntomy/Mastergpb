@@ -1,0 +1,46 @@
+backend.js:15:            // on first run via claimOwner(), which sets the password locally.
+backend.js:70:    claimOwner(password) {
+backend.js:87:    ownerNeedsSetup() {
+backend.js:731:    claimOwner: (password) => db.claimOwner(password),
+backend.js:732:    ownerNeedsSetup: () => db.ownerNeedsSetup()
+=== admin.js 1-40 ===
+// Global Pilgrim Trader - Enhanced Admin Dashboard JavaScript
+// Owner: Olawale Abdul-Ganiyu
+// Contact: adeganglobal@gmail.com, +2349030277275
+
+let currentUser = null;
+let marketUpdateInterval = null;
+
+// Initialize Admin Dashboard
+document.addEventListener('DOMContentLoaded', function() {
+    checkAdminSession();
+    initializeEventListeners();
+    loadDashboardStats();
+    startMarketUpdates();
+});
+
+// Session Management
+function checkAdminSession() {
+    const session = localStorage.getItem('gpt_session');
+    if (session) {
+        currentUser = JSON.parse(session);
+        if (currentUser.role !== 'admin') {
+            alert('Access denied. Admin privileges required.');
+            window.location.href = 'index.html';
+            return;
+        }
+        document.getElementById('adminName').textContent = currentUser.name;
+    } else {
+        window.location.href = 'index.html';
+    }
+}
+
+// Navigation
+function initializeEventListeners() {
+    // Navigation menu
+    const navLinks = document.querySelectorAll('.nav-menu a');
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const sectionId = this.getAttribute('href').substring(1);
+            showSection(sectionId);

@@ -1,0 +1,5 @@
+MISS: '<span class="hash">Simulated result — not a NIBSS lookup</s
+replaced 7
+OK
+828:          $('#neResult').innerHTML = '<div class="notice notice--ok" style="margin:0"><i class="fa-solid fa-circle-check"></i><div><strong>' + esc(r.name) + '</strong><br><span class="mono">' + esc(r.account) + ' · ' + esc(r.bankName) + '</span><br><span class="hash">Simulated result — not a NIBSS lookup</span></div></div>';
+1151:        : 'Test mode — simulated rail');

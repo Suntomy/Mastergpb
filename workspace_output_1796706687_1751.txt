@@ -1,0 +1,3 @@
+- [x] Browser-verify all 12 console sections still render on an empty ledger
+- [x] Portal cards for Live Terminal and Global Rails
+- [x] Build `dist/`, strip sandbox script, deploy

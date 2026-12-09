@@ -1,0 +1,71 @@
+    transferFunds(fromUserId, toAccountNumber, amount) {
+        const fromUser = this.getUserById(fromUserId);
+        const toUser = this.getUserByAccountNumber(toAccountNumber);
+
+        if (!fromUser || !toUser) {
+            return { success: false, message: 'Invalid account' };
+        }
+
+        if (fromUser.balance < amount) {
+            return { success: false, message: 'Insufficient balance' };
+        }
+
+        this.updateBalance(fromUserId, amount, 'debit');
+        this.updateBalance(toUser.id, amount, 'credit');
+
+        // Record transaction
+        this.createTransaction({
+            userId: fromUserId,
+            type: 'transfer',
+            amount: amount,
+            method: 'internal',
+            toAccount: toAccountNumber
+        });
+
+        return { success: true, message: 'Transfer successful' };
+    }
+
+    // Market Data Updates
+    updateMarketData() {
+        const tradingData = this.getTradingData();
+        
+        // Update currency pairs
+        tradingData.marketData.currencyPairs.forEach(pair => {
+            const change = (Math.random() - 0.5) * 0.0010;
+            pair.bid += change;
+            pair.ask = pair.bid + 0.0002;
+            pair.change = (Math.random() - 0.5) * 0.5;
+        });
+
+        // Update cryptocurrencies
+        tradingData.marketData.cryptocurrencies.forEach(crypto => {
+            const change = (Math.random() - 0.5) * 0.02;
+            crypto.price *= (1 + change);
+            crypto.change = (Math.random() - 0.5) * 3;
+        });
+
+        this.saveTradingData(tradingData);
+        return tradingData.marketData;
+    }
+
+    // Authentication
+    authenticateUser(email, password) {
+        const user = this.getUserByEmail(email);
+        if (user && user.password === this.hashPassword(password)) {
+            return { success: true, user: this.sanitizeUser(user) };
+        }
+        return { success: false, message: 'Invalid credentials' };
+    }
+
+    authenticateByAccountNumber(accountNumber, password) {
+        const user = this.getUserByAccountNumber(accountNumber);
+        if (user && user.password === this.hashPassword(password)) {
+            return { success: true, user: this.sanitizeUser(user) };
+        }
+        return { success: false, message: 'Invalid credentials' };
+    }
+
+    sanitizeUser(user) {
+        const { password, ...sanitized } = user;
+        return sanitized;
+    }

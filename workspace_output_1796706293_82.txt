@@ -1,0 +1,7 @@
+// the platform ledger. External settlement requires a connected bank/provider.
+window.GPT_LIVE_FEED = true;
+
+console.log('Global Pilgrim Trader Enhanced Backend Initialized');
+console.log('Owner: Olawale Abdul-Ganiyu');
+console.log('Contact: adeganglobal@gmail.com | +2349030277275');
+console.log('Market data: Coinbase (live). Ledger: local, hash-chained.');OK

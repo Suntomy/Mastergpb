@@ -1,0 +1,17 @@
+=== index.html
+57:      <button class="btn-secondary" onclick="showDemo()">
+210:        not present simulated results as if they were achieved.
+235:          <div><strong style="font-size:.9rem">Label simulations</strong>
+312:    <span>Demonstration environment — no real funds are held or transferred.</span>
+377:        <span>I understand that trading carries risk of loss and that this environment is a demonstration.</span>
+=== indexss.html
+7:<meta name="description" content="Global Pilgrim — one platform for trading, banking and mining operations. Demonstration build.">
+165:            Demonstration build — all balances, fills and settlements are simulated locally in
+179:            <p>Multi-asset execution terminal with live-style pricing, order tickets, position ledger and a symmetric simulation engine.</p>
+325:        <span>&copy; <span id="year"></span> Global Pilgrim. Demonstration environment — no real funds are held or transferred.</span>
+=== trading.html
+=== bank.html
+=== mining.html
+=== account.html
+=== admin.html
+117:                        <div class="terminal-line">[SYSTEM] Environment: SIMULATION (localStorage)</div>

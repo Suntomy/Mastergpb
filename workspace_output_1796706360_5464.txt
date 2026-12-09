@@ -1,0 +1,6 @@
+OK
+=== FINAL SWEEP (product files)
+payments-console.html:87:        <span class="status"><span class="dot warn"></span> Simulated rail</span>
+backend.js:5:// Database Simulation using localStorage
+wallet-backend.js:344:// This build is a front-end demonstration. The flag below is read by the UI so
+sweep done

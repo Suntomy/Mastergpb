@@ -1,0 +1,6 @@
+frontend.js:528:    const marketData = GPTBackend.getMarketData();
+frontend.js:584:        GPTBackend.updateMarketData();
+frontend.js:592:    const marketData = GPTBackend.getMarketData();
+backend.js:533:    updateMarketData() {
+backend.js:641:    getMarketData: () => db.getTradingData().marketData,
+backend.js:642:    updateMarketData: () => db.updateMarketData(),

@@ -1,0 +1,10 @@
+28:function saveSession(user) {
+76:        result = GPTBackend.authenticateUser(email, password);
+78:        result = GPTBackend.authenticateByAccountNumber(email, password);
+87:        saveSession(result.user);
+481:        saveSession(currentUser);
+=== backend auth ===
+637:    authenticateUser(email, password) {
+645:    authenticateByAccountNumber(accountNumber, password) {
+705:    authenticateUser: (email, password) => db.authenticateUser(email, password),
+706:    authenticateByAccountNumber: (accountNumber, password) => db.authenticateByAccountNumber(accountNumber, password),

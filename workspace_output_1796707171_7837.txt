@@ -1,0 +1,58 @@
+    getTradingData: () => db.getTradingData(),
+    getPaymentData: () => db.getPaymentData(),
+    getMarketData: () => db.getTradingData().marketData,
+    updateMarketData: () => db.updateMarketData(),
+    connectMetaTrader: () => db.connectMetaTrader(),
+    disconnectMetaTrader: () => db.disconnectMetaTrader(),
+    getMetaTraderStatus: () => db.getMetaTraderStatus(),
+    generatePassword: () => db.generatePassword(),
+    getAllUsers: () => db.getAllUsers(),
+    getPendingUsers: () => db.getPendingUsers(),
+    getSystemStats: () => db.getSystemStats(),
+    claimOwner: (password) => db.claimOwner(password),
+    ownerNeedsSetup: () => db.ownerNeedsSetup()
+};
+
+// Market data is live from Coinbase. Balances, fills and P&L are recorded in
+// the platform ledger. External settlement requires a connected bank/provider.
+window.GPT_LIVE_FEED = true;
+
+console.log('Global Pilgrim Trader Enhanced Backend Initialized');
+console.log('Owner: Olawale Abdul-Ganiyu');
+=== claim UI anywhere ===
+=== admin.html body ids ===
+24:            <ul class="nav-menu" id="adminNavMenu">
+32:                <span id="adminName">Admin</span>
+34:                <button class="nav-toggle" id="adminNavToggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+42:        <section id="dashboard" class="admin-section active">
+53:                        <p id="totalUsers">0</p>
+62:                        <p id="activeUsers">0</p>
+71:                        <p id="pendingUsers">0</p>
+80:                        <p id="totalBalance">$0</p>
+89:                        <p id="totalProfit">$0</p>
+98:                        <p id="activeTrades">0</p>
+111:                    <div class="terminal-content" id="adminTerminal">
+127:        <section id="users" class="admin-section">
+138:                <div class="user-list" id="pendingUsersList">
+146:                <div class="user-list" id="allUsersList">
+153:        <section id="trades" class="admin-section">
+155:            <div class="trade-list" id="tradeList">
+161:        <section id="payments" class="admin-section">
+163:            <div class="payment-list" id="paymentList">
+169:        <section id="settings" class="admin-section">
+219:    <div id="addUserModal" class="modal">
+223:            <form id="addUserForm" onsubmit="handleAddUser(event)">
+226:                    <input type="text" id="newUserName" required>
+230:                    <input type="email" id="newUserEmail" required>
+234:                    <input type="tel" id="newUserPhone" required>
+238:                    <input type="number" id="newUserBalance" value="0" min="0">
+242:                    <input type="checkbox" id="autoGeneratePassword" checked>
+244:                <div class="form-group" id="passwordGroup" style="display: none;">
+246:                    <input type="password" id="newUserPassword">
+254:    <div id="editBalanceModal" class="modal">
+258:            <form id="editBalanceForm" onsubmit="handleEditBalance(event)">
+259:                <input type="hidden" id="editUserId">
+262:                    <input type="text" id="editUserName" readonly>
+266:                    <input type="text" id="editCurrentBalance" readonly>
+270:                    <select id="balanceAction" required>
+277:                    <input type="number" id="balanceAmount" required min="0">

@@ -1,0 +1,6 @@
+MISSING: index.html#register
+MISSING: regulatory.html#contact
+MISSING: regulatory.html#privacy
+MISSING: regulatory.html#terms
+MISSING: test.html
+done

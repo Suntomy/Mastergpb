@@ -1,0 +1,2 @@
+stripped
+js ok

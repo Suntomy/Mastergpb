@@ -1,0 +1,81 @@
+        const trade = this.createTrade(userId, {
+            symbol: pair.symbol,
+            type: tradeType,
+            lotSize: 0.1, // Default lot size for robot
+            entryPrice: tradeType === 'buy' ? pair.ask : pair.bid,
+            mode: 'robot'
+        });
+
+        // Monitor trade for 6 seconds
+        setTimeout(() => {
+            this.monitorRobotTrade(trade.id, pair);
+        }, 6000);
+    }
+
+    monitorRobotTrade(tradeId, pair) {
+        const tradingData = this.getTradingData();
+        const trade = tradingData.activeTrades.find(t => t.id === tradeId);
+
+        if (!trade) return;
+
+        // Symmetric random walk. There is no bias toward profit: a simulated
+        // strategy that is engineered to win every cycle would misrepresent
+        // what trading actually is, and would be indefensible if shown to a
+        // prospective client as evidence of performance.
+        const priceChange = (Math.random() - 0.5) * 0.0020;
+        const currentPrice = trade.type === 'buy'
+            ? pair.ask + priceChange
+            : pair.bid - priceChange;
+
+        // Calculate profit
+        const profit = trade.type === 'buy' 
+            ? (currentPrice - trade.entryPrice) * trade.lotSize * 100000 
+            : (trade.entryPrice - currentPrice) * trade.lotSize * 100000;
+
+        // Close on either threshold. Wins and losses are treated identically;
+        // the cycle does not reopen a winning trade just to compound a number.
+        if (profit >= 0.02) {
+            this.closeTrade(tradeId, currentPrice);
+        } else if (profit <= -0.02) {
+            // Stop loss - close trade
+            this.closeTrade(tradeId, currentPrice);
+        } else {
+            // Continue monitoring
+            setTimeout(() => {
+                this.monitorRobotTrade(tradeId, pair);
+            }, 6000);
+=== 640-670
+    getPaymentData: () => db.getPaymentData(),
+    getMarketData: () => db.getTradingData().marketData,
+    updateMarketData: () => db.updateMarketData(),
+    connectMetaTrader: () => db.connectMetaTrader(),
+    disconnectMetaTrader: () => db.disconnectMetaTrader(),
+    getMetaTraderStatus: () => db.getMetaTraderStatus(),
+    generatePassword: () => db.generatePassword(),
+    getAllUsers: () => db.getAllUsers(),
+    getPendingUsers: () => db.getPendingUsers(),
+    getSystemStats: () => db.getSystemStats(),
+    claimOwner: (password) => db.claimOwner(password),
+    ownerNeedsSetup: () => db.ownerNeedsSetup()
+};
+
+// This build runs entirely in the browser against localStorage. Every balance,
+// fill and P&L figure is simulated. Nothing here moves real money.
+window.GPT_SIMULATION = true;
+
+console.log('Global Pilgrim Trader Enhanced Backend Initialized');
+console.log('Owner: Olawale Abdul-Ganiyu');
+console.log('Contact: adeganglobal@gmail.com | +2349030277275');
+console.log('Environment: SIMULATION — no real funds. Balances are local and reset with browser storage.');=== grep price gen
+93:        return 'GPT-' + Math.random().toString(36).substr(2, 9).toUpperCase();
+99:            accountNumber = Math.floor(1000000000 + Math.random() * 9000000000).toString();
+323:        const pair = marketData.currencyPairs[Math.floor(Math.random() * marketData.currencyPairs.length)];
+326:        const trend = Math.random() > 0.5 ? 'up' : 'down';
+354:        const priceChange = (Math.random() - 0.5) * 0.0020;
+538:            const change = (Math.random() - 0.5) * 0.0010;
+541:            pair.change = (Math.random() - 0.5) * 0.5;
+546:            const change = (Math.random() - 0.5) * 0.02;
+548:            crypto.change = (Math.random() - 0.5) * 3;
+583:            password += charset.charAt(Math.floor(Math.random() * charset.length));
+656:window.GPT_SIMULATION = true;
+661:console.log('Environment: SIMULATION — no real funds. Balances are local and reset with browser storage.');

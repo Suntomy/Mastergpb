@@ -1,0 +1,35 @@
+function simBanner() {
+    return `
+        <div class="sim-banner">
+            <i class="fas fa-flask"></i>
+            Simulation environment — balances, fills and P&L are generated locally.
+            No real funds are held, deposited or withdrawn.
+        </div>`;
+--- 420-430
+            <div class="card" id="funds">
+                <div class="card-head"><div><h3>Funds</h3><div class="sub">Practice ledger</div></div></div>
+                <div class="card-body">
+                    <div class="payment-info">
+                        <i class="fas fa-circle-info"></i>
+                        Deposits in this build are simulated ledger entries. No payment provider is
+                        connected and no card is charged.
+                    </div>
+                    <div class="payment-options">
+                        <button onclick="showDepositModal()" class="btn-deposit btn-block">Deposit</button>
+                        <button onclick="showWithdrawModal()" class="btn-withdraw btn-block">Withdraw</button>
+--- 452-460
+                    <span class="terminal-status" id="terminalStatus">ready</span>
+                </div>
+                <div class="terminal-content" id="tradingTerminal">
+                    <div class="terminal-line info">Terminal initialised</div>
+                    <div class="terminal-line info">Market feed: simulated</div>
+                    <div class="terminal-line info">Environment: SIMULATION — no real funds</div>
+                </div>
+            </div>
+        </div>
+--- 905-910
+console.log('Global Pilgrim Trader Enhanced Frontend Initialized');
+console.log('Owner: Olawale Abdul-Ganiyu');
+console.log('Contact: adeganglobal@gmail.com | +2349030277275');
+console.log('Environment: SIMULATION — balances, fills and P&L are generated locally.');
+console.log('No real funds are held, deposited or withdrawn by this build.');

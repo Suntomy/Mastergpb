@@ -1,0 +1,37 @@
+=== OWNER ACCOUNT (backend.js) ===
+            // A hardcoded credential would be identical for every deployment
+            // and could never be revoked, so there is deliberately none here.
+            const adminAccount = {
+                id: 'ADMIN001',
+                accountNumber: '0022345678',
+                name: 'Olawale Abdul-Ganiyu',
+                email: 'adeganglobal@gmail.com',
+                phone: '+2349030277275',
+                password: null,
+                mustSetPassword: true,
+                role: 'admin',
+                balance: 0,
+                profit: 0,
+                status: 'approved',
+                serialNumber: this.generateSerialNumber(),
+
+=== IS THERE ANY UI THAT CALLS claimOwner()? ===
+NONE — no page ever calls it
+
+=== WHAT admin.html DOES WITH NO SESSION ===
+
+// Session Management
+function checkAdminSession() {
+    const session = localStorage.getItem('gpt_session');
+    if (session) {
+        currentUser = JSON.parse(session);
+        if (currentUser.role !== 'admin') {
+            alert('Access denied. Admin privileges required.');
+            window.location.href = 'index.html';
+            return;
+        }
+        document.getElementById('adminName').textContent = currentUser.name;
+    } else {
+        window.location.href = 'index.html';
+    }
+}

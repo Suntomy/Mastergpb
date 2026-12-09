@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050d1a">
+<meta name="gp-build" content="GP-2026-CORE">
+<title>Global Pilgrim — Sign in</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .auth-wrap{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr}
+  .auth-left{
+    position:relative;padding:56px;display:flex;flex-direction:column;justify-content:space-between;
+    background:linear-gradient(160deg,#0a1f38,#050d1a 70%);border-right:1px solid var(--line);
+    overflow:hidden;
+  }
+  .auth-left::before{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(217,173,80,.05) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(217,173,80,.05) 1px,transparent 1px);
+=== auth css files ===
+admin.css
+live-trading.css
+payments.css
+styles.css
+=== auth-wrap defined where ===

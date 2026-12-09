@@ -1,0 +1,28 @@
+        messageDiv.classList.remove('show');
+        setTimeout(() => messageDiv.remove(), 300);
+    }, 3600);
+}
+
+function showDemo() {
+    alert('Demo mode coming soon! Register for a full account to access all features.');
+}
+
+// Event Listeners
+function initializeEventListeners() {
+    // Close modals when clicking outside
+    window.onclick = function(event) {
+        if (event.target.classList.contains('modal')) {
+            event.target.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    };
+
+    document.addEventListener('keydown', function(event) {
+        if (event.key !== 'Escape') return;
+        document.querySelectorAll('.modal.active').forEach(m => m.classList.remove('active'));
+        document.body.style.overflow = '';
+    });
+}
+
+// Initialize
+console.log('Global Pilgrim Trader Enhanced Frontend Initialized');

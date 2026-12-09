@@ -1,0 +1,16 @@
+wallet-backend.js done
+integration.js done
+wallet-frontend.js done
+wallet-backend.js OK
+integration.js OK
+wallet-frontend.js OK
+wallet-backend.js:213:        // Simulate MoneyPoint API call
+wallet-backend.js:227:        // Simulate bank transfer
+wallet-backend.js:250:        // Simulate connection to trading platform
+wallet-backend.js:266:        // Simulate withdrawal from trading platform
+wallet-backend.js:284:        // Simulate deposit to trading platform
+wallet-backend.js:302:        // Simulate getting trading balance
+wallet-backend.js:346:window.GPB_SIMULATION = true;
+wallet-backend.js:350:console.log('Environment: SIMULATION — no real funds, no blockchain, no provider calls.');
+integration.js:242:        // be exercised. The balance reported is read from the local demo wallet
+integration.js:257:                    message: 'Simulated response — no request was sent',

@@ -1,0 +1,45 @@
+   - Webhook signatures are real HMAC-SHA512 via WebCrypto.
+   - API keys are generated with crypto.getRandomValues.
+   - Voice alarms fire only for VERIFIED (posted) events.
+
+   WHAT IS SIMULATED
+   - The upstream rail (NUBAN issuance, name enquiry, NIP transfer, card
+     acquiring). Every simulated result is tagged `simulated:true` and the UI
+     labels it. Replace the SimulatedRail adapter with a provider adapter to
+     go live.
+   ========================================================================== */
+(function () {
+  'use strict';
+
+--- 185-215
+    if (!S.webhook.endpoint || !S.webhook.secret) return null;
+    const body = JSON.stringify(payload);
+    const sig = await hmac512(S.webhook.secret, body);
+    const delivery = {
+      id: uid('wh'), ts: now(), event: eventName, url: S.webhook.endpoint,
+      status: 200, attempt: 1, sig: sig, body: body,
+      simulated: true,
+      note: 'No network request was made. Signature is real; delivery is simulated.'
+    };
+    S.webhook.deliveries.unshift(delivery);
+    if (S.webhook.deliveries.length > 60) S.webhook.deliveries.length = 60;
+    save();
+    return delivery;
+  }
+
+  /* ---------------------------------------------------------------- simulated rail */
+  const SimulatedRail = {
+    /**
+     * Deterministic pseudo name-enquiry. NOT NIBSS. A real implementation calls
+     * the provider's /bank/account/resolve endpoint and returns the registered name.
+     */
+    async nameEnquiry(account, bank) {
+      if (!/^\d{10}$/.test(account)) throw new Error('Account number must be exactly 10 digits.');
+      if (!bankName(bank) || bankName(bank) === 'Unknown bank') throw new Error('Select a valid bank code.');
+      const names = ['ADEBAYO O OLUWASEUN', 'CHINEDU M OKAFOR', 'FATIMA A BELLO', 'EMEKA P NWOSU', 'GRACE T ADEYEMI', 'IBRAHIM S MUSA', 'NGOZI C EZE', 'TUNDE K BALOGUN'];
+      const idx = Number(account.slice(-2)) % names.length;
+      return { simulated: true, account: account, bank: bank, bankName: bankName(bank), name: names[idx], reference: uid('ne') };
+    },
+    async createVirtualAccount(merchant) {
+      const n = String(Math.floor(Math.random() * 9000000000) + 1000000000);
+      return { simulated: true, accountNumber: n, bank: 'Providus Bank', bankCode: '101', accountName: 'GPB / ' + merchant };

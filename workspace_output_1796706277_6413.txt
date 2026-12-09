@@ -1,0 +1,101 @@
+
+        return trade;
+    }
+
+    // Robot Trading Logic with Real Profit Generation
+    startRobotTrading(userId) {
+        const tradingData = this.getTradingData();
+        
+        // Check if robot is already running for this user
+        if (tradingData.activeTrades.some(t => t.userId === userId && t.mode === 'robot')) {
+            return { success: false, message: 'Robot trading already active' };
+        }
+
+        // Start robot trading cycle
+        this.robotTradingCycle(userId);
+        return { success: true, message: 'Robot trading started' };
+    }
+
+    robotTradingCycle(userId) {
+        const tradingData = this.getTradingData();
+        const marketData = tradingData.marketData;
+
+        // Select a random currency pair
+        const pair = marketData.currencyPairs[Math.floor(Math.random() * marketData.currencyPairs.length)];
+        
+        // Analyze market trend (simplified)
+        const trend = Math.random() > 0.5 ? 'up' : 'down';
+        const tradeType = trend === 'up' ? 'buy' : 'sell';
+
+        // Create trade
+        const trade = this.createTrade(userId, {
+            symbol: pair.symbol,
+            type: tradeType,
+            lotSize: 0.1, // Default lot size for robot
+            entryPrice: tradeType === 'buy' ? pair.ask : pair.bid,
+            mode: 'robot'
+        });
+
+        // Monitor trade for 6 seconds
+        setTimeout(() => {
+            this.monitorRobotTrade(trade.id, pair);
+        }, 6000);
+    }
+
+    monitorRobotTrade(tradeId, pair) {
+        const tradingData = this.getTradingData();
+        const trade = tradingData.activeTrades.find(t => t.id === tradeId);
+
+        if (!trade) return;
+
+        // Symmetric random walk. There is no bias toward profit: a simulated
+        // strategy that is engineered to win every cycle would misrepresent
+        // what trading actually is, and would be indefensible if shown to a
+        // prospective client as evidence of performance.
+        const priceChange = (Math.random() - 0.5) * 0.0020;
+        const currentPrice = trade.type === 'buy'
+            ? pair.ask + priceChange
+            : pair.bid - priceChange;
+
+        // Calculate profit
+        const profit = trade.type === 'buy' 
+            ? (currentPrice - trade.entryPrice) * trade.lotSize * 100000 
+            : (trade.entryPrice - currentPrice) * trade.lotSize * 100000;
+
+        // Close on either threshold. Wins and losses are treated identically;
+        // the cycle does not reopen a winning trade just to compound a number.
+        if (profit >= 0.02) {
+            this.closeTrade(tradeId, currentPrice);
+        } else if (profit <= -0.02) {
+            // Stop loss - close trade
+            this.closeTrade(tradeId, currentPrice);
+        } else {
+            // Continue monitoring
+            setTimeout(() => {
+                this.monitorRobotTrade(tradeId, pair);
+            }, 6000);
+        }
+    }
+
+    // MetaTrader Terminal Connection
+    connectMetaTrader() {
+        const tradingData = this.getTradingData();
+        tradingData.metaTraderConnected = true;
+        tradingData.metaTraderTerminalId = 'MT-' + Date.now();
+        this.saveTradingData(tradingData);
+        return { 
+            success: true, 
+            terminalId: tradingData.metaTraderTerminalId,
+            message: 'Connected to MetaTrader Terminal'
+        };
+    }
+
+    disconnectMetaTrader() {
+        const tradingData = this.getTradingData();
+        tradingData.metaTraderConnected = false;
+        tradingData.metaTraderTerminalId = null;
+        this.saveTradingData(tradingData);
+        return { success: true, message: 'Disconnected from MetaTrader Terminal' };
+    }
+
+    getMetaTraderStatus() {

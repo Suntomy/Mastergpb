@@ -1,0 +1,20 @@
+31:    .portal-card {
+45:    .portal-card::after {
+54:    .portal-card:hover {
+59:    .portal-card:hover::after { opacity: 1; }
+61:    .portal-card .pc-icon {
+72:    .portal-card h3 {
+79:    .portal-card p {
+85:    .portal-card .pc-go {
+97:    .portal-card .pc-go i { transition: transform var(--fast); }
+98:    .portal-card:hover .pc-go i { transform: translateX(4px); }
+176:        <a href="index.html" class="portal-card">
+183:        <a href="trading.html" class="portal-card">
+190:        <a href="bank.html" class="portal-card">
+197:        <a href="mining.html" class="portal-card">
+204:        <a href="payments-console.html" class="portal-card">
+206:            <h3>Pay Console</h3>
+211:        <a href="payment.html" class="portal-card">
+218:        <a href="assistant.html" class="portal-card">
+233:        <a href="login.html" class="portal-card">
+240:        <a href="account.html" class="portal-card">

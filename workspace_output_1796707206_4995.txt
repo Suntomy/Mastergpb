@@ -1,0 +1,18 @@
+56:<div class="auth-wrap">
+58:  <aside class="auth-left">
+59:    <div class="row" style="gap:12px">
+60:      <svg class="emblem sm" viewBox="0 0 100 100" aria-hidden="true">
+75:      <div class="auth-points">
+76:        <div><span class="tick">◆</span><div><b>Passwords hashed, never stored</b>PBKDF2-SHA256 with 120,000 iterations and a per-user salt.</div></div>
+77:        <div><span class="tick">◆</span><div><b>Verification before funds</b>No financial service is enabled until identity verification is complete.</div></div>
+78:        <div><span class="tick">◆</span><div><b>Full activity trail</b>Every sign-in, change and export is recorded against your profile.</div></div>
+83:      © <span class="yr"></span> Global Pilgrim Group<br>
+88:  <main class="auth-right">
+89:    <div class="auth-card">
+=== styles available ===
+927:.card {
+935:.card-head {
+943:.card-head h3 { font-size: 0.98rem; }
+944:.card-head .sub { font-size: 0.76rem; color: var(--ink-4); margin-top: 2px; }
+945:.card-body { padding: 22px; }
+946:.card-body--flush { padding: 0; }

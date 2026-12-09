@@ -1,0 +1,28 @@
+18:    const session = localStorage.getItem('gpt_session');
+19:    if (session) {
+20:        currentUser = JSON.parse(session);
+21:        if (currentUser.role !== 'admin') {
+164:                <h4>${user.name} ${user.role === 'admin' ? '<span class="admin-badge">ADMIN</span>' : ''}</h4>
+180:                ${user.role !== 'admin' ? `
+474:    localStorage.removeItem('gpt_session');
+=== backend users ===
+34:            // Initialize users array
+35:            const users = [adminAccount];
+54:            localStorage.setItem('gpt_users', JSON.stringify(users));
+144:        return JSON.parse(localStorage.getItem('gpt_users')) || [];
+148:        const users = this.getUsers();
+149:        return users.find(user => user.id === id);
+153:        const users = this.getUsers();
+154:        return users.find(user => user.email === email);
+158:        const users = this.getUsers();
+159:        return users.find(user => user.accountNumber === accountNumber);
+162:    createUser(userData) {
+163:        const users = this.getUsers();
+179:        users.push(newUser);
+180:        localStorage.setItem('gpt_users', JSON.stringify(users));
+185:        const users = this.getUsers();
+186:        const index = users.findIndex(user => user.id === userId);
+188:            users[index] = { ...users[index], ...updates };
+189:            localStorage.setItem('gpt_users', JSON.stringify(users));
+190:            return users[index];
+196:        const users = this.getUsers();

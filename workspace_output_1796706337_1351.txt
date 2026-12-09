@@ -1,0 +1,12 @@
+replaced 10
+OK
+597:            '<div class="drop" id="slipDrop"><i class="fa-solid fa-cloud-arrow-up"></i><b>Drop a slip image or click to browse</b><small>PNG, JPG or PDF · stored locally for this demo</small></div>' +
+782:          const va = await SimulatedRail.createVirtualAccount(S.merchant.name);
+784:          toast('Virtual account issued (simulated)', 'ok');
+818:            status: 'success', ledger_entry: e.seq, simulated: true
+827:          const r = await SimulatedRail.nameEnquiry(acc, bank);
+828:          $('#neResult').innerHTML = '<div class="notice notice--ok" style="margin:0"><i class="fa-solid fa-circle-check"></i><div><strong>' + esc(r.name) + '</strong><br><span class="mono">' + esc(r.account) + ' · ' + esc(r.bankName) + '</span><br><span class="hash">Simulated result — not a NIBSS lookup</span></div></div>';
+843:          const r = await SimulatedRail.initiateTransfer({ acc: acc, bank: bank, amount: amt });
+857:          await fireWebhook('transfer.pending', { event: 'transfer.pending', reference: t.ref, amount: amt, fee: fee, beneficiary: { name: name, account: acc, bank: bankName(bank) }, status: 'pending', simulated: true });
+872:          await fireWebhook('transfer.successful', { event: 'transfer.successful', reference: t.ref, amount: t.amount, beneficiary: { name: t.beneficiary, account: t.account, bank: t.bankName }, status: 'success', simulated: true });
+890:          const d = await fireWebhook('webhook.test', { event: 'webhook.test', reference: 'EVT-TEST', sent_at: now(), simulated: true });

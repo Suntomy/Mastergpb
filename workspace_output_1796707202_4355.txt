@@ -1,0 +1,7 @@
+12:    loadDashboardStats();
+26:        document.getElementById('adminName').textContent = currentUser.name;
+85:            loadDashboardStats();
+100:function loadDashboardStats() {
+233:        loadDashboardStats();
+---
+531

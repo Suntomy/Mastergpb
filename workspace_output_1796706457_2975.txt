@@ -1,0 +1,40 @@
+        <a href="index.html" class="portal-card">
+            <div class="pc-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Global Pilgrim Trader</h3>
+            <p>Multi-asset execution terminal with live market pricing, order tickets, position ledger and a matching engine.</p>
+            <div class="pc-go">Open terminal <i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a href="trading.html" class="portal-card">
+            <div class="pc-icon"><i class="fas fa-chart-simple"></i></div>
+            <h3>Global Pilgrim Trading</h3>
+            <p>Markets overview, instrument specifications and the trading desk view for the group's brokerage operation.</p>
+            <div class="pc-go">View markets <i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a href="bank.html" class="portal-card">
+            <div class="pc-icon"><i class="fas fa-building-columns"></i></div>
+            <h3>Global Pilgrim Bank</h3>
+            <p>Accounts, transfers and settlement surfaces presented with the same typography and component system.</p>
+            <div class="pc-go">Enter banking <i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a href="mining.html" class="portal-card">
+            <div class="pc-icon"><i class="fas fa-gem"></i></div>
+            <h3>Global Pilgrim Mining</h3>
+            <p>Operations dashboard for extraction, assay reporting and commodity settlement workflows.</p>
+            <div class="pc-go">View operations <i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a href="payments-console.html" class="portal-card">
+            <div class="pc-icon"><i class="fas fa-money-check-dollar"></i></div>
+            <h3>Pay Console</h3>
+            <p>Merchant console: double-entry ledger, collections, disbursements, HMAC-signed webhooks, KYC and maker-checker approvals.</p>
+            <div class="pc-go">Open console <i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <a href="payment.html" class="portal-card">
+            <div class="pc-icon"><i class="fas fa-credit-card"></i></div>
+            <h3>Payments</h3>
+            <p>Customer-facing collection interface. Provider integration is optional and disabled in this build.</p>
+            <div class="pc-go">Open payments <i class="fas fa-arrow-right"></i></div>
