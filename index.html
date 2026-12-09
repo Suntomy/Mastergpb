@@ -3,151 +3,354 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#050d1a">
-<meta name="gp-build" content="GP-2026-CORE">
-<meta name="description" content="Global Pilgrim — banking, trading and mining operations. A Global Pilgrim Group platform in association with Adegan Global Enterprise.">
-<title>Global Pilgrim — Bank · Trading · Mining</title>
-<link rel="stylesheet" href="styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23071426' stroke='%23d9ad50' stroke-width='1.5'/%3E%3Cpath d='M16 6a10 10 0 100 20 10 10 0 000-20zm0 2c1.6 0 3 3.6 3 8s-1.4 8-3 8-3-3.6-3-8 1.4-8 3-8z' fill='%23d9ad50'/%3E%3C/svg%3E">
+<title>Global Pilgrim Group — Bank · Trade · Mining</title>
+<meta name="description" content="Global Pilgrim Group unifies Global Pilgrim Bank Plc, Global Pilgrim Trade and Global Pilgrim Mining on one secure core: real-time ledger, interbank transfers, live trading terminals and Pilgrim Coin mining.">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+<link rel="stylesheet" href="assets/css/support.css">
 </head>
-<body>
+<body data-page="home">
 
-<div class="cover">
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <div class="brand-mark">GP</div>
+      <div class="brand-text">
+        <b>Global Pilgrim Group</b>
+        <span>Bank · Trade · Mining</span>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="bank.html" data-nav="bank">Section A · Bank</a>
+      <a href="trading.html" data-nav="trading">Section B · Trading</a>
+      <a href="mining.html" data-nav="mining">Section C · Mining</a>
+      <a href="gpay-wallet.html" data-nav="gpay">Pay & Crypto</a>
+      <a href="robot.html" data-nav="robot">Robot</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost btn-sm" href="bank.html?auth=login">Sign in</a>
+      <a class="btn btn-gold btn-sm" href="bank.html?auth=register">Open account</a>
+      <button class="nav-toggle" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
 
-  <!-- ── top bar ─────────────────────────────────────────────── -->
-  <header class="cover-top">
-    <div class="grp">
-      <svg class="emblem sm" viewBox="0 0 100 100" aria-hidden="true">
-        <defs>
-          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#e8c87a"/><stop offset="1" stop-color="#b8903a"/>
-          </linearGradient>
-        </defs>
-        <circle cx="50" cy="50" r="30" fill="none" stroke="url(#g1)" stroke-width="1.6"/>
-        <circle cx="50" cy="50" r="30" fill="none" stroke="url(#g1)" stroke-width=".6" opacity=".5"/>
-        <path d="M50 20a30 30 0 000 60 30 30 0 000-60zm0 3c5 0 9 12 9 27s-4 27-9 27-9-12-9-27 4-27 9-27z"
-              fill="none" stroke="url(#g1)" stroke-width="1.1"/>
-        <path d="M21 42h58M21 58h58" stroke="url(#g1)" stroke-width="1.1" fill="none"/>
-        <path d="M50 20v60" stroke="url(#g1)" stroke-width=".8" opacity=".7"/>
-      </svg>
-      <div>
-        <div class="wordmark">GLOBAL PILGRIM</div>
-        <div class="sub">Bank · Trading · Mining</div>
+<section class="cover-hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow">Global Pilgrim Mother Bank Plc · Official group platform</div>
+      <h1>One group.<br><span class="grad-text">Three engines.</span><br>Every financial frontier.</h1>
+      <p class="lead">
+        Global Pilgrim Group brings banking, capital markets and digital asset mining onto a single
+        real-time core. Open a ten-digit Global Pilgrim account, move money across every Nigerian bank
+        and microfinance institution, trade global markets with a supervised robot, and mine Pilgrim Coin
+        around the clock — all under one identity, one ledger, one security standard.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-gold btn-lg" href="bank.html?auth=register">Open a Global Pilgrim account</a>
+        <a class="btn btn-ghost btn-lg" href="trading.html">Enter the trading terminal</a>
+      </div>
+      <div class="hero-trust">
+        <div><b>10-digit</b><span>Auto-issued accounts</span></div>
+        <div><b>58+</b><span>Nigerian banks &amp; MFBs</span></div>
+        <div><b>24/7</b><span>Pilgrim Coin mining</span></div>
+        <div><b>3</b><span>Integrated business sections</span></div>
       </div>
     </div>
-    <nav>
-      <a href="regulatory.html">Regulatory</a>
-      <a href="bank.html" data-pass>Banking</a>
-      <a href="trading.html" data-pass>Trading</a>
-      <a href="mining.html" data-pass>Mining</a>
-      <a href="assistant.html">Assistant</a>
-      <a href="login.html">Sign in</a>
-      <a href="account.html">Account</a>
-    </nav>
-  </header>
 
-  <!-- ── hero ────────────────────────────────────────────────── -->
-  <section class="cover-hero">
-    <svg class="crest" viewBox="0 0 120 120" aria-hidden="true">
-      <defs>
-        <linearGradient id="crestGold" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#f0d79a"/>
-          <stop offset=".5" stop-color="#d9ad50"/>
-          <stop offset="1" stop-color="#a87f2e"/>
-        </linearGradient>
-      </defs>
-      <!-- laurel left -->
-      <path d="M34 96c-9-10-13-24-11-38" fill="none" stroke="url(#crestGold)" stroke-width="1.4"/>
-      <g fill="url(#crestGold)" opacity=".9">
-        <ellipse cx="30" cy="72" rx="5" ry="2.6" transform="rotate(-40 30 72)"/>
-        <ellipse cx="27" cy="82" rx="5" ry="2.6" transform="rotate(-25 27 82)"/>
-        <ellipse cx="30" cy="90" rx="5" ry="2.6" transform="rotate(-8 30 90)"/>
-        <ellipse cx="35" cy="96" rx="5" ry="2.6" transform="rotate(12 35 96)"/>
-      </g>
-      <!-- laurel right -->
-      <path d="M86 96c9-10 13-24 11-38" fill="none" stroke="url(#crestGold)" stroke-width="1.4"/>
-      <g fill="url(#crestGold)" opacity=".9">
-        <ellipse cx="90" cy="72" rx="5" ry="2.6" transform="rotate(40 90 72)"/>
-        <ellipse cx="93" cy="82" rx="5" ry="2.6" transform="rotate(25 93 82)"/>
-        <ellipse cx="90" cy="90" rx="5" ry="2.6" transform="rotate(8 90 90)"/>
-        <ellipse cx="85" cy="96" rx="5" ry="2.6" transform="rotate(-12 85 96)"/>
-      </g>
-      <!-- globe -->
-      <circle cx="60" cy="52" r="26" fill="none" stroke="url(#crestGold)" stroke-width="1.8"/>
-      <path d="M60 26a26 26 0 000 52 26 26 0 000-52zm0 2.6c4.4 0 8 10.4 8 23.4s-3.6 23.4-8 23.4-8-10.4-8-23.4 3.6-23.4 8-23.4z"
-            fill="none" stroke="url(#crestGold)" stroke-width="1.1"/>
-      <path d="M34 45h52M34 59h52" stroke="url(#crestGold)" stroke-width="1.1" fill="none"/>
-      <path d="M60 26v52" stroke="url(#crestGold)" stroke-width=".8" opacity=".65"/>
-      <!-- base -->
-      <path d="M52 84h16l-2 6H54z" fill="url(#crestGold)" opacity=".85"/>
-      <circle cx="60" cy="94" r="1.8" fill="url(#crestGold)"/>
-    </svg>
+    <div class="owner-stage">
+      <div class="owner-brand-frame">
+        <img src="assets/img/owner-brand.jpg" alt="Global Pilgrim Mother Bank Plc official brand feature with the founder">
+        <div class="owner-tag">
+          <div class="brand-mark" style="width:34px;height:34px;border-radius:9px;font-size:.72rem">GPB</div>
+          <div>
+            <b>Global Pilgrim Mother Bank Plc</b>
+            <span>Financial hope for a better tomorrow</span>
+          </div>
+        </div>
+      </div>
+      <div class="owner-seal">EST.<br>GPB<br>OFFICIAL</div>
+      <div class="owner-portrait-card">
+        <img src="assets/img/owner-portrait.jpg" alt="Owner and Group Chairman of Global Pilgrim Group">
+        <div class="cap">
+          <b>Owner &amp; Group Chairman</b>
+          <span>Global Pilgrim Group</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <div class="eyebrow">Est. Nigeria · International Operations</div>
-    <h1 class="group">Global <strong>Pilgrim</strong></h1>
-    <div class="rule"></div>
-    <p class="tagline">
-      Three institutions, one standard of trust. Banking, capital markets and
-      resource extraction operating under a single governance framework,
-      built for cross-border commerce.
-    </p>
-    <div class="partner">In association with <b>Adegan Global Enterprise</b></div>
-  </section>
-
-  <!-- ── three portals ───────────────────────────────────────── -->
-  <section class="portals">
-
-    <a class="portal" href="bank.html" data-pass>
-      <svg class="seal" viewBox="0 0 40 40" aria-hidden="true">
-        <circle cx="20" cy="20" r="18" fill="none" stroke="#d9ad50" stroke-width="1"/>
-        <path d="M20 10l9 5v3H11v-3z" fill="#d9ad50" opacity=".85"/>
-        <path d="M13 20h2v8h-2zM19 20h2v8h-2zM25 20h2v8h-2z" fill="#d9ad50" opacity=".85"/>
-        <path d="M10 30h20v2H10z" fill="#d9ad50" opacity=".85"/>
-      </svg>
-      <div class="idx">DIVISION 01</div>
-      <h2>Global Pilgrim Bank</h2>
-      <p>Deposit accounts, corporate treasury, domestic and cross-border settlement, cards and trade finance.</p>
-      <div class="go">Enter banking <span class="arw">→</span></div>
-    </a>
-
-    <a class="portal" href="trading.html" data-pass>
-      <svg class="seal" viewBox="0 0 40 40" aria-hidden="true">
-        <circle cx="20" cy="20" r="18" fill="none" stroke="#d9ad50" stroke-width="1"/>
-        <path d="M11 26l6-7 4 4 8-10" fill="none" stroke="#d9ad50" stroke-width="1.6" stroke-linecap="round"/>
-        <circle cx="29" cy="13" r="1.8" fill="#d9ad50"/>
-      </svg>
-      <div class="idx">DIVISION 02</div>
-      <h2>Global Pilgrim Trading</h2>
-      <p>Institutional terminal for equities, FX, commodities and digital assets, with risk and custody controls.</p>
-      <div class="go">Enter terminal <span class="arw">→</span></div>
-    </a>
-
-    <a class="portal" href="mining.html" data-pass>
-      <svg class="seal" viewBox="0 0 40 40" aria-hidden="true">
-        <circle cx="20" cy="20" r="18" fill="none" stroke="#d9ad50" stroke-width="1"/>
-        <path d="M13 27l7-14 7 14z" fill="none" stroke="#d9ad50" stroke-width="1.4"/>
-        <path d="M16.5 21h7" stroke="#d9ad50" stroke-width="1.2"/>
-      </svg>
-      <div class="idx">DIVISION 03</div>
-      <h2>Global Pilgrim Mining</h2>
-      <p>Licensed mineral extraction, site operations telemetry, offtake settlement and production reporting.</p>
-      <div class="go">Enter operations <span class="arw">→</span></div>
-    </a>
-
-  </section>
-
-  <!-- ── footer ──────────────────────────────────────────────── -->
-  <footer class="cover-foot">
-    <div><span class="dot"></span>Regulatory status: see <a href="regulatory.html" style="color:#d9ad50">Regulatory &amp; Licensing</a></div>
-    <div>© <span id="yr">2026</span> Global Pilgrim Group · Owner: Olawale Abdul-Ganiyu Adeshina</div>
-  </footer>
-
+<div class="ticker" aria-label="Live market snapshot">
+  <div class="ticker-track" id="tickerTrack"></div>
 </div>
 
-<script src="guard.js"></script>
-<script src="console.ninja.js"></script>
-<script src="auth.js"></script>
-<script src="app.js"></script>
-<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<section class="section" id="sections">
+  <div class="wrap">
+    <div class="row-between wrap-flex mb-3">
+      <div>
+        <div class="eyebrow">The three business sections</div>
+        <h2>Everything the group operates, in one place.</h2>
+        <p class="lead">Each section runs on the same identity, ledger and security core — and each one is complete in its own right.</p>
+      </div>
+      <a class="btn btn-ghost" href="admin.html">Master administration →</a>
+    </div>
+
+    <div class="grid g-3">
+      <article class="card card-hover section-card">
+        <div class="num"><span>SECTION A</span><span class="badge badge-gold">Banking</span></div>
+        <div class="section-icon">🏦</div>
+        <h3>Global Pilgrim Bank</h3>
+        <p class="muted small">A full-service core banking engine with central, commercial and microfinance coverage.</p>
+        <ul>
+          <li>Ten-digit account generation &amp; KYC onboarding</li>
+          <li>NIP transfers to every Nigerian bank &amp; MFB</li>
+          <li>Deposits by card, transfer, USSD, ATM, crypto, PayPal &amp; gift card</li>
+          <li>Double-entry general ledger with maker–checker</li>
+          <li>Statements, receipts, alerts &amp; voice notifications</li>
+        </ul>
+        <a class="btn btn-gold" href="bank.html">Open Section A →</a>
+      </article>
+
+      <article class="card card-hover section-card">
+        <div class="num"><span>SECTION B</span><span class="badge badge-blue">Markets</span></div>
+        <div class="section-icon">📈</div>
+        <h3>Global Pilgrim Trade</h3>
+        <p class="muted small">A live multi-asset terminal with manual execution and an always-on robot desk.</p>
+        <ul>
+          <li>Crypto, forex, stocks, indices, commodities, futures &amp; options</li>
+          <li>1s to 1Y candlestick charting with indicators</li>
+          <li>Robot trading across every market simultaneously</li>
+          <li>Profit balance sweeps from $0.05, never re-used as capital</li>
+          <li>Withdraw profit to bank, GPB or crypto wallet</li>
+        </ul>
+        <a class="btn btn-gold" href="trading.html">Open Section B →</a>
+      </article>
+
+      <article class="card card-hover section-card">
+        <div class="num"><span>SECTION C</span><span class="badge badge-amber">Digital assets</span></div>
+        <div class="section-icon">⛏️</div>
+        <h3>Global Pilgrim Mining</h3>
+        <p class="muted small">Non-stop Pilgrim Coin mining with a multi-currency wallet treasury.</p>
+        <ul>
+          <li>Pilgrim Coin (PGC) primary mining engine</li>
+          <li>Six wallets: PGC, BTC, ETH, LTC, USDT &amp; TON</li>
+          <li>Mining continues online and offline until stopped</li>
+          <li>Convert mined value to crypto, cash or bank transfer</li>
+          <li>Master-administrator controlled mining desk</li>
+        </ul>
+        <a class="btn btn-gold" href="mining.html">Open Section C →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm" style="background:rgba(4,12,24,.45);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="grid g-4">
+      <div class="feature">
+        <div class="fi">🌐</div>
+        <h4>Public website &amp; cover page</h4>
+        <p>Registration, login, products, customer information and group-wide announcements.</p>
+      </div>
+      <div class="feature">
+        <div class="fi">👤</div>
+        <h4>Customer portal</h4>
+        <p>Mobile, internet banking, accounts, cards, transfers, statements and support.</p>
+      </div>
+      <div class="feature">
+        <div class="fi">🛡️</div>
+        <h4>Admin portal</h4>
+        <p>Master control, approvals, staff, debit &amp; credit authority and full audit trail.</p>
+      </div>
+      <div class="feature">
+        <div class="fi">🔗</div>
+        <h4>Central API gateway</h4>
+        <p>Authentication, authorization, webhooks, routing, validation and rate limiting.</p>
+      </div>
+    </div>
+
+    <div class="card mt-3" style="padding:20px">
+      <div class="row wrap-flex" style="justify-content:space-between">
+        <div class="row wrap-flex" style="gap:10px">
+          <span class="badge badge-green"><i class="dot dot-live"></i> Core ledger online</span>
+          <span class="badge badge-green"><i class="dot dot-live"></i> Trading desk online</span>
+          <span class="badge badge-green"><i class="dot dot-live"></i> Mining engine online</span>
+          <span class="badge badge-blue">NIP · NIBSS ready</span>
+          <span class="badge badge-gold">ISO 8583 ATM switch</span>
+        </div>
+        <a class="link small" href="admin.html#api">API &amp; secret vault →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="center mb-3">
+      <div class="eyebrow" style="justify-content:center">Built as one institution</div>
+      <h2>Banking-grade infrastructure, end to end.</h2>
+      <p class="lead" style="margin-inline:auto">Every channel terminates in the same double-entry ledger, so a naira moved on USSD is the same naira visible on the trading desk and in the mining treasury.</p>
+    </div>
+    <div class="grid g-4">
+      <div class="feature"><div class="fi">📒</div><h4>Double-entry ledger</h4><p>Immutable postings, reconciliation, reversals and settlement reporting.</p></div>
+      <div class="feature"><div class="fi">🔁</div><h4>Interbank switch</h4><p>Name enquiry, NIP routing, bank codes and transaction status checks.</p></div>
+      <div class="feature"><div class="fi">📱</div><h4>USSD &amp; SMS</h4><p>Shortcode menus, balance checks, transfers and instant transaction alerts.</p></div>
+      <div class="feature"><div class="fi">🏧</div><h4>ATM &amp; cards</h4><p>Visa, Mastercard and Verve acquiring, issuing and ISO 8583 authorization.</p></div>
+      <div class="feature"><div class="fi">🤖</div><h4>Robot execution</h4><p>Supervised automation across all markets with profit isolation.</p></div>
+      <div class="feature"><div class="fi">⛏️</div><h4>Mining treasury</h4><p>Wallet generation, reward accounting and conversion controls.</p></div>
+      <div class="feature"><div class="fi">🔐</div><h4>Identity &amp; secrets</h4><p>RBAC, MFA, maker–checker and an encrypted API credential vault.</p></div>
+      <div class="feature"><div class="fi">🛰️</div><h4>Security monitoring</h4><p>Session intelligence, device telemetry and administrator audit history.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="wrap grid g-2" style="align-items:start">
+    <div>
+      <div class="eyebrow">Developer platform</div>
+      <h2>One gateway. Every channel.</h2>
+      <p class="lead">Global Pilgrim exposes a single authenticated API surface for collections, disbursements, identity, trading, mining and webhooks. Credentials are held in the master vault — never in page source.</p>
+      <div class="stack mt-2">
+        <div class="alert alert-info">🔑 <div><b>Central API &amp; secret vault</b><br>Add unlimited providers, keys, secrets, contract codes and endpoints from the master administration console.</div></div>
+        <div class="alert alert-warn">⚠️ <div><b>Live settlement requires provider approval</b><br>NIBSS connectivity, card acquiring and CBN licensing are institutional approvals, not software features. The gateway is built to receive those credentials the moment they are issued.</div></div>
+      </div>
+      <a class="btn btn-gold mt-2" href="admin.html#api">Open the API vault</a>
+    </div>
+    <div class="card card-flat">
+      <div class="card-head"><h3 style="font-size:1rem">Core endpoints</h3><span class="badge badge-green">v1</span></div>
+      <div class="panel" style="padding:0">
+        <div class="endpoint"><span class="method post">POST</span><span class="mono">/api/auth/login</span></div>
+        <div class="endpoint"><span class="method post">POST</span><span class="mono">/api/accounts/create</span></div>
+        <div class="endpoint"><span class="method">GET</span><span class="mono">/api/accounts/balance</span></div>
+        <div class="endpoint"><span class="method post">POST</span><span class="mono">/api/transfers/name-enquiry</span></div>
+        <div class="endpoint"><span class="method post">POST</span><span class="mono">/api/transfers/nip</span></div>
+        <div class="endpoint"><span class="method post">POST</span><span class="mono">/api/collections/virtual-account</span></div>
+        <div class="endpoint"><span class="method">GET</span><span class="mono">/api/markets/candles</span></div>
+        <div class="endpoint"><span class="method post">POST</span><span class="mono">/api/futures/orders</span></div>
+        <div class="endpoint"><span class="method post">POST</span><span class="mono">/api/mining/payout</span></div>
+        <div class="endpoint"><span class="method post">POST</span><span class="mono">/api/webhooks/monnify</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="wrap">
+    <div class="card" style="border-color:rgba(212,175,55,.28);background:linear-gradient(150deg,rgba(212,175,55,.09),rgba(255,255,255,.02))">
+      <div class="grid g-2" style="align-items:center">
+        <div>
+          <div class="eyebrow">Institutional notice</div>
+          <h2 style="font-size:1.7rem">Software does not replace a licence.</h2>
+          <p class="muted small" style="margin:0">
+            Global Pilgrim Bank Plc operates under the applicable Central Bank of Nigeria licence and
+            regulatory permissions, with separate payment-network, settlement, card-issuing and partner
+            approvals. NIBSS connectivity is granted by NIBSS, not created by an application. AML/CFT,
+            KYC, NDPA data-protection and SEC Nigeria capital-market obligations are built into the
+            operating model from onboarding onward.
+          </p>
+        </div>
+        <div class="grid g-2" style="gap:10px">
+          <div class="panel"><div class="card-title">Banking regulator</div><b class="small">Central Bank of Nigeria</b></div>
+          <div class="panel"><div class="card-title">Payments switch</div><b class="small">NIBSS / NIP</b></div>
+          <div class="panel"><div class="card-title">Capital markets</div><b class="small">SEC Nigeria</b></div>
+          <div class="panel"><div class="card-title">Data protection</div><b class="small">Nigeria Data Protection Commission</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="wrap">
+    <div class="grid g-2" style="align-items:start">
+      <div class="card">
+        <div class="card-head"><h3 class="card-title">SEC Nigeria — minimum capital</h3><span class="badge badge-gold">Capital markets</span></div>
+        <div class="table-wrap">
+          <table class="data" style="min-width:0">
+            <thead><tr><th>Licence category</th><th class="ta-r">Minimum capital</th></tr></thead>
+            <tbody>
+              <tr><td>Broker</td><td class="ta-r mono">₦600,000,000</td></tr>
+              <tr><td>Dealer</td><td class="ta-r mono">₦1,000,000,000</td></tr>
+              <tr><td>Broker-dealer</td><td class="ta-r mono">₦2,000,000,000</td></tr>
+              <tr><td>Digital sub-broker</td><td class="ta-r mono">₦100,000,000</td></tr>
+              <tr><td>Digital assets intermediary</td><td class="ta-r mono">₦500,000,000</td></tr>
+              <tr><td>Digital asset exchange</td><td class="ta-r mono">₦2,000,000,000</td></tr>
+              <tr><td>Digital asset custodian</td><td class="ta-r mono">₦2,000,000,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3 class="card-title">International venues</h3><span class="badge badge-blue">Market access</span></div>
+        <div class="grid g-2" style="gap:10px">
+          <div class="panel"><div class="card-title">ICE</div><b class="small">Futures · energy · FX</b></div>
+          <div class="panel"><div class="card-title">Euronext</div><b class="small">Equities · derivatives</b></div>
+          <div class="panel"><div class="card-title">Deutsche Börse</div><b class="small">Equities · clearing</b></div>
+          <div class="panel"><div class="card-title">Binance</div><b class="small">Spot &amp; futures crypto</b></div>
+          <div class="panel"><div class="card-title">Coinbase</div><b class="small">Spot crypto · custody</b></div>
+          <div class="panel"><div class="card-title">NGX</div><b class="small">Nigerian equities · bonds</b></div>
+        </div>
+        <div class="form-note" style="margin-top:12px">Each venue is reached through a licensed intermediary under the
+          rules of that exchange and the regulator of its home jurisdiction.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="wrap center">
+    <h2>Your account is ten digits away.</h2>
+    <p class="lead" style="margin-inline:auto">Registration issues a unique Global Pilgrim account number instantly. Fund it, trade it, mine with it — and move it to any bank in the country.</p>
+    <div class="row" style="justify-content:center;margin-top:18px;flex-wrap:wrap">
+      <a class="btn btn-gold btn-lg" href="bank.html?auth=register">Create my account</a>
+      <a class="btn btn-ghost btn-lg" href="bank.html?auth=login">Sign in to internet banking</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px">
+          <div class="brand-mark">GP</div>
+          <div class="brand-text"><b>Global Pilgrim Group</b><span>Bank · Trade · Mining</span></div>
+        </div>
+        <p class="legal-note">Global Pilgrim Mother Bank Plc — “From every fall, we lift you up.” A unified financial group serving customers across banking, capital markets and digital assets.</p>
+      </div>
+      <div>
+        <h4>Section A</h4>
+        <a href="bank.html">Internet banking</a>
+        <a href="bank.html?auth=register">Open an account</a>
+        <a href="bank.html#transfer">Transfers</a>
+        <a href="bank.html#statement">Statements</a>
+      </div>
+      <div>
+        <h4>Section B</h4>
+        <a href="trading.html">Trading terminal</a>
+        <a href="trading.html#robot">Robot desk</a>
+        <a href="trading.html#deposit">Fund trading account</a>
+        <a href="trading.html#withdraw">Withdraw profit</a>
+      </div>
+      <div>
+        <h4>Section C</h4>
+        <a href="mining.html">Mining dashboard</a>
+        <a href="mining.html#wallets">Crypto wallets</a>
+        <a href="mining.html#convert">Convert &amp; withdraw</a>
+        <a href="admin.html#api">API &amp; secrets</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Global Pilgrim Group. All rights reserved.</span>
+      <span>Abuja · Lagos · London · Singapore</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/core.js"></script>
+<script src="assets/js/home.js"></script>
+<script src="assets/js/support.js"></script>
 </body>
 </html>
