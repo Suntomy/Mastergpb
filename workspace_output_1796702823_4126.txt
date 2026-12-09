@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Integration - Global Pilgrim Bank & Trader</title>
+    <link rel="stylesheet" href="wallet.css">
+    <style>
+        .test-container {
+            max-width: 1200px;
+            margin: 100px auto 2rem;
+            padding: 2rem;
+        }
+        
+        .test-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .test-header h1 {
+            color: #00ff88;
+            margin-bottom: 1rem;
+        }
+        
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+=== integration ===
+// Global Pilgrim Bank - Trading Platform Integration
+// This file handles the integration between the wallet and trading platform
+
+// Integration Manager
+class IntegrationManager {
+    constructor() {
+        this.connected = false;
+        this.tradingPlatformUrl = '';
+        this.walletUrl = '';
+        this.apiKey = '';
+        this.syncInterval = null;
+    }
+
+    // Connect wallet to trading platform
+    async connectToTradingPlatform(tradingUrl, walletUrl, apiKey) {
+        try {
+            // Simulate API connection
+            const response = await this.makeRequest(tradingUrl + '/api/connect', {
+                walletUrl: walletUrl,
+                apiKey: apiKey
+            });
+
+            if (response.success) {
+                this.connected = true;
+                this.tradingPlatformUrl = tradingUrl;

@@ -1,0 +1,89 @@
+            crypto.price *= (1 + change);
+            crypto.change = (Math.random() - 0.5) * 3;
+        });
+
+        this.saveTradingData(tradingData);
+        return tradingData.marketData;
+    }
+
+    // Authentication
+    authenticateUser(email, password) {
+        const user = this.getUserByEmail(email);
+        if (user && user.password === this.hashPassword(password)) {
+            return { success: true, user: this.sanitizeUser(user) };
+        }
+        return { success: false, message: 'Invalid credentials' };
+    }
+
+    authenticateByAccountNumber(accountNumber, password) {
+        const user = this.getUserByAccountNumber(accountNumber);
+        if (user && user.password === this.hashPassword(password)) {
+            return { success: true, user: this.sanitizeUser(user) };
+        }
+        return { success: false, message: 'Invalid credentials' };
+    }
+
+    sanitizeUser(user) {
+        const { password, ...sanitized } = user;
+        return sanitized;
+    }
+
+    // Password Generation
+    generatePassword() {
+        const length = 12;
+        const charset = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*';
+        let password = '';
+        for (let i = 0; i < length; i++) {
+            password += charset.charAt(Math.floor(Math.random() * charset.length));
+        }
+        return password;
+    }
+
+=== exports ===
+            pendingUsers: users.filter(u => u.status === 'pending').length,
+            totalBalance: users.reduce((sum, u) => sum + u.balance, 0),
+            totalProfit: users.reduce((sum, u) => sum + u.profit, 0),
+            activeTrades: tradingData.activeTrades.length,
+            completedTrades: tradingData.tradeHistory.length,
+            pendingTransactions: paymentData.transactions.filter(t => t.status === 'pending').length,
+            metaTraderConnected: tradingData.metaTraderConnected
+        };
+    }
+}
+
+// Initialize Database
+const db = new Database();
+
+// Export for use in frontend
+window.GPTBackend = {
+    db,
+    authenticateUser: (email, password) => db.authenticateUser(email, password),
+    authenticateByAccountNumber: (accountNumber, password) => db.authenticateByAccountNumber(accountNumber, password),
+    createUser: (userData) => db.createUser(userData),
+    updateUser: (userId, updates) => db.updateUser(userId, updates),
+    deleteUser: (userId) => db.deleteUser(userId),
+    approveUser: (userId) => db.approveUser(userId),
+    updateBalance: (userId, amount, type) => db.updateBalance(userId, amount, type),
+    updateProfit: (userId, amount) => db.updateProfit(userId, amount),
+    createTrade: (userId, tradeData) => db.createTrade(userId, tradeData),
+    closeTrade: (tradeId, exitPrice) => db.closeTrade(tradeId, exitPrice),
+    startRobotTrading: (userId) => db.startRobotTrading(userId),
+    createTransaction: (transactionData) => db.createTransaction(transactionData),
+    processTransaction: (transactionId) => db.processTransaction(transactionId),
+    requestWithdrawal: (userId, amount, method, details) => db.requestWithdrawal(userId, amount, method, details),
+    transferFunds: (fromUserId, toAccountNumber, amount) => db.transferFunds(fromUserId, toAccountNumber, amount),
+    getMarketData: () => db.getTradingData().marketData,
+    updateMarketData: () => db.updateMarketData(),
+    connectMetaTrader: () => db.connectMetaTrader(),
+    disconnectMetaTrader: () => db.disconnectMetaTrader(),
+    getMetaTraderStatus: () => db.getMetaTraderStatus(),
+    generatePassword: () => db.generatePassword(),
+    getAllUsers: () => db.getAllUsers(),
+    getPendingUsers: () => db.getPendingUsers(),
+    getSystemStats: () => db.getSystemStats()
+};
+
+console.log('Global Pilgrim Trader Enhanced Backend Initialized');
+console.log('Owner: Olawale Abdul-Ganiyu');
+console.log('Contact: adeganglobal@gmail.com | +2349030277275');
+console.log('Features: Transaction Signatures, Real Profit Updates, Enhanced Robot Trading, MetaTrader Integration');

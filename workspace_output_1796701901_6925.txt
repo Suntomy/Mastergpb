@@ -1,0 +1,83 @@
+=== seedState ===
+  function seedState() {
+    var adminId = "GPB-ADMIN-001";
+    return {
+      version: 1,
+      createdAt: iso(),
+      settings: {
+        bankName: "Global Pilgrim Bank Plc",
+        shortName: "GPB",
+        groupName: "Global Pilgrim Group",
+        ussd: "*347*44#",
+        transferFee: 25,
+        minDeposit: 100,
+        currency: "NGN",
+        supportEmail: "support@globalpilgrimbank.com",
+        supportPhone: "+234 800 000 0000",
+        apiBase: "https://api.globalpilgrimbank.com/v1",
+        address: "Global Pilgrim House, Central Business District, Abuja, Nigeria",
+        voiceAlerts: true,
+        maintenance: false
+      },
+      users: [{
+        id: adminId,
+        role: "admin",
+        name: OWNER.name,
+        email: "admin@globalpilgrimbank.com",
+        phone: OWNER.phone,
+        bvn: OWNER.bvn,
+        password: "Pilgrim@2026",
+        accountNumber: OWNER.accountNumber,
+        bank: "Global Pilgrim Bank",
+        bankCode: "999",
+        balance: 5000000000,
+        currency: "NGN",
+        status: "active",
+        kyc: "verified",
+        tier: "Tier 3",
+        pin: "2026",
+        wallet: { NGN: 5000000000, USD: 0, GBP: 0, EUR: 0 },
+        createdAt: iso()
+      }],
+      transactions: [],
+      ledger: [],
+      apiKeys: [{
+        id: uid("KEY"),
+        provider: "Monnify",
+        label: "Monnify Live — Collections & Transfers",
+        key: "MK_PROD_Y4MZG4LTF4",
+        secret: "HJ7R8AV8QSJNZ9U98BXH8E49KCJR073Q",
+        environment: "live",
+        endpoint: "https://api.monnify.com",
+        contractCode: "6931063816",
+        walletAccount: "3855158987",
+        status: "active",
+        createdAt: iso()
+      }],
+      webhooks: [
+        { path: "/api/webhooks/monnify", purpose: "Monnify notifications", status: "ready" },
+        { path: "/api/webhooks/paystack", purpose: "Paystack notifications", status: "ready" },
+        { path: "/api/webhooks/flutterwave", purpose: "Flutterwave notifications", status: "ready" },
+        { path: "/api/webhooks/nibss", purpose: "NIBSS integration (subject to access)", status: "restricted" },
+        { path: "/api/gpb/webhooks/transfer", purpose: "Internal transfer events", status: "ready" },
+        { path: "/api/gpb/webhooks/deposit", purpose: "Deposit events", status: "ready" },
+        { path: "/api/gpb/webhooks/withdrawal", purpose: "Withdrawal events", status: "ready" },
+        { path: "/api/gpb/webhooks/status", purpose: "Webhook health", status: "ready" },
+        { path: "/api/gpb/webhooks/logs", purpose: "Administrative event history", status: "ready" }
+      ],
+      audit: [],
+      notifications: [],
+      logins: [],
+      trading: {
+=== STORE key ===
+12:  var KEY = "gpg_platform_state_v1";
+13:  var SESSION_KEY = "gpg_platform_session_v1";
+137:    { code: "082", name: "Keystone Bank", category: "Commercial", swift: "KEYSNGLA", iban: false, currency: "NGN", status: "Verified" },
+315:        id: uid("KEY"),
+394:      var raw = localStorage.getItem(KEY);
+455:    try { localStorage.setItem(KEY, JSON.stringify(state)); }
+462:    localStorage.removeItem(SESSION_KEY);
+520:    var id = localStorage.getItem(SESSION_KEY);
+526:    localStorage.setItem(SESSION_KEY, user.id);
+556:    localStorage.removeItem(SESSION_KEY);
+988:    KEY: KEY,

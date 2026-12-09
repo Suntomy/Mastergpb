@@ -1,0 +1,21 @@
+              fill="none" stroke="url(#g1)" stroke-width="1.1"/>
+        <path d="M21 42h58M21 58h58" stroke="url(#g1)" stroke-width="1.1" fill="none"/>
+        <path d="M50 20v60" stroke="url(#g1)" stroke-width=".8" opacity=".7"/>
+      </svg>
+      <div>
+        <div class="wordmark">GLOBAL PILGRIM</div>
+        <div class="sub">Bank · Trading · Mining</div>
+      </div>
+    </div>
+    <nav>
+      <a href="regulatory.html">Regulatory</a>
+      <a href="bank.html" data-pass>Banking</a>
+      <a href="trading.html" data-pass>Trading</a>
+      <a href="mining.html" data-pass>Mining</a>
+      <a href="assistant.html">Assistant</a>
+      <a href="account.html">Account</a>
+    </nav>
+  </header>
+
+  <!-- ── hero ────────────────────────────────────────────────── -->
+  <section class="cover-hero">

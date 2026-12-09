@@ -1,0 +1,74 @@
+total 3628
+drwxr-xr-x 10 user user    4096 Dec  8 04:06 .
+drwxr-xr-x 20 root root    4096 Nov 20 19:51 ..
+drwxr-xr-x  4 user user    4096 Nov 20 03:29 .agent_hooks
+drwxr-xr-x 10 root root    4096 Dec  8 03:30 .browser_data
+drwxr-xr-x  3 root root    4096 Nov 20 19:49 .psiphon_data
+drwxr-xr-x  2 root root    4096 Dec  8 03:56 .screenshots
+-rw-r--r--  1 root root  383238 Dec  8 03:27 .trashed-1798966341-Screenshot_2026-12-04-09-51-43-536_com.openai.chatgpt.jpg
+-rw-r--r--  1 root root   14862 Dec  8 04:06 COMPONENTS.md
+-rw-r--r--  1 root root    7343 Dec  8 04:06 DEPLOYMENT.md
+-rw-r--r--  1 root root    7257 Dec  8 04:05 ENHANCEMENTS_SUMMARY.md
+-rw-r--r--  1 root root 2552565 Dec  8 03:27 Global_certifitcate.jpg
+-rw-r--r--  1 root root    8055 Dec  8 04:05 README.md
+-rw-r--r--  1 root root   24119 Dec  8 03:55 account.html
+-rw-r--r--  1 root root   12158 Dec  8 04:08 admin.css
+-rw-r--r--  1 root root   12444 Dec  8 04:08 admin.html
+-rw-r--r--  1 root root   19221 Dec  8 04:06 admin.js
+-rw-r--r--  1 root root   15778 Dec  8 04:04 app.js
+-rw-r--r--  1 root root   13881 Dec  8 03:55 assistant.html
+-rw-r--r--  1 root root   15142 Dec  8 03:52 auth.js
+-rw-r--r--  1 root root   23764 Dec  8 04:08 backend.js
+-rw-r--r--  1 root root    9697 Dec  8 03:55 bank.html
+-rw-r--r--  1 root root    5823 Dec  8 03:41 console.ninja.js
+-rw-r--r--  1 root root   34082 Dec  8 04:09 frontend.js
+-rw-r--r--  1 root root   52533 Dec  8 03:56 global-pilgrim-build.zip
+-rw-r--r--  1 root root    8715 Dec  8 03:37 guard.js
+-rw-r--r--  1 root root   22303 Dec  8 04:08 index.html
+-rw-r--r--  1 root root   27259 Dec  8 04:03 indexss.html
+-rw-r--r--  1 root root    9265 Dec  8 04:05 integration.js
+-rw-r--r--  1 root root   11208 Dec  8 03:55 login.html
+-rw-r--r--  1 root root    7268 Dec  8 03:55 mining.html
+drwxr-xr-x  2 root root    4096 Dec  8 04:09 outputs
+-rw-r--r--  1 root root   21201 Dec  8 03:49 payment.html
+-rw-r--r--  1 root root  175112 Dec  8 03:49 payment4.html
+drwxr-xr-x  2 root root    4096 Dec  8 03:55 publish
+drwxr-xr-x  3 root root    4096 Dec  8 03:51 ref
+-rw-r--r--  1 root root   11377 Dec  8 03:55 regulatory.html
+-rw-r--r--  1 root root   37205 Dec  8 04:07 styles.css
+drwxr-xr-x  2 root root    4096 Dec  8 04:09 summarized_conversations
+-rw-r--r--  1 root root   29874 Dec  8 04:05 test.html
+-rw-r--r--  1 root root    1351 Dec  8 04:07 todo.md
+-rw-r--r--  1 root root    9142 Dec  8 03:55 trading.html
+-rw-r--r--  1 root root   11834 Dec  8 04:05 wallet-backend.js
+-rw-r--r--  1 root root   19221 Dec  8 04:05 wallet-frontend.js
+-rw-r--r--  1 root root       0 Dec  8 04:05 workspace_output_1772124848_6561.txt
+-rw-r--r--  1 root root       0 Dec  8 04:05 workspace_output_1772126871_7477.txt
+-rw-r--r--  1 root root       0 Dec  8 04:05 workspace_output_1772126887_3056.txt
+---
+   530 admin.js
+    43 app.js
+   413 auth.js
+   658 backend.js
+   141 console.ninja.js
+   825 frontend.js
+   222 guard.js
+   285 integration.js
+   369 wallet-backend.js
+   609 wallet-frontend.js
+   498 admin.css
+  1321 styles.css
+   508 account.html
+   286 admin.html
+   253 assistant.html
+   244 bank.html
+   533 index.html
+  1138 indexss.html
+   241 login.html
+   182 mining.html
+  1069 payment.html
+  6344 payment4.html
+   241 regulatory.html
+   702 test.html
+   231 trading.html
+ 17886 total

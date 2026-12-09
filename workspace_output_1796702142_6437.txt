@@ -1,0 +1,4 @@
+app.js OK
+auth.js OK
+guard.js OK
+console.ninja.js OK

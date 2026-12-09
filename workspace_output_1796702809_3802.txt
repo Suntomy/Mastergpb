@@ -1,0 +1,132 @@
+=== styles.css tokens ===
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* Navigation */
+.navbar {
+    background: rgba(0, 0, 0, 0.9);
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #00d4ff;
+}
+
+.logo i {
+    font-size: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #00d4ff;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-login, .btn-register {
+    padding: 0.5rem 1.5rem;
+=== classes ===
+.admin-badge
+.admin-sections
+.btn-approve
+.btn-buy
+.btn-delete
+.btn-deposit
+.btn-edit
+.btn-login
+.btn-logout
+.btn-password
+.btn-primary
+.btn-register
+.btn-secondary
+.btn-sell
+.btn-start-robot
+.btn-stop-robot
+.btn-submit
+.btn-transfer
+.btn-withdraw
+.close
+.dashboard
+.dashboard-header
+.dashboard-stats
+.download-link
+.download-options
+.empty-state
+.feature-card
+.features
+.features-grid
+.form-footer
+.form-group
+.hero
+.hero-buttons
+.hero-content
+.hero-stats
+.loading
+.logo
+.message
+.modal
+.modal-content
+.nav-buttons
+.nav-container
+.nav-menu
+.navbar
+.payment-actions
+.payment-card
+.payment-info
+.payment-options
+.payment-section
+.payment-status
+.platform-download
+.price-display
+.robot-controls
+.section
+.stat-card
+.stat-item
+.terminal-content
+.terminal-display
+.terminal-header
+.terminal-line

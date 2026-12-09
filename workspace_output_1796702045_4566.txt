@@ -1,0 +1,13 @@
+    { k:['api','integrat','connect','backend','feed'],
+      a:'<b>Integration.</b> Endpoints live in <code>app.js</code> under <code>FEED</code>: <code>bankBase</code>, <code>tradingBase</code>, <code>miningBase</code>, <code>paymentsBase</code>. Every integration point is marked <code>// &gt;&gt;&gt; API</code>. Until a value is set, each page shows an honest "not connected" state.' },
+
+    { k:['contact','support','help','complaint'],
+      a:'<b>Support.</b> Open a ticket from your <b>Account</b> page, or read the contact details on the <b>Regulatory</b> page. Security concerns should be raised immediately through the compliance desk.' }
+  ];
+
+  var GREET = 'Good to see you.
+
+  function add(text, who){
+    var d = document.createElement('div');
+    d.className = 'msg ' + who;
+    d.innerHTML = '<div class="bub">' + text + '</div>';

@@ -1,0 +1,12 @@
+34:    <section id="home" class="hero">
+97:    <div id="loginModal" class="modal">
+101:            <form id="loginForm" onsubmit="handleLogin(event)">
+104:                    <input type="text" id="loginEmail" required>
+108:                    <input type="password" id="loginPassword" required>
+119:    <div id="registerModal" class="modal">
+123:            <form id="registerForm" onsubmit="handleRegister(event)">
+126:                    <input type="text" id="regName" required>
+130:                    <input type="email" id="regEmail" required>
+134:                    <input type="tel" id="regPhone" required>
+138:                    <input type="password" id="regPassword" required>
+142:                    <input type="password" id="regConfirmPassword" required>

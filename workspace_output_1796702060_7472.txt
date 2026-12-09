@@ -1,0 +1,4 @@
+URL: http://localhost:8080/account.html#activity
+Result: JS result: 12/8/2026, 3:53:04 AM	register	Profile created	EV-MXE5YZQD-XZ7YQ
+URL: http://localhost:8080/account.html#notifications
+Result: JS result: 

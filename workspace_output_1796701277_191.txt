@@ -1,0 +1,2 @@
+URL: http://localhost:8080/index.html?x=9
+Result: JS result: {"integrity":"verified","tampered":[]}

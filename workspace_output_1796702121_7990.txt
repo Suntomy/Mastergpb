@@ -1,0 +1,10 @@
+index.html:44:      <a href="assistant.html">Assistant</a>
+index.html:45:      <a href="account.html">Account</a>
+bank.html:35:      <a href="assistant.html">Assistant</a>
+bank.html:36:      <a href="account.html">Account</a>
+trading.html:34:      <a href="assistant.html">Assistant</a>
+trading.html:35:      <a href="account.html">Account</a>
+mining.html:34:      <a href="assistant.html">Assistant</a>
+mining.html:35:      <a href="account.html">Account</a>
+regulatory.html:55:      <a href="assistant.html">Assistant</a>
+regulatory.html:56:      <a href="account.html">Account</a>

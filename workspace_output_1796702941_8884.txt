@@ -1,0 +1,76 @@
+function updateDashboardStats() {
+    if (!currentUser) return;
+    
+    // Refresh user data from backend
+    const updatedUser = GPTBackend.db.getUserById(currentUser.id);
+    if (updatedUser) {
+        currentUser = updatedUser;
+        saveSession(currentUser);
+        
+        // Update balance display
+        const balanceElements = document.querySelectorAll('.stat-card:nth-child(2) .value');
+        balanceElements.forEach(el => {
+            if (el.textContent.includes('$')) {
+                el.textContent = '$' + currentUser.balance.toLocaleString();
+            }
+        });
+        
+        // Update profit display
+        const profitElements = document.querySelectorAll('.stat-card:nth-child(3) .value');
+        profitElements.forEach(el => {
+            if (el.textContent.includes('$')) {
+                el.textContent = '$' + currentUser.profit.toLocaleString();
+            }
+        });
+    }
+}
+
+// Trading Functions
+function updateTradingMode() {
+    const mode = document.getElementById('tradingMode').value;
+    const robotControls = document.getElementById('robotControls');
+    
+    if (mode === 'robot') {
+        robotControls.style.display = 'block';
+    } else {
+        robotControls.style.display = 'none';
+        stopRobotTrading();
+    }
+}
+
+function executeTrade(type) {
+    const symbol = document.getElementById('currencyPair').value;
+    const lotSize = parseFloat(document.getElementById('lotSize').value);
+=== login ===
+function handleLogin(event) {
+    event.preventDefault();
+    
+    const email = document.getElementById('loginEmail').value;
+    const password = document.getElementById('loginPassword').value;
+    
+    let result;
+    if (email.includes('@')) {
+        result = GPTBackend.authenticateUser(email, password);
+    } else {
+        result = GPTBackend.authenticateByAccountNumber(email, password);
+    }
+    
+    if (result.success) {
+        if (result.user.status === 'pending') {
+            alert('Your account is pending approval. Please wait for admin approval.');
+            return;
+        }
+        
+        saveSession(result.user);
+        closeModal('loginModal');
+        showDashboard();
+        showMessage('Login successful!', 'success');
+    } else {
+        showMessage(result.message, 'error');
+    }
+}
+
+function handleRegister(event) {
+    event.preventDefault();
+    
+    const name = document.getElementById('regName').value;

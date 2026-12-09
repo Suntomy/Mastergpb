@@ -1,0 +1,52 @@
+function createUserDashboard() {
+    const mtStatus = GPTBackend.getMetaTraderStatus();
+    
+    return `
+        <div class="dashboard-header">
+            <h1>User Dashboard</h1>
+            <div class="user-info">
+                <span>Welcome, ${currentUser.name}</span>
+                <button onclick="logout()" class="btn-logout">Logout</button>
+            </div>
+        </div>
+        
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <h3>Account Number</h3>
+                <div class="value">${currentUser.accountNumber}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Balance</h3>
+                <div class="value">$${currentUser.balance.toLocaleString()}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Profit</h3>
+                <div class="value">$${currentUser.profit.toLocaleString()}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Serial Number</h3>
+                <div class="value">${currentUser.serialNumber}</div>
+            </div>
+            <div class="stat-card">
+...
+    `;
+}
+
+// Dashboard Component Initialization
+function initializeDashboardComponents() {
+    if (currentUser.role === 'user') {
+        updateMarketPrices();
+        loadActiveTrades();
+        updateDashboardStats();
+    }
+}
+
+// Update Dashboard Stats
+function updateDashboardStats() {
+    if (!currentUser) return;
+    
+    // Refresh user data from backend
+    const updatedUser = GPTBackend.db.getUserById(currentUser.id);
+    if (updatedUser) {
+        currentUser = updatedUser;
+        saveSession(currentUser);

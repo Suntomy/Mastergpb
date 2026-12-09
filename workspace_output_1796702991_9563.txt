@@ -1,0 +1,11 @@
+index.html: <title>Global Pilgrim Trader — Multi-Asset Trading Terminal</title>
+trading.html: <title>Global Pilgrim Trading — Terminal</title>
+bank.html: <title>Global Pilgrim Bank — Banking</title>
+mining.html: <title>Global Pilgrim Mining — Operations</title>
+login.html: <title>Global Pilgrim — Sign in</title>
+account.html: <title>Global Pilgrim — My account</title>
+admin.html: <title>Admin Dashboard - Global Pilgrim Trader</title>
+regulatory.html: <title>Global Pilgrim — Regulatory &amp; Licensing</title>
+assistant.html: <title>Global Pilgrim — Pilgrim Assistant</title>
+payment.html: <title>Global Pilgrim Bank Plc | Payments</title>
+test.html: <title>Test Integration - Global Pilgrim Bank & Trader</title>

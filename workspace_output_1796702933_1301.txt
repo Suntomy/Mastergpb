@@ -1,0 +1,115 @@
+function createAdminDashboard() {
+    const stats = GPTBackend.getSystemStats();
+    const pendingUsers = GPTBackend.getPendingUsers();
+    const mtStatus = GPTBackend.getMetaTraderStatus();
+    
+    return `
+        <div class="dashboard-header">
+            <h1>Admin Dashboard</h1>
+            <div class="user-info">
+                <span>Welcome, ${currentUser.name}</span>
+                <button onclick="logout()" class="btn-logout">Logout</button>
+            </div>
+        </div>
+        
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <h3>Total Users</h3>
+                <div class="value">${stats.totalUsers}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Active Users</h3>
+                <div class="value">${stats.activeUsers}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Pending Approvals</h3>
+                <div class="value">${stats.pendingUsers}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Total Balance</h3>
+                <div class="value">$${stats.totalBalance.toLocaleString()}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Total Profit</h3>
+                <div class="value">$${stats.totalProfit.toLocaleString()}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Active Trades</h3>
+                <div class="value">${stats.activeTrades}</div>
+            </div>
+            <div class="stat-card">
+                <h3>MetaTrader</h3>
+                <div class="value ${mtStatus.connected ? 'connected' : 'disconnected'}">
+                    ${mtStatus.connected ? 'Connected' : 'Disconnected'}
+                </div>
+            </div>
+        </div>
+        
+        <div class="admin-sections">
+            <div class="section">
+                <h2>Pending User Approvals</h2>
+                <div class="user-list">
+                    ${pendingUsers.length > 0 ? pendingUsers.map(user => `
+                        <div class="user-card">
+                            <div class="user-details">
+                                <h4>${user.name}</h4>
+                                <p>Email: ${user.email}</p>
+                                <p>Phone: ${user.phone}</p>
+                                <p>Account: ${user.accountNumber}</p>
+                            </div>
+                            <div class="user-actions">
+                                <button onclick="approveUser('${user.id}')" class="btn-approve">Approve</button>
+                                <button onclick="deleteUser('${user.id}')" class="btn-delete">Delete</button>
+                            </div>
+                        </div>
+                    `).join('') : '<p>No pending users</p>'}
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>All Users</h2>
+                <div class="user-list">
+                    ${GPTBackend.getAllUsers().map(user => `
+                        <div class="user-card">
+                            <div class="user-details">
+                                <h4>${user.name} ${user.role === 'admin' ? '(Admin)' : ''}</h4>
+                                <p>Email: ${user.email}</p>
+                                <p>Account: ${user.accountNumber}</p>
+                                <p>Balance: $${user.balance.toLocaleString()}</p>
+                                <p>Profit: $${user.profit.toLocaleString()}</p>
+                                <p>Status: ${user.status}</p>
+                            </div>
+                            <div class="user-actions">
+                                <button onclick="editUserBalance('${user.id}')" class="btn-edit">Edit Balance</button>
+                                <button onclick="generateUserPassword('${user.id}')" class="btn-password">Generate Password</button>
+                                ${user.role !== 'admin' ? `<button onclick="deleteUser('${user.id}')" class="btn-delete">Delete</button>` : ''}
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+            </div>
+        </div>
+        
+        <div class="terminal-display">
+            <div class="terminal-header">
+                <h3>System Terminal</h3>
+                <span class="terminal-status">Online</span>
+            </div>
+            <div class="terminal-content" id="adminTerminal">
+                <div class="terminal-line">System initialized...</div>
+                <div class="terminal-line">Connected to Global Pilgrim Trader Network</div>
+                <div class="terminal-line">Owner: Olawale Abdul-Ganiyu</div>
+                <div class="terminal-line">Account: 0022345678</div>
+                <div class="terminal-line">Status: All systems operational</div>
+                <div class="terminal-line">Transaction Signatures: Enabled</div>
+                <div class="terminal-line">Real Profit Updates: Active</div>
+            </div>
+        </div>
+    `;
+}
+
+function createUserDashboard() {
+    const mtStatus = GPTBackend.getMetaTraderStatus();
+    
+    return `
+        <div class="dashboard-header">

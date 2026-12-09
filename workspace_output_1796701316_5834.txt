@@ -1,0 +1,3 @@
+URL: https://sites.super.myninja.ai/07f725db-35ef-409b-938f-8d8c99dd0514/b1eba34f/index.html
+Title: Global Pilgrim — Bank · Trading · Mining
+Result: JS result: {"i":"verified","f":true}

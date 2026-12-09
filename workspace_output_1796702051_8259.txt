@@ -1,0 +1,3 @@
+URL: http://localhost:8080/assistant.html?v=2
+Result: JS result: ok
+Result: JS result: Payment collection. Monnify, Paystack and Flutterwave are supported through a server-side 

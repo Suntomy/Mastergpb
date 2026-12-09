@@ -1,0 +1,17 @@
+total 188
+drwxr-xr-x  2 root root  4096 Dec  8 03:55 .
+drwxr-xr-x 10 user user  4096 Dec  8 03:55 ..
+-rw-r--r--  1 root root  6608 Dec  8 03:55 README.md
+-rw-r--r--  1 root root 24119 Dec  8 03:55 account.html
+-rw-r--r--  1 root root 13444 Dec  8 03:55 app.js
+-rw-r--r--  1 root root 13881 Dec  8 03:55 assistant.html
+-rw-r--r--  1 root root 15142 Dec  8 03:55 auth.js
+-rw-r--r--  1 root root  9697 Dec  8 03:55 bank.html
+-rw-r--r--  1 root root  5823 Dec  8 03:55 console.ninja.js
+-rw-r--r--  1 root root  8715 Dec  8 03:55 guard.js
+-rw-r--r--  1 root root  8027 Dec  8 03:55 index.html
+-rw-r--r--  1 root root 11208 Dec  8 03:55 login.html
+-rw-r--r--  1 root root  7268 Dec  8 03:55 mining.html
+-rw-r--r--  1 root root 11377 Dec  8 03:55 regulatory.html
+-rw-r--r--  1 root root 14543 Dec  8 03:55 styles.css
+-rw-r--r--  1 root root  9142 Dec  8 03:55 trading.html

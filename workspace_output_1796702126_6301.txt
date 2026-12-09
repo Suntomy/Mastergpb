@@ -1,0 +1,6 @@
+index.html updated
+bank.html updated
+trading.html updated
+mining.html updated
+regulatory.html updated
+44:      <a href="login.html">Sign in</a>

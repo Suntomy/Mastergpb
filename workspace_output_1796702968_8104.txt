@@ -1,0 +1,11 @@
+277:            <div class="card-body" id="adminTradesBody">
+412:            <div class="card-body" id="positionsBody">
+438:        loadActiveTrades();
+439:        updateDashboardStats();
+444:function updateDashboardStats() {
+454:        const balanceElements = document.querySelectorAll('.stat-card:nth-child(2) .value');
+462:        const profitElements = document.querySelectorAll('.stat-card:nth-child(3) .value');
+516:        loadActiveTrades();
+534:            updateDashboardStats();
+576:function loadActiveTrades() {
+750:        updateDashboardStats();

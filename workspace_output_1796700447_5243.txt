@@ -1,0 +1,15 @@
+total 3092
+drwxr-xr-x  6 user user    4096 Dec  8 03:27 .
+drwxr-xr-x 20 root root    4096 Nov 20 19:51 ..
+drwxr-xr-x  4 user user    4096 Nov 20 03:29 .agent_hooks
+drwxr-xr-x 10 root root    4096 Dec  8 03:27 .browser_data
+drwxr-xr-x  3 root root    4096 Nov 20 19:49 .psiphon_data
+-rw-r--r--  1 root root  383238 Dec  8 03:27 .trashed-1798966341-Screenshot_2026-12-04-09-51-43-536_com.openai.chatgpt.jpg
+-rw-r--r--  1 root root 2552565 Dec  8 03:27 Global_certifitcate.jpg
+drwxr-xr-x  2 root root    4096 Dec  8 03:27 outputs
+-rw-r--r--  1 root root   21201 Dec  8 03:27 payment.html
+-rw-r--r--  1 root root  175112 Dec  8 03:27 payment4.html
+---
+/workspace/Global_certifitcate.jpg: PNG image data, 1024 x 1536, 8-bit/color RGB, non-interlaced
+/workspace/payment.html:            JavaScript source, Unicode text, UTF-8 text
+/workspace/payment4.html:           Unicode text, UTF-8 text, with very long lines (1402)

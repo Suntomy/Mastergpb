@@ -1,0 +1,3 @@
+URL: http://localhost:8080/account.html?v=3#overview
+Result: JS result: go
+Result: JS result: Welcome to Global Pilgrim

@@ -1,0 +1,44 @@
+6:let currentUser = null;
+7:let marketUpdateInterval = null;
+8:let robotTradingInterval = null;
+9:let metaTraderConnected = false;
+20:function checkSession() {
+28:function saveSession(user) {
+33:function clearSession() {
+39:function showLogin() {
+43:function showRegister() {
+47:function closeModal(modalId) {
+51:function showForgotPassword() {
+59:function handleLogin(event) {
+87:function handleRegister(event) {
+117:function logout() {
+125:function showDashboard() {
+152:function hideDashboard() {
+161:function createAdminDashboard() {
+271:function createUserDashboard() {
+394:function initializeDashboardComponents() {
+403:function updateDashboardStats() {
+431:function updateTradingMode() {
+443:function executeTrade(type) {
+482:function startRobotTrading() {
+500:function stopRobotTrading() {
+507:function startMarketUpdates() {
+516:function updateMarketPrices() {
+535:function loadActiveTrades() {
+547:function checkMetaTraderConnection() {
+552:function connectMetaTrader() {
+562:function disconnectMetaTrader() {
+573:function approveUser(userId) {
+583:function deleteUser(userId) {
+591:function editUserBalance(userId) {
+610:function generateUserPassword(userId) {
+623:function showDepositModal() {
+644:function showWithdrawModal() {
+684:function handleWithdraw(event) {
+715:function showTransferModal() {
+732:function addTerminalMessage(message, type = 'info') {
+752:function showMessage(message, type) {
+767:function showDemo() {
+772:function initializeEventListeners() {
+=== html ids in index.html ===
+7

@@ -1,0 +1,201 @@
+=== payment.html (first 200 lines) ===
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071b35">
+
+<title>Global Pilgrim Bank Plc | Payments</title>
+
+<style>
+:root {
+  --navy:#071b35;
+  --blue:#1264c0;
+  --gold:#d9ad50;
+  --bg:#f2f5f9;
+  --white:#fff;
+  --green:#14834a;
+  --red:#c53030;
+  --muted:#718096;
+}
+
+* {box-sizing:border-box}
+
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:#182b43;
+}
+
+header {
+  background:var(--navy);
+  color:white;
+  padding:18px;
+  border-bottom:4px solid var(--gold);
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo {
+  width:46px;
+  height:46px;
+  display:grid;
+  place-items:center;
+  background:var(--gold);
+  color:var(--navy);
+  border-radius:50%;
+  font-weight:bold;
+  font-size:20px;
+}
+
+header h2 {margin:0;font-size:19px}
+header small {color:#d5dfeb}
+
+.header-right {
+  margin-left:auto;
+}
+
+nav {
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  background:white;
+  padding:12px;
+  border-bottom:1px solid #ddd;
+}
+
+nav button {
+  border:0;
+  padding:12px 15px;
+  background:#edf2f8;
+  border-radius:7px;
+  cursor:pointer;
+  white-space:nowrap;
+}
+
+nav button.active {
+  background:var(--blue);
+  color:white;
+}
+
+.container {
+  max-width:1150px;
+  margin:auto;
+  padding:20px;
+}
+
+.page {display:none}
+.page.active {display:block}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:15px;
+}
+
+.card {
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 2px 9px #10203010;
+  margin-bottom:15px;
+}
+
+.metric {
+  font-size:25px;
+  font-weight:bold;
+  margin-top:10px;
+}
+
+.muted {
+  color:var(--muted);
+  font-size:13px;
+}
+
+.provider {
+  background:white;
+  border:1px solid #e1e7ef;
+  border-radius:10px;
+  padding:16px;
+}
+
+.status {
+  display:inline-block;
+  background:#fff4d7;
+  color:#8b6500;
+  border-radius:20px;
+  padding:5px 9px;
+  font-size:11px;
+}
+
+label {
+  display:block;
+  margin:13px 0 6px;
+  font-weight:bold;
+  font-size:13px;
+}
+
+input,select {
+  width:100%;
+  padding:12px;
+  border:1px solid #cbd5e0;
+  border-radius:7px;
+  font-size:15px;
+}
+
+button.action {
+  background:var(--blue);
+  color:white;
+  padding:12px 17px;
+  border:0;
+  border-radius:7px;
+  cursor:pointer;
+  margin-top:12px;
+}
+
+button.secondary {
+  background:#e8eef6;
+  color:var(--navy);
+}
+
+button.danger {
+  background:var(--red);
+  color:white;
+}
+
+button:disabled {
+  opacity:.5;
+  cursor:not-allowed;
+}
+
+.notice {
+  background:#eaf3ff;
+  border-left:4px solid var(--blue);
+  padding:14px;
+  border-radius:5px;
+  margin-bottom:15px;
+}
+
+.warning {
+  background:#fff4dc;
+  border-left:4px solid #d49a17;
+  padding:14px;
+  border-radius:5px;
+  margin-bottom:15px;
+}
+
+#message {
+  display:none;
+  padding:14px;
+  margin-bottom:15px;
+  border-radius:7px;
+}
+
+.alert-info {background:#eaf3ff;color:#174d85}

@@ -1,0 +1,3 @@
+ok
+21:                <span>Global Pilgrim<small>Admin</small></span>
+34:                <button class="nav-toggle" id="adminNavToggle" aria-label="Menu"><i class="fas fa-bars"></i></button>

@@ -1,0 +1,163 @@
+                            <button onclick="deleteUser('${u.id}')" class="btn-delete"><i class="fas fa-trash"></i> Delete</button>
+                        </div>
+                    </div>`).join('')}</div>`
+                : `<div class="empty-state"><i class="fas fa-inbox"></i>No accounts are waiting for approval.</div>`}
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-head">
+                <div><h3>All accounts</h3><div class="sub">${allUsers.length} registered</div></div>
+            </div>
+            <div class="card-body card-body--flush">
+                <div class="table-wrap" style="border:0;border-radius:0;background:transparent">
+                    <table>
+                        <thead><tr><th>Name</th><th>Account</th><th>Role</th><th>Balance</th><th>P&L</th><th>Status</th><th></th></tr></thead>
+                        <tbody>
+                        ${allUsers.map(u => `
+                            <tr>
+                                <td><span class="sym">${u.name}</span><div style="font-size:.74rem;color:var(--ink-4)">${u.email}</div></td>
+                                <td class="mono">${u.accountNumber}</td>
+                                <td>${u.role === 'admin' ? '<span class="pill pill--info">Admin</span>' : 'Trader'}</td>
+                                <td class="mono">$${u.balance.toLocaleString()}</td>
+                                <td class="mono ${u.profit >= 0 ? 'up' : 'down'}">$${u.profit.toLocaleString()}</td>
+                                <td><span class="status-${u.status}">${u.status}</span></td>
+                                <td style="white-space:nowrap">
+                                    <button onclick="editUserBalance('${u.id}')" class="btn-edit">Balance</button>
+                                    <button onclick="generateUserPassword('${u.id}')" class="btn-password">Reset</button>
+                                </td>
+                            </tr>`).join('')}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" id="trades">
+            <div class="card-head"><div><h3>Open positions</h3><div class="sub">Live simulated trades</div></div></div>
+            <div class="card-body" id="adminTradesBody">
+                <div class="empty-state"><i class="fas fa-chart-simple"></i>No open positions.</div>
+            </div>
+        </div>
+
+        <div class="card" id="terminal">
+            <div class="card-head"><div><h3>System terminal</h3><div class="sub">Local event stream</div></div></div>
+            <div class="terminal-display" style="border:0;border-radius:0">
+                <div class="terminal-header">
+                    <span class="terminal-title">gpt://admin</span>
+                    <span class="terminal-status online">● online</span>
+                </div>
+                <div class="terminal-content" id="adminTerminal">
+                    <div class="terminal-line info"><span class="ts">--:--:--</span>Owner console initialised</div>
+                    <div class="terminal-line info"><span class="ts">--:--:--</span>Owner: Olawale Abdul-Ganiyu</div>
+                    <div class="terminal-line info"><span class="ts">--:--:--</span>Environment: SIMULATION (localStorage)</div>
+                    <div class="terminal-line warning"><span class="ts">--:--:--</span>No real funds are held by this build</div>
+                </div>
+            </div>
+        </div>
+    </div>`;
+}
+
+function createUserDashboard() {
+=== USER ===
+            <div class="stat-card"><div class="label">Open positions</div><div class="value" id="statPositions">0</div><div class="delta">Across all instruments</div></div>
+            <div class="stat-card"><div class="label">Terminal bridge</div><div class="value" style="font-size:1.05rem">${mtStatus.connected ? 'Connected' : 'Offline'}</div><div class="delta">${mtStatus.connected ? 'MT bridge active' : 'Not connected'}</div></div>
+        </div>
+
+        <div class="grid-2">
+            <div class="card" id="trade">
+                <div class="card-head"><div><h3>Order ticket</h3><div class="sub">Simulated execution</div></div></div>
+                <div class="card-body">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="tradingMode">Mode</label>
+                            <select id="tradingMode" onchange="updateTradingMode()">
+                                <option value="manual">Manual</option>
+                                <option value="automatic">Automatic</option>
+                                <option value="robot">Robot</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="currencyPair">Instrument</label>
+                            <select id="currencyPair">
+                                <option value="EUR/USD">EUR/USD</option>
+                                <option value="GBP/USD">GBP/USD</option>
+                                <option value="USD/JPY">USD/JPY</option>
+                                <option value="AUD/USD">AUD/USD</option>
+                                <option value="USD/CAD">USD/CAD</option>
+                                <option value="USD/CHF">USD/CHF</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="lotSize">Lot size</label>
+                            <input type="number" id="lotSize" min="0.01" max="500" step="0.01" value="0.1">
+                        </div>
+                        <div class="form-group">
+                            <label>Current price</label>
+                            <div id="currentPrice" class="price-display mono" style="padding:.78rem .95rem;background:rgba(4,10,20,.72);border:1px solid rgba(255,255,255,.09);border-radius:8px">—</div>
+                        </div>
+                    </div>
+                    <div class="flex gap-12" style="margin-top:6px">
+                        <button onclick="executeTrade('buy')" class="btn-buy btn-block">Buy</button>
+                        <button onclick="executeTrade('sell')" class="btn-sell btn-block">Sell</button>
+                    </div>
+
+                    <div class="robot-controls" id="robotControls" style="display:none;margin-top:18px">
+                        <div class="robot-status">
+                            <span class="orb" id="robotOrb"></span>
+                            <div><b>Robot strategy</b><small>Re-evaluates every 6 seconds</small></div>
+                        </div>
+                        <div class="flex gap-8">
+                            <button onclick="startRobotTrading()" class="btn-start-robot">Start</button>
+                            <button onclick="stopRobotTrading()" class="btn-stop-robot">Stop</button>
+                        </div>
+                    </div>
+                    <p class="form-hint" style="margin-top:14px">
+                        Outcomes are symmetric: this simulation does not bias results toward profit.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card" id="funds">
+                <div class="card-head"><div><h3>Funds</h3><div class="sub">Practice ledger</div></div></div>
+                <div class="card-body">
+                    <div class="payment-info">
+                        <i class="fas fa-circle-info"></i>
+                        Deposits in this build are simulated ledger entries. No payment provider is
+                        connected and no card is charged.
+                    </div>
+                    <div class="payment-options">
+                        <button onclick="showDepositModal()" class="btn-deposit btn-block">Deposit</button>
+                        <button onclick="showWithdrawModal()" class="btn-withdraw btn-block">Withdraw</button>
+                        <button onclick="showTransferModal()" class="btn-transfer btn-block">Transfer</button>
+                    </div>
+                    <div class="payment-status">
+                        <i class="fas fa-flask"></i> Practice mode — funds are not real
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-head"><div><h3>Open positions</h3><div class="sub">Simulated fills</div></div></div>
+            <div class="card-body" id="positionsBody">
+                <div class="empty-state"><i class="fas fa-chart-simple"></i>No open positions yet. Place an order to begin.</div>
+            </div>
+        </div>
+
+        <div class="card" id="log">
+            <div class="card-head"><div><h3>Activity log</h3><div class="sub">Local session events</div></div></div>
+            <div class="terminal-display" style="border:0;border-radius:0">
+                <div class="terminal-header">
+                    <span class="terminal-title">gpt://trader</span>
+                    <span class="terminal-status" id="terminalStatus">ready</span>
+                </div>
+                <div class="terminal-content" id="tradingTerminal">
+                    <div class="terminal-line info">Terminal initialised</div>
+                    <div class="terminal-line info">Market feed: simulated</div>
+                    <div class="terminal-line info">Environment: SIMULATION — no real funds</div>
+                </div>
+            </div>
+        </div>

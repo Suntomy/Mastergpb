@@ -1,0 +1,4 @@
+URL: http://localhost:8080/assistant.html
+Result: JS result: sent
+Use see-image to view: /workspace/.screenshots/step_027.png
+=== END ===

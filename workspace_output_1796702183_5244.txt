@@ -1,0 +1,1 @@
+Result: JS result: e are supported through a server-side integration. The correct flow is: your server creates the transaction with the secret key, the customer pays on the provider's page, the provider calls your webhook, and your server verifies the signature before crediting anything. Secret keys must never appear in client-side code.

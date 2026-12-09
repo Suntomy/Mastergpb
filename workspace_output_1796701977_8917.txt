@@ -1,0 +1,4 @@
+URL: http://localhost:8080/login.html?next=%2Faccount.html
+Title: Global Pilgrim — Sign in
+--- should redirect to login ---
+URL: http://localhost:8080/login.html

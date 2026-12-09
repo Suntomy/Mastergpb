@@ -1,0 +1,50 @@
+5:// Database Simulation using localStorage
+12:        if (!localStorage.getItem('gpt_initialized')) {
+13:            // Initialize admin account
+14:            const adminAccount = {
+20:                password: this.hashPassword('admin123'),
+21:                role: 'admin',
+22:                balance: 1000000,
+23:                profit: 0,
+30:            const users = [adminAccount];
+48:            // Save to localStorage
+49:            localStorage.setItem('gpt_users', JSON.stringify(users));
+50:            localStorage.setItem('gpt_trading', JSON.stringify(tradingData));
+51:            localStorage.setItem('gpt_payments', JSON.stringify(paymentData));
+52:            localStorage.setItem('gpt_initialized', 'true');
+56:    hashPassword(password) {
+58:        return btoa(password);
+113:        return JSON.parse(localStorage.getItem('gpt_users')) || [];
+140:            password: this.hashPassword(userData.password),
+142:            balance: 0,
+143:            profit: 0,
+149:        localStorage.setItem('gpt_users', JSON.stringify(users));
+158:            localStorage.setItem('gpt_users', JSON.stringify(users));
+167:        localStorage.setItem('gpt_users', JSON.stringify(filteredUsers));
+180:            ? user.balance + amount 
+181:            : user.balance - amount;
+185:        return this.updateUser(userId, { balance: newBalance });
+191:        const newProfit = user.profit + amount;
+192:        return this.updateUser(userId, { profit: newProfit });
+197:        return JSON.parse(localStorage.getItem('gpt_trading'));
+201:        localStorage.setItem('gpt_trading', JSON.stringify(data));
+215:            profit: 0,
+242:        // Calculate profit
+247:        trade.profit = priceDiff * trade.lotSize * 100000; // Standard lot calculation
+253:            profit: trade.profit
+261:        // Update user profit AND balance with real profit
+262:        if (trade.profit > 0) {
+263:            this.updateProfit(trade.userId, trade.profit);
+264:            this.updateBalance(trade.userId, trade.profit, 'credit');
+265:        } else if (trade.profit < 0) {
+266:            this.updateProfit(trade.userId, trade.profit);
+267:            this.updateBalance(trade.userId, Math.abs(trade.profit), 'debit');
+319:        // Simulate price movement with bias towards profit
+320:        const profitBias = 0.0003; // Bias towards profit
+323:            ? pair.ask + priceChange + profitBias 
+324:            : pair.bid - priceChange - profitBias;
+326:        // Calculate profit
+327:        const profit = trade.type === 'buy' 
+331:        // Check if profit threshold reached (0.02)
+332:        if (profit >= 0.02) {
+333:            // Close trade and reinvest profit

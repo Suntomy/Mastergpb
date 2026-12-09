@@ -1,0 +1,101 @@
+        // Simple signature generation (use proper cryptographic signing in production)
+        const signature = btoa(dataString).substring(0, 64);
+        
+        return {
+            signature: signature,
+            owner: ownerSignature,
+            timestamp: timestamp,
+            verified: true
+        };
+    }
+
+    // User Management
+    getUsers() {
+        return JSON.parse(localStorage.getItem('gpt_users')) || [];
+    }
+
+    getUserById(id) {
+        const users = this.getUsers();
+        return users.find(user => user.id === id);
+    }
+
+    getUserByEmail(email) {
+        const users = this.getUsers();
+        return users.find(user => user.email === email);
+    }
+
+    getUserByAccountNumber(accountNumber) {
+        const users = this.getUsers();
+        return users.find(user => user.accountNumber === accountNumber);
+    }
+
+    createUser(userData) {
+        const users = this.getUsers();
+        const newUser = {
+            id: 'USER' + Date.now(),
+            accountNumber: this.generateAccountNumber(),
+            serialNumber: this.generateSerialNumber(),
+            name: userData.name,
+            email: userData.email,
+            phone: userData.phone,
+            password: this.hashPassword(userData.password),
+            role: 'user',
+            balance: 0,
+            profit: 0,
+            status: 'pending',
+            createdAt: new Date().toISOString()
+        };
+
+        users.push(newUser);
+        localStorage.setItem('gpt_users', JSON.stringify(users));
+        return newUser;
+    }
+
+    updateUser(userId, updates) {
+        const users = this.getUsers();
+        const index = users.findIndex(user => user.id === userId);
+        if (index !== -1) {
+            users[index] = { ...users[index], ...updates };
+            localStorage.setItem('gpt_users', JSON.stringify(users));
+            return users[index];
+        }
+        return null;
+    }
+
+    deleteUser(userId) {
+        const users = this.getUsers();
+        const filteredUsers = users.filter(user => user.id !== userId);
+        localStorage.setItem('gpt_users', JSON.stringify(filteredUsers));
+    }
+
+    approveUser(userId) {
+        return this.updateUser(userId, { status: 'approved' });
+    }
+
+    // Balance Management
+    updateBalance(userId, amount, type) {
+        const user = this.getUserById(userId);
+        if (!user) return false;
+
+        const newBalance = type === 'credit' 
+            ? user.balance + amount 
+            : user.balance - amount;
+
+        if (newBalance < 0) return false;
+
+        return this.updateUser(userId, { balance: newBalance });
+    }
+
+    updateProfit(userId, amount) {
+        const user = this.getUserById(userId);
+        if (!user) return false;
+        const newProfit = user.profit + amount;
+        return this.updateUser(userId, { profit: newProfit });
+    }
+
+    // Trading Operations
+    getTradingData() {
+        return JSON.parse(localStorage.getItem('gpt_trading'));
+    }
+
+    saveTradingData(data) {

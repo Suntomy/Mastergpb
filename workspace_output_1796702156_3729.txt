@@ -1,0 +1,20 @@
+=== BROWSER STATE ===
+URL: https://sites.super.myninja.ai/07f725db-35ef-409b-938f-8d8c99dd0514/b1eba34f/index.html
+Title: Global Pilgrim — Bank · Trading · Mining
+Result: JS result: {"integrity":"verified","build":"1.0.0","licences":"pending"}
+
+Interactive elements (11):
+  [0] a "Regulatory" -> regulatory.html
+  [1] a "Banking" -> bank.html
+  [2] a "Trading" -> trading.html
+  [3] a "Mining" -> mining.html
+  [4] a "Assistant" -> assistant.html
+  [5] a "Sign in" -> login.html
+  [6] a "Account" -> account.html
+  [7] a "DIVISION 01
+      Global Pilgrim Bank
+      Deposit accounts" -> bank.html
+  [8] a "DIVISION 02
+      Global Pilgrim Trading
+      Institutional" -> trading.html
+  [9] a "DIVISION 03

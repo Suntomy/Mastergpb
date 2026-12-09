@@ -1,0 +1,80 @@
+=== bank ===
+Banking built on a
+Good day, 
+Account details
+Recent activity
+Transfer money
+Routing preview
+Recent transfers
+Fund your account
+Choose a channel
+Card deposit
+Collection account
+Deposit history
+Withdraw funds
+Withdrawal limits
+=== trading ===
+Sign in to open the terminal
+Multi-asset terminal
+Open positions
+Trade tape
+Positions
+Robot desk
+Robot control
+Robot activity
+Profit protection
+Fund trading capital
+Deposit
+Funding rules
+Withdraw profit
+Profit balance
+=== mining ===
+Sign in to open the mine
+Pilgrim Coin mining floor
+Mining wallets
+Live hash feed
+Recent mining events
+Wallets
+Convert mining balance
+Conversion
+Reference rates
+Mining log
+Conversions
+Mining rights
+Your entitlement
+How accrual works
+=== gpay-wallet ===
+Instant card, Google Pay &amp; crypto
+Sign in required
+Global Pilgrim Trade — Instant Card &amp; GPay
+Global Pilgrim Crypto Wallet Engine
+Recent card, GPay &amp; crypto activity
+=== robot ===
+Sync robot
+Connection
+Quick actions
+Sync &amp; backup configuration
+Remote endpoint
+What the robot carries
+Version history
+Material carried
+Robot fleet
+Hybrid hosting
+Topology
+MQTT broker
+Robot log
+=== admin ===
+Master administration sign-in
+Group command centre
+Latest postings
+Recent activity
+Customer register
+Manual debit &amp; credit
+Post an adjustment
+Recent manual adjustments
+Open a customer account
+Customer details
+Issued account
+Wallets &amp; currencies
+Account holder wallet
+Move funds

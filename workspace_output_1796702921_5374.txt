@@ -1,0 +1,5 @@
+529:    authenticateUser(email, password) {
+537:    authenticateByAccountNumber(accountNumber, password) {
+597:    authenticateUser: (email, password) => db.authenticateUser(email, password),
+598:    authenticateByAccountNumber: (accountNumber, password) => db.authenticateByAccountNumber(accountNumber, password),
+---

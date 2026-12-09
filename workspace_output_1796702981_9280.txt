@@ -1,0 +1,36 @@
+
+    // Trading Operations
+    getTradingData() {
+        return JSON.parse(localStorage.getItem('gpt_trading'));
+    }
+
+    saveTradingData(data) {
+        localStorage.setItem('gpt_trading', JSON.stringify(data));
+    }
+
+    createTrade(userId, tradeData) {
+        const tradingData = this.getTradingData();
+        const trade = {
+            id: 'TRADE' + Date.now(),
+            userId: userId,
+            symbol: tradeData.symbol,
+            type: tradeData.type, // 'buy' or 'sell'
+            lotSize: tradeData.lotSize,
+            entryPrice: tradeData.entryPrice,
+            currentPrice: tradeData.entryPrice,
+            status: 'active',
+            profit: 0,
+            createdAt: new Date().toISOString(),
+            mode: tradeData.mode, // 'manual', 'automatic', 'robot'
+            signature: this.generateTransactionSignature({
+                userId,
+                symbol: tradeData.symbol,
+                type: tradeData.type,
+                lotSize: tradeData.lotSize
+            })
+        };
+
+        tradingData.activeTrades.push(trade);
+        this.saveTradingData(tradingData);
+        return trade;
+    }

@@ -1,0 +1,2 @@
+rewritten
+frontend.js OK

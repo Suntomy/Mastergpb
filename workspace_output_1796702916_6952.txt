@@ -1,0 +1,70 @@
+// Global Pilgrim Trader - Enhanced Backend JavaScript
+// Owner: Olawale Abdul-Ganiyu
+// Contact: adeganglobal@gmail.com, +2349030277275
+
+// Database Simulation using localStorage
+class Database {
+    constructor() {
+        this.initializeDatabase();
+    }
+
+    initializeDatabase() {
+        if (!localStorage.getItem('gpt_initialized')) {
+            // Initialize admin account
+            const adminAccount = {
+                id: 'ADMIN001',
+                accountNumber: '0022345678',
+                name: 'Olawale Abdul-Ganiyu',
+                email: 'adeganglobal@gmail.com',
+                phone: '+2349030277275',
+                password: this.hashPassword('admin123'),
+                role: 'admin',
+                balance: 1000000,
+                profit: 0,
+                status: 'approved',
+                serialNumber: this.generateSerialNumber(),
+                createdAt: new Date().toISOString()
+            };
+
+            // Initialize users array
+            const users = [adminAccount];
+
+            // Initialize trading data
+            const tradingData = {
+                activeTrades: [],
+                tradeHistory: [],
+                marketData: this.generateMarketData(),
+                metaTraderConnected: false,
+                metaTraderTerminalId: null
+            };
+
+            // Initialize payment data
+            const paymentData = {
+                transactions: [],
+                pendingDeposits: [],
+                pendingWithdrawals: []
+            };
+
+            // Save to localStorage
+            localStorage.setItem('gpt_users', JSON.stringify(users));
+            localStorage.setItem('gpt_trading', JSON.stringify(tradingData));
+            localStorage.setItem('gpt_payments', JSON.stringify(paymentData));
+            localStorage.setItem('gpt_initialized', 'true');
+        }
+    }
+
+    hashPassword(password) {
+        // Simple hash for demo (use proper hashing in production)
+        return btoa(password);
+    }
+
+    generateSerialNumber() {
+        return 'GPT-' + Math.random().toString(36).substr(2, 9).toUpperCase();
+    }
+
+    generateAccountNumber() {
+        let accountNumber;
+        do {
+            accountNumber = Math.floor(1000000000 + Math.random() * 9000000000).toString();
+        } while (this.getUserByAccountNumber(accountNumber));
+        return accountNumber;

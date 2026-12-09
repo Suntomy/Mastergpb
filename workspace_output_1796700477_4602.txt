@@ -1,0 +1,49 @@
+=== payment4.html structure ===
+<title>Withdraw Winnings</title>
+<title>Global Pilgrim Bank Plc | Payments</title>
+<title>Global Pilgrim Bank Plc | Payments</title>
+--- scripts/src ---
+src="https://google.com"
+--- monnify/api mentions ---
+Central Bank
+Central Bank of Nigeria (CBN) license. [1
+Central Bank of Nigeria.
+Central Bank of Russia
+Central Bank of the Republic of Türkiye
+Central Bank of the UAE
+License (PSSP)You connect directly to NIBSS and card schemes (Verve
+Licensed Banking-as-a-Service (BaaS) APIs: If you do not hold a dir
+Licensed brokerage operations GPB Digital Assets
+Monnify
+Monnify for virtual accounts and transfers
+Monnify) requires choosing between aggregating existing licensed in
+Monnify: API: MK_TEST_Y4MZG4LTF4
+SECRET
+SECRET_HASH
+SECRET_KEY
+Secret key: HJ7R8AV8QSJNZ9U98BXH8E49KCJR073Q
+Secrets and key management
+central bank settlement license
+central bank the commercial bank and microfinance bank
+license
+licensed APIs is the fastest and most cost-effective way to launch
+licensed partners (e.g.
+licensed provider via API to clear real funds (such as Paystack
+monnify Monnify notifications
+monnify'
+monnify-signature'] ||
+monnify.com
+monnify: process.env.MONNIFY_WEBHOOK_SECRET
+secret
+secret = secrets[provider]
+secret code and many as it comes and the same
+secret hash.
+secret keys for your users.
+secret management.
+secret)
+secret) return false
+secret) {
+secretly alter a customer's financial history.
+secrets
+--- size/lines ---
+6344 payment4.html

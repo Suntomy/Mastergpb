@@ -1,0 +1,31 @@
+257:        tradingData.activeTrades.push(trade);
+258-        this.saveTradingData(tradingData);
+259-        return trade;
+260-    }
+261-
+262-    closeTrade(tradeId, exitPrice) {
+263-        const tradingData = this.getTradingData();
+264-        const tradeIndex = tradingData.activeTrades.findIndex(t => t.id === tradeId);
+265-        
+266-        if (tradeIndex === -1) return null;
+267-
+268-        const trade = tradingData.activeTrades[tradeIndex];
+269-        trade.exitPrice = exitPrice;
+270-        trade.status = 'closed';
+271-        trade.closedAt = new Date().toISOString();
+272-
+273-        // Calculate profit
+274-        const priceDiff = trade.type === 'buy' 
+275-            ? exitPrice - trade.entryPrice 
+276-            : trade.entryPrice - exitPrice;
+277-        
+278-        trade.profit = priceDiff * trade.lotSize * 100000; // Standard lot calculation
+279-
+280-        // Add closing signature
+281-        trade.closingSignature = this.generateTransactionSignature({
+282-            tradeId,
+283-            exitPrice,
+284-            profit: trade.profit
+285-        });
+286-
+287-        // Move to history

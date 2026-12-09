@@ -1,0 +1,4 @@
+URL: http://localhost:8080/account.html#overview
+Title: Global Pilgrim — My account
+Use see-image to view: /workspace/.screenshots/step_024.png
+=== END ===

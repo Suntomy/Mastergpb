@@ -1,0 +1,70 @@
+8:    <style>
+125:    </style>
+128:<body>
+130:    <nav class="navbar">
+131:        <div class="nav-container">
+132:            <div class="logo">
+133:                <i class="fas fa-flask"></i>
+136:            <div class="nav-buttons">
+137:                <a href="index.html" class="btn-connect">
+138:                    <i class="fas fa-wallet"></i> Go to Wallet
+140:                <a href="../index.html" class="btn-connect">
+141:                    <i class="fas fa-chart-line"></i> Go to Trading
+148:    <div class="test-container">
+149:        <div class="test-header">
+150:            <h1>Integration Testing Suite</h1>
+154:        <div class="test-grid">
+156:            <div class="test-card">
+157:                <h2>Connection Test</h2>
+158:                <div class="test-item">
+160:                    <input type="text" id="tradingUrl" value="http://localhost:8000" placeholder="Enter trading platform URL">
+162:                <div class="test-item">
+164:                    <input type="text" id="walletUrl" value="http://localhost:8080" placeholder="Enter wallet URL">
+166:                <div class="test-item">
+168:                    <input type="text" id="apiKey" value="test-api-key-123" placeholder="Enter API key">
+170:                <button class="test-btn" onclick="testConnection()">
+171:                    <i class="fas fa-plug"></i> Test Connection
+173:                <div id="connectionResult" class="test-result">
+179:            <div class="test-card">
+180:                <h2>Wallet Operations</h2>
+181:                <div class="test-item">
+183:                    <select id="walletOperation">
+190:                <div class="test-item" id="walletAmountGroup" style="display: none;">
+192:                    <input type="number" id="walletAmount" value="100" placeholder="Enter amount">
+194:                <div class="test-item" id="walletRecipientGroup" style="display: none;">
+196:                    <input type="text" id="walletRecipient" value="0x1234567890abcdef" placeholder="Enter recipient address">
+198:                <button class="test-btn" onclick="testWalletOperation()">
+199:                    <i class="fas fa-wallet"></i> Test Wallet
+201:                <div id="walletResult" class="test-result">
+207:            <div class="test-card">
+208:                <h2>Trading Operations</h2>
+209:                <div class="test-item">
+211:                    <select id="tradingOperation">
+218:                <div class="test-item" id="tradingAmountGroup" style="display: none;">
+220:                    <input type="number" id="tradingAmount" value="1000" placeholder="Enter amount">
+222:                <div class="test-item" id="tradingSymbolGroup" style="display: none;">
+224:                    <select id="tradingSymbol">
+230:                <button class="test-btn" onclick="testTradingOperation()">
+231:                    <i class="fas fa-chart-line"></i> Test Trading
+233:                <div id="tradingResult" class="test-result">
+239:            <div class="test-card">
+240:                <h2>Integration Test</h2>
+241:                <div class="test-item">
+243:                    <select id="integrationScenario">
+250:                <div class="test-item">
+252:                    <input type="number" id="integrationAmount" value="500" placeholder="Enter amount">
+254:                <button class="test-btn" onclick="testIntegration()">
+255:                    <i class="fas fa-sync"></i> Test Integration
+257:                <div id="integrationResult" class="test-result">
+263:            <div class="test-card">
+264:                <h2>Payment Gateway Test</h2>
+265:                <div class="test-item">
+267:                    <select id="paymentGateway">
+275:                <div class="test-item">
+277:                    <input type="number" id="paymentAmount" value="100" placeholder="Enter amount">
+279:                <div class="test-item">
+281:                    <input type="text" id="paymentRecipient" value="0x1234567890abcdef" placeholder="Enter recipient">
+283:                <button class="test-btn" onclick="testPaymentGateway()">
+284:                    <i class="fas fa-credit-card"></i> Test Payment
+286:                <div id="paymentResult" class="test-result">
+292:            <div class="test-card">

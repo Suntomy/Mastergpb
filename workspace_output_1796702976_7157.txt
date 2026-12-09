@@ -1,0 +1,36 @@
+function createUserDashboard() {
+    const mtStatus = GPTBackend.getMetaTraderStatus();
+
+    const links = [
+        { id: 'ov', label: 'Overview', icon: 'fa-gauge-high' },
+        { id: 'trade', label: 'Terminal', icon: 'fa-chart-line' },
+        { id: 'funds', label: 'Funds', icon: 'fa-wallet' },
+        { id: 'log', label: 'Activity', icon: 'fa-terminal' }
+    ];
+
+    return `
+    ${sidebar(links, 'ov')}
+    <div class="dashboard-main">
+        ${simBanner()}
+
+        <div class="dashboard-header">
+            <div>
+                <h2>Welcome, ${currentUser.name.split(' ')[0]}</h2>
+                <p>Account ${currentUser.accountNumber} · ${currentUser.status === 'approved' ? 'Verified' : 'Pending review'}</p>
+            </div>
+            <div class="dashboard-actions">
+                <button onclick="showDepositModal()" class="btn-deposit"><i class="fas fa-plus"></i> Deposit</button>
+                <button onclick="showWithdrawModal()" class="btn-withdraw"><i class="fas fa-minus"></i> Withdraw</button>
+                <button onclick="showTransferModal()" class="btn-transfer"><i class="fas fa-right-left"></i> Transfer</button>
+            </div>
+        </div>
+
+        <div class="dashboard-stats" id="ov">
+            <div class="stat-card"><div class="label">Simulated balance</div><div class="value" id="statBalance">$${currentUser.balance.toLocaleString()}</div><div class="delta">Practice funds</div></div>
+            <div class="stat-card"><div class="label">Simulated P&L</div><div class="value ${currentUser.profit >= 0 ? 'up' : 'down'}" id="statProfit">$${currentUser.profit.toLocaleString()}</div><div class="delta">Not a performance record</div></div>
+            <div class="stat-card"><div class="label">Open positions</div><div class="value" id="statPositions">0</div><div class="delta">Across all instruments</div></div>
+            <div class="stat-card"><div class="label">Terminal bridge</div><div class="value" style="font-size:1.05rem">${mtStatus.connected ? 'Connected' : 'Offline'}</div><div class="delta">${mtStatus.connected ? 'MT bridge active' : 'Not connected'}</div></div>
+        </div>
+
+        <div class="grid-2">
+            <div class="card" id="trade">

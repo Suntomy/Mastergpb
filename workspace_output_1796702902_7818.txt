@@ -1,0 +1,90 @@
+    container.innerHTML = pendingUsers.map(user => `
+        <div class="user-card">
+            <div class="user-details">
+                <h4>${user.name}</h4>
+                <p><i class="fas fa-envelope"></i> ${user.email}</p>
+                <p><i class="fas fa-phone"></i> ${user.phone}</p>
+                <p><i class="fas fa-id-card"></i> Account: ${user.accountNumber}</p>
+                <p><i class="fas fa-barcode"></i> Serial: ${user.serialNumber}</p>
+                <p><i class="fas fa-calendar"></i> Created: ${new Date(user.createdAt).toLocaleDateString()}</p>
+            </div>
+            <div class="user-actions">
+                <button onclick="approveUser('${user.id}')" class="btn-approve">
+                    <i class="fas fa-check"></i> Approve
+                </button>
+                <button onclick="deleteUser('${user.id}')" class="btn-delete">
+                    <i class="fas fa-trash"></i> Delete
+                </button>
+            </div>
+        </div>
+    `).join('');
+}
+
+function loadAllUsers() {
+    const allUsers = GPTBackend.getAllUsers();
+    const container = document.getElementById('allUsersList');
+    
+    container.innerHTML = allUsers.map(user => `
+        <div class="user-card">
+            <div class="user-details">
+                <h4>${user.name} ${user.role === 'admin' ? '<span class="admin-badge">ADMIN</span>' : ''}</h4>
+                <p><i class="fas fa-envelope"></i> ${user.email}</p>
+                <p><i class="fas fa-phone"></i> ${user.phone}</p>
+                <p><i class="fas fa-id-card"></i> Account: ${user.accountNumber}</p>
+                <p><i class="fas fa-barcode"></i> Serial: ${user.serialNumber}</p>
+                <p><i class="fas fa-wallet"></i> Balance: $${user.balance.toLocaleString()}</p>
+                <p><i class="fas fa-chart-line"></i> Profit: $${user.profit.toLocaleString()}</p>
+                <p><i class="fas fa-status"></i> Status: <span class="status-${user.status}">${user.status}</span></p>
+            </div>
+            <div class="user-actions">
+                <button onclick="editUserBalance('${user.id}')" class="btn-edit">
+                    <i class="fas fa-dollar-sign"></i> Edit Balance
+                </button>
+                <button onclick="generateUserPassword('${user.id}')" class="btn-password">
+                    <i class="fas fa-key"></i> Generate Password
+                </button>
+                ${user.role !== 'admin' ? `
+                    <button onclick="deleteUser('${user.id}')" class="btn-delete">
+                        <i class="fas fa-trash"></i> Delete
+                    </button>
+                ` : ''}
+            </div>
+        </div>
+    `).join('');
+}
+
+function showAddUserModal() {
+=== trades ===
+    container.innerHTML = tradingData.activeTrades.map(trade => {
+        const user = GPTBackend.db.getUserById(trade.userId);
+        return `
+            <div class="trade-card">
+                <div class="trade-header">
+                    <span class="trade-symbol">${trade.symbol}</span>
+                    <span class="trade-type ${trade.type}">${trade.type.toUpperCase()}</span>
+                </div>
+                <div class="trade-details">
+                    <div class="trade-detail">User: <span>${user ? user.name : 'Unknown'}</span></div>
+                    <div class="trade-detail">Account: <span>${user ? user.accountNumber : 'N/A'}</span></div>
+                    <div class="trade-detail">Lot Size: <span>${trade.lotSize}</span></div>
+                    <div class="trade-detail">Entry: <span>${trade.entryPrice.toFixed(5)}</span></div>
+                    <div class="trade-detail">Current: <span>${trade.currentPrice.toFixed(5)}</span></div>
+                    <div class="trade-detail">Mode: <span>${trade.mode}</span></div>
+                    <div class="trade-detail">Time: <span>${new Date(trade.createdAt).toLocaleString()}</span></div>
+                    <div class="trade-detail">Signature: <span>${trade.signature.signature.substring(0, 16)}...</span></div>
+                    <div class="trade-detail">Signed by: <span>${trade.signature.owner}</span></div>
+                </div>
+            </div>
+        `;
+    }).join('');
+}
+
+// Payment Management Functions
+function loadPayments() {
+    const paymentData = GPTBackend.getPaymentData();
+    const container = document.getElementById('paymentList');
+    
+    if (paymentData.transactions.length === 0) {
+        container.innerHTML = '<div class="empty-state"><i class="fas fa-credit-card"></i><p>No transactions</p></div>';
+        return;
+    }

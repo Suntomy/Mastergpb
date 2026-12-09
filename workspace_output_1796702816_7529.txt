@@ -1,0 +1,64 @@
+29:                <span id="adminName">Admin</span>
+38:        <section id="dashboard" class="admin-section active">
+49:                        <p id="totalUsers">0</p>
+58:                        <p id="activeUsers">0</p>
+67:                        <p id="pendingUsers">0</p>
+76:                        <p id="totalBalance">$0</p>
+85:                        <p id="totalProfit">$0</p>
+94:                        <p id="activeTrades">0</p>
+107:                    <div class="terminal-content" id="adminTerminal">
+123:        <section id="users" class="admin-section">
+134:                <div class="user-list" id="pendingUsersList">
+142:                <div class="user-list" id="allUsersList">
+149:        <section id="trades" class="admin-section">
+151:            <div class="trade-list" id="tradeList">
+157:        <section id="payments" class="admin-section">
+159:            <div class="payment-list" id="paymentList">
+165:        <section id="settings" class="admin-section">
+215:    <div id="addUserModal" class="modal">
+219:            <form id="addUserForm" onsubmit="handleAddUser(event)">
+222:                    <input type="text" id="newUserName" required>
+226:                    <input type="email" id="newUserEmail" required>
+230:                    <input type="tel" id="newUserPhone" required>
+234:                    <input type="number" id="newUserBalance" value="0" min="0">
+238:                    <input type="checkbox" id="autoGeneratePassword" checked>
+240:                <div class="form-group" id="passwordGroup" style="display: none;">
+242:                    <input type="password" id="newUserPassword">
+250:    <div id="editBalanceModal" class="modal">
+254:            <form id="editBalanceForm" onsubmit="handleEditBalance(event)">
+255:                <input type="hidden" id="editUserId">
+258:                    <input type="text" id="editUserName" readonly>
+262:                    <input type="text" id="editCurrentBalance" readonly>
+266:                    <select id="balanceAction" required>
+273:                    <input type="number" id="balanceAmount" required min="0">
+=== admin.js funcs ===
+17:function checkAdminSession() {
+33:function initializeEventListeners() {
+36:    navLinks.forEach(link => {
+65:function showSection(sectionId) {
+67:    document.querySelectorAll('.admin-section').forEach(section => {
+72:    document.querySelectorAll('.nav-menu a').forEach(link => {
+100:function loadDashboardStats() {
+121:function loadUsers() {
+126:function loadPendingUsers() {
+135:    container.innerHTML = pendingUsers.map(user => `
+157:function loadAllUsers() {
+161:    container.innerHTML = allUsers.map(user => `
+190:function showAddUserModal() {
+194:function handleAddUser(event) {
+239:function approveUser(userId) {
+253:function deleteUser(userId) {
+263:function editUserBalance(userId) {
+273:function handleEditBalance(event) {
+300:function generateUserPassword(userId) {
+319:function loadTrades() {
+328:    container.innerHTML = tradingData.activeTrades.map(trade => {
+353:function loadPayments() {
+362:    container.innerHTML = paymentData.transactions.map(transaction => {
+388:function processTransaction(transactionId) {
+403:function startMarketUpdates() {
+404:    marketUpdateInterval = setInterval(() => {
+410:function updateTerminalMarketData() {
+421:function addTerminalMessage(message, type = 'info') {
+447:function closeModal(modalId) {
+451:function showMessage(message, type) {

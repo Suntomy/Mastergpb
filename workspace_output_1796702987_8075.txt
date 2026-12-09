@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07182c">
+<title>Global Pilgrim Trade Platform</title>
+<link rel="https://suntomy.github.io/Pilgrimtrade/pilgrim-live-site.zip/terminals.html">
+<link rel="https://suntomy.github.io/Pilgrimtrade/pilgrim.zip/index.html">
+<link rel="https://suntomy.github.io/Pilgrimtrade/pilgrim-live-site.zip/index.html">
+<link rel="pilgrim-live-site.zip/index.html">
+<link rel="pilgrim.zip/index.html">
+<link rel="pilgrim-live-site.zip/terminals.html">
+<link rel="https://suntomy.github.io/Pilgrimtrade/index.html">
+<link rel="https://suntomy.github.io/Pilgrimtrade/">
+<link rel="https://suntomy.github.io/Pilgrimtrade/live-bridge.zip/index.html">
+<link rel="https://suntomy.github.io/Pilgrimtrade/pilgrim-live-site.zip/terminals.html">
+<link rel="https://suntomy.github.io/Pilgrimtrade/pilgrim/index.zip/index.html">
+
+<link rel="live-bridge.zip/index.html">
+<link rel="pilgrim/index.html">
+<style>
+/* GLOBAL PILGRIM SHARED NAVIGATION */
+
+.gp-trade-link {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 999999;
+  display: inline-block;
+  padding: 13px 19px;
+  border-radius: 9px;
+  background: #dcb34b;
+  color: #07182c !important;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 13px;
+  text-decoration: none !important;
+  box-shadow: 0 4px 15px #0007;
+...
+8:<title>Global Pilgrim Trade Platform</title>
+26:.gp-trade-link {
+43:.gp-trade-link:hover {
+48:.gp-trade-link:focus {
+234:    <h1>GLOBAL PILGRIM</h1>
+235:    <h2>TRADE PLATFORM</h2>
+253:    <h2>OWNER LOGIN</h2>
+295:  <h2>Welcome, Platform Owner</h2>
+319:      <h2>GLOBAL PILGRIM NEWS</h2>
+342:    <h2>MY HTML / URL / WWW WORKSPACE</h2>
+352:          placeholder="<h1>My project</h1>"></textarea>
+389:    <h2>ACTIVITY HISTORY</h2>
+398:    <h2>PLATFORM INFORMATION</h2>
+694:<h1>GLOBAL PILGRIM</h1>
+695:<h2>CENTRAL CONTROL PORTAL</h2>
+742:<h2 style="color:#e5b84c">
+978:    if (document.querySelector(".gp-trade-link")) return;
+983:    link.className = "gp-trade-link";
+1011:  <h2>🌍 GLOBAL PILGRIM</h2>

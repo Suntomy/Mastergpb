@@ -1,0 +1,43 @@
+total 3288
+drwxr-xr-x 10 user user    4096 Dec  8 03:55 .
+drwxr-xr-x 20 root root    4096 Nov 20 19:51 ..
+drwxr-xr-x  4 user user    4096 Nov 20 03:29 .agent_hooks
+drwxr-xr-x 10 root root    4096 Dec  8 03:30 .browser_data
+drwxr-xr-x  3 root root    4096 Nov 20 19:49 .psiphon_data
+drwxr-xr-x  2 root root    4096 Dec  8 03:54 .screenshots
+-rw-r--r--  1 root root  383238 Dec  8 03:27 .trashed-1798966341-Screenshot_2026-12-04-09-51-43-536_com.openai.chatgpt.jpg
+-rw-r--r--  1 root root 2552565 Dec  8 03:27 Global_certifitcate.jpg
+-rw-r--r--  1 root root    6608 Dec  8 03:54 README.md
+-rw-r--r--  1 root root   24206 Dec  8 03:54 account.html
+-rw-r--r--  1 root root   13444 Dec  8 03:38 app.js
+-rw-r--r--  1 root root   13968 Dec  8 03:54 assistant.html
+-rw-r--r--  1 root root   15142 Dec  8 03:52 auth.js
+-rw-r--r--  1 root root    9745 Dec  8 03:52 bank.html
+-rw-r--r--  1 root root    5823 Dec  8 03:41 console.ninja.js
+-rw-r--r--  1 root root    8715 Dec  8 03:37 guard.js
+-rw-r--r--  1 root root    8075 Dec  8 03:52 index.html
+-rw-r--r--  1 root root   11295 Dec  8 03:52 login.html
+-rw-r--r--  1 root root    7316 Dec  8 03:52 mining.html
+drwxr-xr-x  2 root root    4096 Dec  8 03:55 outputs
+-rw-r--r--  1 root root   21201 Dec  8 03:49 payment.html
+-rw-r--r--  1 root root  175112 Dec  8 03:49 payment4.html
+drwxr-xr-x  2 root root    4096 Dec  8 03:41 publish
+drwxr-xr-x  3 root root    4096 Dec  8 03:51 ref
+-rw-r--r--  1 root root   11425 Dec  8 03:52 regulatory.html
+-rw-r--r--  1 root root   14543 Dec  8 03:40 styles.css
+drwxr-xr-x  2 root root    4096 Dec  8 03:55 summarized_conversations
+-rw-r--r--  1 root root    9190 Dec  8 03:52 trading.html
+---PUBLISH---
+total 120
+drwxr-xr-x  2 root root  4096 Dec  8 03:41 .
+drwxr-xr-x 10 user user  4096 Dec  8 03:55 ..
+-rw-r--r--  1 root root  5264 Dec  8 03:41 README.md
+-rw-r--r--  1 root root 13444 Dec  8 03:41 app.js
+-rw-r--r--  1 root root  9627 Dec  8 03:41 bank.html
+-rw-r--r--  1 root root  5823 Dec  8 03:41 console.ninja.js
+-rw-r--r--  1 root root  8715 Dec  8 03:41 guard.js
+-rw-r--r--  1 root root  7957 Dec  8 03:41 index.html
+-rw-r--r--  1 root root  7198 Dec  8 03:41 mining.html
+-rw-r--r--  1 root root 11307 Dec  8 03:41 regulatory.html
+-rw-r--r--  1 root root 14543 Dec  8 03:41 styles.css
+-rw-r--r--  1 root root  9072 Dec  8 03:41 trading.html

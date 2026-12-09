@@ -1,0 +1,15 @@
+ok bank.html
+ok trading.html
+ok mining.html
+ok regulatory.html
+ok index.html
+auth added bank.html
+auth added trading.html
+auth added mining.html
+auth added regulatory.html
+auth added index.html
+index.html:1
+bank.html:1
+trading.html:1
+mining.html:1
+regulatory.html:1

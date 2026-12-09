@@ -1,0 +1,3 @@
+URL: http://localhost:8080/bank.html
+Use see-image to view: /workspace/.screenshots/step_006.png
+=== END ===

@@ -1,0 +1,61 @@
+            symbol: pair.symbol,
+            type: tradeType,
+            lotSize: 0.1, // Default lot size for robot
+            entryPrice: tradeType === 'buy' ? pair.ask : pair.bid,
+            mode: 'robot'
+        });
+
+        // Monitor trade for 6 seconds
+        setTimeout(() => {
+            this.monitorRobotTrade(trade.id, pair);
+        }, 6000);
+    }
+
+    monitorRobotTrade(tradeId, pair) {
+        const tradingData = this.getTradingData();
+        const trade = tradingData.activeTrades.find(t => t.id === tradeId);
+
+        if (!trade) return;
+
+        // Simulate price movement with bias towards profit
+        const profitBias = 0.0003; // Bias towards profit
+        const priceChange = (Math.random() - 0.4) * 0.0020; // Slightly biased random movement
+        const currentPrice = trade.type === 'buy' 
+            ? pair.ask + priceChange + profitBias 
+            : pair.bid - priceChange - profitBias;
+
+        // Calculate profit
+        const profit = trade.type === 'buy' 
+            ? (currentPrice - trade.entryPrice) * trade.lotSize * 100000 
+            : (trade.entryPrice - currentPrice) * trade.lotSize * 100000;
+
+        // Check if profit threshold reached (0.02)
+        if (profit >= 0.02) {
+            // Close trade and reinvest profit
+            this.closeTrade(tradeId, currentPrice);
+            
+            // Start new trade with reinvested profit
+            const user = this.getUserById(trade.userId);
+            if (user && user.balance > 0) {
+                this.robotTradingCycle(trade.userId);
+            }
+        } else if (profit <= -0.01) {
+            // Stop loss - close trade
+            this.closeTrade(tradeId, currentPrice);
+        } else {
+            // Continue monitoring
+            setTimeout(() => {
+                this.monitorRobotTrade(tradeId, pair);
+            }, 6000);
+        }
+    }
+
+    // MetaTrader Terminal Connection
+    connectMetaTrader() {
+        const tradingData = this.getTradingData();
+        tradingData.metaTraderConnected = true;
+        tradingData.metaTraderTerminalId = 'MT-' + Date.now();
+        this.saveTradingData(tradingData);
+        return { 
+            success: true, 
+            terminalId: tradingData.metaTraderTerminalId,

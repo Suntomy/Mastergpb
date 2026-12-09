@@ -1,0 +1,16 @@
+12:        if (!localStorage.getItem('gpb_wallet_initialized')) {
+20:                balance: {
+29:                apiKey: this.generateApiKey(),
+39:            localStorage.setItem('gpb_wallet', JSON.stringify(walletData));
+40:            localStorage.setItem('gpb_wallet_initialized', 'true');
+74:        return JSON.parse(localStorage.getItem('gpb_wallet'));
+80:        localStorage.setItem('gpb_wallet', JSON.stringify(updatedWallet));
+112:            wallet.balance[currency] += amount;
+114:            wallet.balance[currency] -= amount;
+117:        this.updateWallet({ balance: wallet.balance });
+118:        return wallet.balance[currency];
+267:        this.apiKey = '';
+270:    async connect(platformUrl, apiKey) {
+276:                this.apiKey = apiKey;
+321:        // Simulate getting trading balance
+326:                    balance: Math.floor(Math.random() * 10000)

@@ -1,0 +1,51 @@
+function showDashboard() {
+    document.querySelector('.hero').style.display = 'none';
+    document.querySelector('.features').style.display = 'none';
+    
+    let dashboardHTML = '';
+    
+    if (currentUser.role === 'admin') {
+        dashboardHTML = createAdminDashboard();
+    } else {
+        dashboardHTML = createUserDashboard();
+    }
+    
+    // Create dashboard container if it doesn't exist
+    if (!document.getElementById('dashboard')) {
+        const dashboardDiv = document.createElement('div');
+        dashboardDiv.id = 'dashboard';
+        dashboardDiv.className = 'dashboard';
+        document.body.appendChild(dashboardDiv);
+    }
+    
+    document.getElementById('dashboard').innerHTML = dashboardHTML;
+    document.getElementById('dashboard').classList.add('active');
+    
+    // Initialize dashboard components
+    initializeDashboardComponents();
+}
+
+function hideDashboard() {
+    const dashboard = document.getElementById('dashboard');
+    if (dashboard) {
+        dashboard.classList.remove('active');
+    }
+    document.querySelector('.hero').style.display = 'block';
+    document.querySelector('.features').style.display = 'block';
+}
+
+function createAdminDashboard() {
+    const stats = GPTBackend.getSystemStats();
+    const pendingUsers = GPTBackend.getPendingUsers();
+    const mtStatus = GPTBackend.getMetaTraderStatus();
+    
+    return `
+        <div class="dashboard-header">
+            <h1>Admin Dashboard</h1>
+            <div class="user-info">
+                <span>Welcome, ${currentUser.name}</span>
+                <button onclick="logout()" class="btn-logout">Logout</button>
+            </div>
+        </div>
+        
+        <div class="dashboard-stats">

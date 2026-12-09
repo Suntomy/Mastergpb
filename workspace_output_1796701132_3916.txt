@@ -1,0 +1,27 @@
+=== BROWSER STATE ===
+URL: http://localhost:8080/index.html
+Title: Global Pilgrim — Bank · Trading · Mining
+Result: Navigated to http://localhost:8080/index.html (title: Global Pilgrim — Bank · Trading · Mining, status: 200)
+
+Interactive elements (8):
+  [0] a "Regulatory" -> regulatory.html
+  [1] a "Banking" -> bank.html
+  [2] a "Trading" -> trading.html
+  [3] a "Mining" -> mining.html
+  [4] a "DIVISION 01
+      Global Pilgrim Bank
+      Deposit accounts" -> bank.html
+  [5] a "DIVISION 02
+      Global Pilgrim Trading
+      Institutional" -> trading.html
+  [6] a "DIVISION 03
+      Global Pilgrim Mining
+      Licensed miner" -> mining.html
+  [7] a "Regulatory & Licensing" -> regulatory.html
+
+Accessibility tree:
+Page text: GLOBAL PILGRIM BANK · TRADING · MINING REGULATORY BANKING TRADING MINING EST. NIGERIA · INTERNATIONAL OPERATIONS Global Pilgrim Three institutions, one standard of trust. Banking, capital markets and resource extraction operating under a single governance framework, built for cross-border commerce. IN ASSOCIATION WITH ADEGAN GLOBAL ENTERPRISE DIVISION 01 Global Pilgrim Bank Deposit accounts, corporate treasury, domestic and cross-border settlement, cards and trade finance. ENTER BANKING → DIVISION 02 Global Pilgrim Trading Institutional terminal for equities, FX, commodities and digital assets, with risk and custody controls. ENTER TERMINAL → DIVISION 03 Global Pilgrim Mining Licensed mineral extraction, site operations telemetry, offtake settlement and production reporting. ENTER OPERATIONS → Regulatory status: see Regulatory & Licensing © 2026 Global Pilgrim Group · Owner: Olawale Abdul-Ganiyu Adeshina
+
+Screenshot: /workspace/.screenshots/step_000.png
+Use see-image to view: /workspace/.screenshots/step_000.png
+=== END ===

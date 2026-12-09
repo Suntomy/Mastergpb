@@ -1,0 +1,47 @@
+--- index.html
+src="app.js"
+src="auth.js"
+src="console.ninja.js"
+src="guard.js"
+src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"
+--- bank.html
+src="app.js"
+src="auth.js"
+src="console.ninja.js"
+src="guard.js"
+src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"
+--- trading.html
+src="app.js"
+src="auth.js"
+src="console.ninja.js"
+src="guard.js"
+src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"
+--- mining.html
+src="app.js"
+src="auth.js"
+src="console.ninja.js"
+src="guard.js"
+src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"
+--- regulatory.html
+src="app.js"
+src="auth.js"
+src="console.ninja.js"
+src="guard.js"
+src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"
+--- login.html
+src="auth.js"
+src="console.ninja.js"
+src="guard.js"
+src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"
+--- account.html
+src="app.js"
+src="auth.js"
+src="console.ninja.js"
+src="guard.js"
+src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"
+--- assistant.html
+src="app.js"
+src="auth.js"
+src="console.ninja.js"
+src="guard.js"
+src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"
