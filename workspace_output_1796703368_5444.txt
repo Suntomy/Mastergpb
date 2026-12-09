@@ -1,0 +1,30 @@
+    updateBalance: (userId, amount, type) => db.updateBalance(userId, amount, type),
+    updateProfit: (userId, amount) => db.updateProfit(userId, amount),
+    createTrade: (userId, tradeData) => db.createTrade(userId, tradeData),
+    closeTrade: (tradeId, exitPrice) => db.closeTrade(tradeId, exitPrice),
+    startRobotTrading: (userId) => db.startRobotTrading(userId),
+    createTransaction: (transactionData) => db.createTransaction(transactionData),
+    processTransaction: (transactionId) => db.processTransaction(transactionId),
+    requestWithdrawal: (userId, amount, method, details) => db.requestWithdrawal(userId, amount, method, details),
+    transferFunds: (fromUserId, toAccountNumber, amount) => db.transferFunds(fromUserId, toAccountNumber, amount),
+    getMarketData: () => db.getTradingData().marketData,
+    updateMarketData: () => db.updateMarketData(),
+    connectMetaTrader: () => db.connectMetaTrader(),
+    disconnectMetaTrader: () => db.disconnectMetaTrader(),
+    getMetaTraderStatus: () => db.getMetaTraderStatus(),
+    generatePassword: () => db.generatePassword(),
+    getAllUsers: () => db.getAllUsers(),
+    getPendingUsers: () => db.getPendingUsers(),
+    getSystemStats: () => db.getSystemStats(),
+    claimOwner: (password) => db.claimOwner(password),
+    ownerNeedsSetup: () => db.ownerNeedsSetup()
+};
+
+// This build runs entirely in the browser against localStorage. Every balance,
+// fill and P&L figure is simulated. Nothing here moves real money.
+window.GPT_SIMULATION = true;
+
+console.log('Global Pilgrim Trader Enhanced Backend Initialized');
+console.log('Owner: Olawale Abdul-Ganiyu');
+console.log('Contact: adeganglobal@gmail.com | +2349030277275');
+console.log('Environment: SIMULATION — no real funds. Balances are local and reset with browser storage.');

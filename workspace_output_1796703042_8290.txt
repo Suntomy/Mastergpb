@@ -1,0 +1,4 @@
+removed vpn fns
+---
+139:                <ul class="nav-menu" id="navMenu">
+148:            <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fas fa-bars"></i></button>

@@ -1,0 +1,4 @@
+409:    getPaymentData() {
+418:        const paymentData = this.getPaymentData();
+436:        const paymentData = this.getPaymentData();
+OK

@@ -1,0 +1,6 @@
+Accessibility tree:
+Page text: Global Pilgrim HARNESS Portal Trader Owner console Back to portal DIAGNOSTICS Integration harness Exercises the wallet, trading and payment modules and reports the result of each call. Every module in this build is simulated in the browser, so a passing test confirms the code path works — not that a real transaction settled. All endpoints, balances and gateway responses below are simulated locally. No network request moves real money. CONNECTION TEST TRADING PLATFORM URL WALLET URL API KEY Test Connection Status: Not tested WALLET OPERATIONS OPERATION Get Balance Send Money Receive Money Transaction History Test Wallet Status: Not tested TRADING OPERATIONS OPERATION Get Trading Balance Withdraw to Wallet Deposit from Wallet Execute Trade Test Trading Status: Not tested INTEGRATION TEST TEST SCENARIO Withdraw from Trading to Wallet Deposit from Wallet to Trading Sync Transactions Full Integration Test AMOUNT Test Integration Status: Not tested PAYMENT GATEWAY TEST GATEWAY Blockchain Opay Palmpay MoneyPoint Bank Transfer AMOUNT RECIPIENT Test Payment Status: Not tested FULL TEST SUITE Run all tests automatically Run All Tests Status: Ready to run
+
+Screenshot: /workspace/.screenshots/step_050.png
+Use see-image to view: /workspace/.screenshots/step_050.png
+=== END ===

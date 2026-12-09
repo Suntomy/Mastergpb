@@ -1,0 +1,85 @@
+}
+
+// Authentication Handlers
+function handleLogin(event) {
+    event.preventDefault();
+    
+    const email = document.getElementById('loginEmail').value;
+    const password = document.getElementById('loginPassword').value;
+    
+    let result;
+    if (email.includes('@')) {
+        result = GPTBackend.authenticateUser(email, password);
+    } else {
+        result = GPTBackend.authenticateByAccountNumber(email, password);
+    }
+    
+    if (result.success) {
+        if (result.user.status === 'pending') {
+            alert('Your account is pending approval. Please wait for admin approval.');
+            return;
+        }
+        
+        saveSession(result.user);
+        closeModal('loginModal');
+        showDashboard();
+        showMessage('Login successful!', 'success');
+    } else {
+        showMessage(result.message, 'error');
+    }
+}
+
+function handleRegister(event) {
+    event.preventDefault();
+    
+    const name = document.getElementById('regName').value;
+    const email = document.getElementById('regEmail').value;
+    const phone = document.getElementById('regPhone').value;
+    const password = document.getElementById('regPassword').value;
+    const confirmPassword = document.getElementById('regConfirmPassword').value;
+    
+    if (password !== confirmPassword) {
+        showMessage('Passwords do not match!', 'error');
+        return;
+    }
+    
+    const result = GPTBackend.createUser({
+        name,
+        email,
+        phone,
+        password
+    });
+    
+    if (result) {
+        closeModal('registerModal');
+        showMessage('Account created successfully! Your account number is: ' + result.accountNumber, 'success');
+        document.getElementById('registerForm').reset();
+    } else {
+        showMessage('Error creating account. Email may already exist.', 'error');
+    }
+}
+
+function logout() {
+    clearSession();
+    stopRobotTrading();
+    hideDashboard();
+    showMessage('Logged out successfully!', 'success');
+}
+
+// Dashboard Functions
+function showDashboard() {
+    document.body.classList.add('app-mode');
+
+    let dashboardHTML = '';
+
+    if (currentUser.role === 'admin') {
+        dashboardHTML = createAdminDashboard();
+    } else {
+        dashboardHTML = createUserDashboard();
+    }
+
+    if (!document.getElementById('dashboard')) {
+        const dashboardDiv = document.createElement('div');
+        dashboardDiv.id = 'dashboard';
+        dashboardDiv.className = 'dashboard';
+        document.body.appendChild(dashboardDiv);

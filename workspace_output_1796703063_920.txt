@@ -1,0 +1,4 @@
+50:            address += chars.charAt(Math.floor(Math.random() * chars.length));
+59:            key += chars.charAt(Math.floor(Math.random() * chars.length));
+68:            key += chars.charAt(Math.floor(Math.random() * chars.length));
+112:            wallet.balance[currency] += amount;

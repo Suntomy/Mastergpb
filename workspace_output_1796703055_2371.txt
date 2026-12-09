@@ -1,0 +1,31 @@
+}
+.payment-method {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-4);
+}
+.payment-detail {
+  font-size: 0.78rem;
+  color: var(--ink-3);
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 4px 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.05);
+}
+.payment-detail:last-child { border-bottom: 0; }
+.payment-detail span:last-child { color: var(--ink-2); font-family: var(--font-mono); }
+
+/* ---------- SETTINGS ---------- */
+.settings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+.setting-card {
+  padding: 24px;
+  border-radius: var(--r-md);
+  background: var(--panel);
+  border: 1px solid var(--line-soft);
+}

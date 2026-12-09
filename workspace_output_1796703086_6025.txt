@@ -1,0 +1,31 @@
+234:    async makeRequest(url, data) {
+235-        // Simulate API request (in production, use fetch/axios)
+236-        return new Promise((resolve) => {
+237-            setTimeout(() => {
+238-                // Simulate successful response
+239-                resolve({
+240-                    success: true,
+241-                    message: 'Request successful',
+242-                    transactionId: 'TXN' + Date.now(),
+243-                    balance: Math.floor(Math.random() * 10000),
+244-                    transactions: []
+245-                });
+246-            }, 1000);
+247-        });
+248-    }
+249-
+250-    // Disconnect from trading platform
+251-    disconnect() {
+252-        this.connected = false;
+253-        this.tradingPlatformUrl = '';
+254-        this.walletUrl = '';
+255-        this.apiKey = '';
+256-        this.stopAutoSync();
+257-
+258-        return {
+259-            success: true,
+260-            message: 'Disconnected from trading platform'
+261-        };
+262-    }
+263-}
+264-

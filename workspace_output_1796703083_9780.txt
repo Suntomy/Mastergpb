@@ -1,0 +1,40 @@
+18:            const response = await this.makeRequest(tradingUrl + '/api/connect', {
+19-                walletUrl: walletUrl,
+20-                apiKey: apiKey
+21-            });
+22-
+23-            if (response.success) {
+24-                this.connected = true;
+25-                this.tradingPlatformUrl = tradingUrl;
+26-                this.walletUrl = walletUrl;
+27-                this.apiKey = apiKey;
+28-                
+29-                // Start auto-sync
+30-                this.startAutoSync();
+31-                
+32-                return {
+33-                    success: true,
+34-                    message: 'Successfully connected to trading platform'
+35-                };
+36-            } else {
+37-                return {
+38-                    success: false,
+39-                    message: 'Connection failed: ' + response.message
+40-                };
+41-            }
+42-        } catch (error) {
+43-            return {
+--
+60:            const response = await this.makeRequest(this.tradingPlatformUrl + '/api/withdraw', {
+61-                amount: amount,
+62-                currency: currency,
+63-                destination: this.walletUrl,
+64-                apiKey: this.apiKey
+65-            });
+66-
+67-            if (response.success) {
+68-                // Add transaction to wallet
+69-                GPBWallet.addTransaction({
+70-                    type: 'Deposit',
+71-                    sender: 'Trading Platform',
+72-                    amount: amount,

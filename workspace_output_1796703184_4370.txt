@@ -1,0 +1,33 @@
+284:    <script src="backend.js"></script>
+285:    <script src="admin.js"></script>
+---
+            <form id="editBalanceForm" onsubmit="handleEditBalance(event)">
+                <input type="hidden" id="editUserId">
+                <div class="form-group">
+                    <label>User</label>
+                    <input type="text" id="editUserName" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Current Balance</label>
+                    <input type="text" id="editCurrentBalance" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Action</label>
+                    <select id="balanceAction" required>
+                        <option value="credit">Credit (Add)</option>
+                        <option value="debit">Debit (Remove)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Amount</label>
+                    <input type="number" id="balanceAmount" required min="0">
+                </div>
+                <button type="submit" class="btn-submit">Update Balance</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="backend.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

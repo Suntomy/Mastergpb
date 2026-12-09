@@ -1,0 +1,7 @@
+271:.payment-card {
+284:.payment-card:hover { border-color: var(--line); transform: translateY(-2px); }
+368:.payment-card { text-align: left; }
+369:.payment-card .payment-header {
+387:.payment-detail {
+396:.payment-detail:last-child { border-bottom: 0; }
+397:.payment-detail span:last-child { color: var(--ink-2); font-family: var(--font-mono); }

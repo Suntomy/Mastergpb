@@ -1,0 +1,2 @@
+322:    <script src="wallet-backend.js"></script>
+323:    <script src="integration.js"></script>

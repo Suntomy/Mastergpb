@@ -1,0 +1,8 @@
+wallet-backend.js:32:                    vpnEnabled: true,
+wallet-backend.js:226:// VPN Integration
+wallet-backend.js:227:class VPNIntegration {
+wallet-backend.js:336:const vpnIntegration = new VPNIntegration();
+wallet-backend.js:356:    // VPN
+wallet-backend.js:357:    getVPNStatus: () => vpnIntegration.getStatus(),
+wallet-backend.js:358:    connectVPN: () => vpnIntegration.connect(),
+wallet-backend.js:359:    disconnectVPN: () => vpnIntegration.disconnect(),

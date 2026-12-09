@@ -1,0 +1,27 @@
+test.html:291:            <!-- VPN Test -->
+test.html:293:                <h2>VPN Test</h2>
+test.html:295:                    <label>VPN Status</label>
+test.html:296:                    <div id="vpnStatus" class="test-result info">
+test.html:300:                <button class="test-btn" onclick="testVPN()">
+test.html:301:                    <i class="fas fa-shield-alt"></i> Test VPN
+test.html:303:                <button class="test-btn" onclick="toggleVPN()">
+test.html:304:                    <i class="fas fa-power-off"></i> Toggle VPN
+test.html:600:        async function testVPN() {
+test.html:601:            displayResult('vpnStatus', 'Testing VPN...', 'info');
+test.html:604:                const status = GPBWallet.getVPNStatus();
+test.html:605:                const result = `VPN Status: ${status.connected ? 'Connected' : 'Disconnected'} | IP: ${status.ipAddress} | Location: ${status.location}`;
+test.html:606:                displayResult('vpnStatus', 
+test.html:607:                    logResult('VPN Test', result, status.connected ? 'success' : 'error'), 
+test.html:611:                displayResult('vpnStatus', 
+test.html:612:                    logResult('VPN Test', 'ERROR - ' + error.message, 'error'), 
+test.html:618:        async function toggleVPN() {
+test.html:620:                const currentStatus = GPBWallet.getVPNStatus();
+test.html:622:                    await GPBWallet.disconnectVPN();
+test.html:623:                    displayResult('vpnStatus', 'VPN Disconnected', 'info');
+test.html:625:                    await GPBWallet.connectVPN();
+test.html:626:                    displayResult('vpnStatus', 'VPN Connected', 'success');
+test.html:629:                displayResult('vpnStatus', 'ERROR - ' + error.message, 'error');
+test.html:657:            // Test 6: VPN
+test.html:658:            await testVPN();
+test.html:698:            // Initial VPN check
+test.html:699:            testVPN();

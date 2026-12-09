@@ -1,0 +1,13 @@
+empty-state        admin.css:0 styles.css:2 
+payment-actions    admin.css:0 styles.css:0 
+payment-status     admin.css:0 styles.css:1 
+trade-type         admin.css:3 styles.css:0 
+status-pending     admin.css:1 styles.css:0 
+status-approved    admin.css:1 styles.css:0 
+status-active      admin.css:1 styles.css:0 
+status-rejected    admin.css:1 styles.css:0 
+user-card          admin.css:2 styles.css:0 
+trade-card         admin.css:2 styles.css:0 
+payment-card       admin.css:4 styles.css:6 
+admin-badge        admin.css:1 styles.css:0 
+btn-approve        admin.css:0 styles.css:2 

@@ -1,0 +1,74 @@
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <button class="close" onclick="closeModal('loginModal')" aria-label="Close">&times;</button>
+    <h2>Welcome back</h2>
+    <p class="modal-sub">Sign in to your Global Pilgrim Trader account.</p>
+
+    <form id="loginForm" onsubmit="handleLogin(event)">
+      <div class="form-group">
+        <label for="loginEmail">Email address</label>
+        <input type="email" id="loginEmail" placeholder="you@example.com" required autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" placeholder="••••••••" required autocomplete="current-password">
+      </div>
+      <button type="submit" class="btn-submit">Sign in</button>
+      <div class="form-footer">
+        <a href="#" onclick="showForgotPassword();return false">Forgot your password?</a>
+      </div>
+      <div class="form-footer">
+        No account yet? <a href="#" onclick="closeModal('loginModal');showRegister();return false">Create one</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ══════════════ REGISTER MODAL ══════════════ -->
+<div id="registerModal" class="modal">
+  <div class="modal-content modal-content--wide">
+    <button class="close" onclick="closeModal('registerModal')" aria-label="Close">&times;</button>
+    <h2>Create your account</h2>
+    <p class="modal-sub">Your profile is reviewed before funded trading is enabled.</p>
+
+    <form id="registerForm" onsubmit="handleRegister(event)">
+      <div class="form-group">
+        <label for="regName">Full name</label>
+        <input type="text" id="regName" placeholder="As it appears on your ID" required autocomplete="name">
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="regEmail">Email</label>
+          <input type="email" id="regEmail" placeholder="you@example.com" required autocomplete="email">
+        </div>
+        <div class="form-group">
+          <label for="regPhone">Phone</label>
+          <input type="tel" id="regPhone" placeholder="+234 800 000 0000" required autocomplete="tel">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="regPassword">Password</label>
+          <input type="password" id="regPassword" placeholder="Minimum 8 characters" required minlength="8" autocomplete="new-password">
+        </div>
+        <div class="form-group">
+          <label for="regConfirmPassword">Confirm password</label>
+          <input type="password" id="regConfirmPassword" placeholder="Repeat password" required minlength="8" autocomplete="new-password">
+        </div>
+      </div>
+      <label class="checkbox-row" style="margin-bottom:20px">
+        <input type="checkbox" id="regConsent" required>
+        <span>I understand that trading carries risk of loss and that this environment is a demonstration.</span>
+      </label>
+      <button type="submit" class="btn-submit">Create account</button>
+      <div class="form-footer">
+        Already registered? <a href="#" onclick="closeModal('registerModal');showLogin();return false">Sign in</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ══════════════ SCRIPTS ══════════════ -->
+<script src="backend.js"></script>
+<script src="frontend.js"></script>
+<script>

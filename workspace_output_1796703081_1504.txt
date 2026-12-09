@@ -1,0 +1,78 @@
+                apiKey: apiKey
+            });
+
+            if (response.success) {
+                this.connected = true;
+                this.tradingPlatformUrl = tradingUrl;
+                this.walletUrl = walletUrl;
+                this.apiKey = apiKey;
+                
+                // Start auto-sync
+                this.startAutoSync();
+                
+                return {
+                    success: true,
+                    message: 'Successfully connected to trading platform'
+                };
+            } else {
+                return {
+                    success: false,
+                    message: 'Connection failed: ' + response.message
+                };
+            }
+        } catch (error) {
+            return {
+                success: false,
+                message: 'Connection error: ' + error.message
+            };
+        }
+    }
+
+    // Withdraw from trading platform to wallet
+    async withdrawFromTrading(amount, currency = 'USD') {
+        if (!this.connected) {
+            return {
+                success: false,
+                message: 'Not connected to trading platform'
+            };
+        }
+
+        try {
+            const response = await this.makeRequest(this.tradingPlatformUrl + '/api/withdraw', {
+=== 250-285 ===
+    // Disconnect from trading platform
+    disconnect() {
+        this.connected = false;
+        this.tradingPlatformUrl = '';
+        this.walletUrl = '';
+        this.apiKey = '';
+        this.stopAutoSync();
+
+        return {
+            success: true,
+            message: 'Disconnected from trading platform'
+        };
+    }
+}
+
+// Initialize Integration Manager
+const integrationManager = new IntegrationManager();
+
+// Export for use
+window.GPBIntegration = {
+    connectToTradingPlatform: (tradingUrl, walletUrl, apiKey) => 
+        integrationManager.connectToTradingPlatform(tradingUrl, walletUrl, apiKey),
+    withdrawFromTrading: (amount, currency) => 
+        integrationManager.withdrawFromTrading(amount, currency),
+    depositToTrading: (amount, currency) => 
+        integrationManager.depositToTrading(amount, currency),
+    getTradingBalance: () => 
+        integrationManager.getTradingBalance(),
+    syncTransactions: () => 
+        integrationManager.syncTransactions(),
+    disconnect: () => 
+        integrationManager.disconnect()
+};
+
+console.log('Global Pilgrim Bank Integration Manager Initialized');
+console.log('Owner: Olawale Abdul-Ganiyu');

@@ -1,0 +1,5 @@
+18:    const session = localStorage.getItem('gpt_session');
+23:            window.location.href = 'index.html';
+28:        window.location.href = 'index.html';
+474:    localStorage.removeItem('gpt_session');
+475:    window.location.href = 'index.html';

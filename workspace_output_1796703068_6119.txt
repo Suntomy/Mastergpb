@@ -1,0 +1,50 @@
+
+        // Simulate getting trading balance
+        return new Promise((resolve) => {
+            setTimeout(() => {
+                resolve({
+                    success: true,
+                    balance: Math.floor(Math.random() * 10000)
+                });
+            }, 1000);
+        });
+    }
+}
+
+// Initialize Systems
+const walletDB = new WalletDatabase();
+const paymentGateway = new PaymentGateway();
+const vpnIntegration = new VPNIntegration();
+const tradingIntegration = new TradingPlatformIntegration();
+
+// Export for frontend
+window.GPBWallet = {
+    // Wallet Operations
+    getWallet: () => walletDB.getWallet(),
+    updateWallet: (updates) => walletDB.updateWallet(updates),
+    addTransaction: (transaction) => walletDB.addTransaction(transaction),
+    updateTransactionStatus: (id, status) => walletDB.updateTransactionStatus(id, status),
+    updateBalance: (currency, amount, type) => walletDB.updateBalance(currency, amount, type),
+    
+    // Payment Gateway
+    calculateFee: (amount, currency, gateway) => paymentGateway.calculateFee(amount, currency, gateway),
+    sendToCryptoWallet: (address, amount, currency) => paymentGateway.sendToCryptoWallet(address, amount, currency),
+    sendToOpay: (phone, amount, currency) => paymentGateway.sendToOpay(phone, amount, currency),
+    sendToPalmpay: (phone, amount, currency) => paymentGateway.sendToPalmpay(phone, amount, currency),
+    sendToMoneyPoint: (phone, amount, currency) => paymentGateway.sendToMoneyPoint(phone, amount, currency),
+    sendToBank: (account, bank, amount, currency) => paymentGateway.sendToBank(account, bank, amount, currency),
+    
+    // VPN
+    getVPNStatus: () => vpnIntegration.getStatus(),
+    connectVPN: () => vpnIntegration.connect(),
+    disconnectVPN: () => vpnIntegration.disconnect(),
+    
+    // Trading Platform
+    connectToTrading: (url, key) => tradingIntegration.connect(url, key),
+    withdrawFromTrading: (amount) => tradingIntegration.withdrawFromTrading(amount),
+    depositToTrading: (amount) => tradingIntegration.depositToTrading(amount),
+    getTradingBalance: () => tradingIntegration.getTradingBalance()
+};
+
+console.log('Global Pilgrim Bank Wallet Backend Initialized');
+console.log('Owner: Olawale Abdul-Ganiyu');

@@ -1,0 +1,136 @@
+        const wallet = this.getWallet();
+        transaction.id = 'TXN' + Date.now();
+        transaction.timestamp = new Date().toISOString();
+        transaction.status = 'pending';
+        
+        wallet.transactions.unshift(transaction);
+        this.updateWallet({ transactions: wallet.transactions });
+        
+        return transaction;
+    }
+
+    updateTransactionStatus(transactionId, status) {
+        const wallet = this.getWallet();
+        const transaction = wallet.transactions.find(t => t.id === transactionId);
+        
+        if (transaction) {
+            transaction.status = status;
+            this.updateWallet({ transactions: wallet.transactions });
+        }
+        
+        return transaction;
+    }
+
+    updateBalance(currency, amount, type) {
+        const wallet = this.getWallet();
+        
+        if (type === 'credit') {
+            wallet.balance[currency] += amount;
+        } else {
+            wallet.balance[currency] -= amount;
+        }
+        
+        this.updateWallet({ balance: wallet.balance });
+        return wallet.balance[currency];
+    }
+}
+
+// Payment Gateway Integration
+class PaymentGateway {
+    constructor() {
+        this.gateways = {
+            blockchain: {
+                name: 'Blockchain',
+                enabled: true,
+                fees: { USD: 0.01, BTC: 0.0001, ETH: 0.001, NGN: 50 }
+            },
+            opay: {
+                name: 'Opay',
+                enabled: true,
+                fees: { USD: 0.005, BTC: 0, ETH: 0, NGN: 10 },
+                apiEndpoint: 'https://api.opay.com'
+            },
+            palmpay: {
+                name: 'Palmpay',
+                enabled: true,
+                fees: { USD: 0.005, BTC: 0, ETH: 0, NGN: 10 },
+                apiEndpoint: 'https://api.palmpay.com'
+            },
+            moneypoint: {
+                name: 'MoneyPoint',
+                enabled: true,
+                fees: { USD: 0.005, BTC: 0, ETH: 0, NGN: 10 },
+                apiEndpoint: 'https://api.moneypoint.com'
+            }
+        };
+    }
+
+    calculateFee(amount, currency, gateway) {
+        const gatewayConfig = this.gateways[gateway];
+        if (!gatewayConfig) return 0;
+        
+        const fee = gatewayConfig.fees[currency] || 0;
+        return fee;
+    }
+
+    async sendToCryptoWallet(recipientAddress, amount, currency) {
+        // Simulate blockchain transaction
+        return new Promise((resolve) => {
+            setTimeout(() => {
+                resolve({
+                    success: true,
+                    transactionHash: '0x' + Math.random().toString(16).substr(2, 64),
+                    confirmations: 0
+                });
+            }, 2000);
+        });
+    }
+
+    async sendToOpay(recipientPhone, amount, currency) {
+        // Simulate Opay API call
+        return new Promise((resolve) => {
+            setTimeout(() => {
+                resolve({
+                    success: true,
+                    reference: 'OPAY' + Date.now(),
+                    status: 'success'
+                });
+            }, 1500);
+        });
+    }
+
+    async sendToPalmpay(recipientPhone, amount, currency) {
+        // Simulate Palmpay API call
+        return new Promise((resolve) => {
+            setTimeout(() => {
+                resolve({
+                    success: true,
+                    reference: 'PALM' + Date.now(),
+                    status: 'success'
+                });
+            }, 1500);
+        });
+    }
+
+    async sendToMoneyPoint(recipientPhone, amount, currency) {
+        // Simulate MoneyPoint API call
+        return new Promise((resolve) => {
+            setTimeout(() => {
+                resolve({
+                    success: true,
+                    reference: 'MPT' + Date.now(),
+                    status: 'success'
+                });
+            }, 1500);
+        });
+    }
+
+    async sendToBank(accountNumber, bankCode, amount, currency) {
+        // Simulate bank transfer
+        return new Promise((resolve) => {
+            setTimeout(() => {
+                resolve({
+                    success: true,
+                    reference: 'BANK' + Date.now(),
+                    status: 'processing'
+                });

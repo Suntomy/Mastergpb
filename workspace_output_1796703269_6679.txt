@@ -1,0 +1,20 @@
+function showDemo() {
+    alert('Demo mode coming soon! Register for a full account to access all features.');
+}
+
+// Event Listeners
+function initializeEventListeners() {
+    // Close modals when clicking outside
+    window.onclick = function(event) {
+        if (event.target.classList.contains('modal')) {
+            event.target.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    };
+}
+
+// Initialize
+console.log('Global Pilgrim Trader Enhanced Frontend Initialized');
+console.log('Owner: Olawale Abdul-Ganiyu');
+console.log('Contact: adeganglobal@gmail.com | +2349030277275');
+console.log('Features: Enhanced Trading, Real Profit Updates, Transaction Signatures, Withdrawal System');

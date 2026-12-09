@@ -1,0 +1,41 @@
+// Initialize Database
+const db = new Database();
+
+// Export for use in frontend
+window.GPTBackend = {
+    db,
+    authenticateUser: (email, password) => db.authenticateUser(email, password),
+    authenticateByAccountNumber: (accountNumber, password) => db.authenticateByAccountNumber(accountNumber, password),
+    createUser: (userData) => db.createUser(userData),
+    updateUser: (userId, updates) => db.updateUser(userId, updates),
+    deleteUser: (userId) => db.deleteUser(userId),
+    approveUser: (userId) => db.approveUser(userId),
+    updateBalance: (userId, amount, type) => db.updateBalance(userId, amount, type),
+    updateProfit: (userId, amount) => db.updateProfit(userId, amount),
+    createTrade: (userId, tradeData) => db.createTrade(userId, tradeData),
+---
+GPTBackend.approveUser
+GPTBackend.authenticateByAccountNumber
+GPTBackend.authenticateUser
+GPTBackend.connectMetaTrader
+GPTBackend.createTrade
+GPTBackend.createTransaction
+GPTBackend.createUser
+GPTBackend.db
+GPTBackend.deleteUser
+GPTBackend.disconnectMetaTrader
+GPTBackend.generatePassword
+GPTBackend.getAllUsers
+GPTBackend.getMarketData
+GPTBackend.getMetaTraderStatus
+GPTBackend.getPaymentData
+GPTBackend.getPendingUsers
+GPTBackend.getSystemStats
+GPTBackend.getTradingData
+GPTBackend.processTransaction
+GPTBackend.requestWithdrawal
+GPTBackend.startRobotTrading
+GPTBackend.transferFunds
+GPTBackend.updateBalance
+GPTBackend.updateMarketData
+GPTBackend.updateUser

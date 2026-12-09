@@ -1,0 +1,90 @@
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-flask"></i>
+                <span>Test Integration</span>
+            </div>
+            <div class="nav-buttons">
+                <a href="index.html" class="btn-connect">
+                    <i class="fas fa-wallet"></i> Go to Wallet
+                </a>
+                <a href="../index.html" class="btn-connect">
+                    <i class="fas fa-chart-line"></i> Go to Trading
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Test Container -->
+    <div class="test-container">
+        <div class="test-header">
+            <h1>Integration Testing Suite</h1>
+            <p>Test the integration between Global Pilgrim Bank Wallet and Global Pilgrim Trader</p>
+        </div>
+
+        <div class="test-grid">
+            <!-- Connection Test -->
+            <div class="test-card">
+=== 645-702 ===
+            // Test 3: Trading Operations
+            await testTradingOperation();
+            await new Promise(resolve => setTimeout(resolve, 1000));
+
+            // Test 4: Integration
+            await testIntegration();
+            await new Promise(resolve => setTimeout(resolve, 1000));
+
+            // Test 5: Payment Gateways
+            await testPaymentGateway();
+            await new Promise(resolve => setTimeout(resolve, 1000));
+
+            // Test 6: VPN
+            await testVPN();
+
+            // Generate summary
+            const passed = testResults.filter(r => r.status === 'success').length;
+            const failed = testResults.filter(r => r.status === 'error').length;
+            const total = testResults.length;
+
+            const summary = `
+Test Suite Complete:
+Total Tests: ${total}
+Passed: ${passed}
+Failed: ${failed}
+Success Rate: ${((passed/total)*100).toFixed(1)}%
+
+All Results:
+${testResults.map(r => `[${r.timestamp}] ${r.test}: ${r.result}`).join('\n')}
+            `;
+
+            displayResult('fullTestResult', summary, failed === 0 ? 'success' : 'error');
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            // Show operation-specific fields
+            document.getElementById('walletOperation').addEventListener('change', function() {
+                const operation = this.value;
+                document.getElementById('walletAmountGroup').style.display = 
+                    operation === 'send' ? 'block' : 'none';
+                document.getElementById('walletRecipientGroup').style.display = 
+                    operation === 'send' ? 'block' : 'none';
+            });
+
+            document.getElementById('tradingOperation').addEventListener('change', function() {
+                const operation = this.value;
+                document.getElementById('tradingAmountGroup').style.display = 
+                    ['withdraw', 'deposit'].includes(operation) ? 'block' : 'none';
+                document.getElementById('tradingSymbolGroup').style.display = 
+                    operation === 'trade' ? 'block' : 'none';
+            });
+
+            // Initial VPN check
+            testVPN();
+        });
+    </script>
+</body>

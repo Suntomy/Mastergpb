@@ -1,0 +1,12 @@
+test.html patched
+1
+600:        async function testVPN() {
+601:            displayResult('vpnStatus', 'Testing VPN...', 'info');
+604:                const status = GPBWallet.getVPNStatus();
+605:                const result = `VPN Status: ${status.connected ? 'Connected' : 'Disconnected'} | IP: ${status.ipAddress} | Location: ${status.location}`;
+606:                displayResult('vpnStatus', 
+607:                    logResult('VPN Test', result, status.connected ? 'success' : 'error'), 
+611:                displayResult('vpnStatus', 
+612:                    logResult('VPN Test', 'ERROR - ' + error.message, 'error'), 
+618:        async function toggleVPN() {
+620:                const currentStatus = GPBWallet.getVPNStatus();

@@ -1,0 +1,60 @@
+// Global Pilgrim Trader - Enhanced Frontend JavaScript
+// Owner: Olawale Abdul-Ganiyu
+// Contact: adeganglobal@gmail.com, +2349030277275
+
+// Global State
+let currentUser = null;
+let marketUpdateInterval = null;
+let robotTradingInterval = null;
+let metaTraderConnected = false;
+
+// Initialize Application
+document.addEventListener('DOMContentLoaded', function() {
+    checkSession();
+    initializeEventListeners();
+    startMarketUpdates();
+    checkMetaTraderConnection();
+});
+
+// Session Management
+function checkSession() {
+    const session = localStorage.getItem('gpt_session');
+    if (session) {
+        currentUser = JSON.parse(session);
+        showDashboard();
+    }
+}
+
+function saveSession(user) {
+    localStorage.setItem('gpt_session', JSON.stringify(user));
+    currentUser = user;
+}
+
+function clearSession() {
+    localStorage.removeItem('gpt_session');
+    currentUser = null;
+}
+
+// Modal Functions
+function showLogin() {
+    document.getElementById('loginModal').style.display = 'block';
+}
+
+function showRegister() {
+    document.getElementById('registerModal').style.display = 'block';
+}
+
+function closeModal(modalId) {
+    document.getElementById(modalId).style.display = 'none';
+}
+
+function showForgotPassword() {
+    const email = prompt('Enter your email address:');
+    if (email) {
+        alert('Password reset link has been sent to ' + email);
+    }
+}
+
+// Authentication Handlers
+function handleLogin(event) {
+    event.preventDefault();

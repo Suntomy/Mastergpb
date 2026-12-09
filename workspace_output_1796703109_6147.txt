@@ -1,0 +1,20 @@
+  [23] a "Trading" -> trading.html
+  [24] a "Bank" -> bank.html
+  [25] a "Mining" -> mining.html
+  [26] a "Sign in" -> login.html
+  [27] a "My account" -> account.html
+  [28] a "Owner console" -> admin.html
+  [29] a "Integration tests" -> test.html
+  [30] a "Regulatory" -> regulatory.html
+  [31] a "Components" -> COMPONENTS.md
+  [32] a "Deployment" -> DEPLOYMENT.md
+
+Accessibility tree:
+Page text: Global Pilgrim PORTAL Platforms Workspace Reference Trader Sign in Open account PLATFORM DIRECTORY One group. Three operating platforms. Trading, banking and mining share a single identity layer and a single design language. This page is the index for every surface in the build. Demonstration build — all balances, fills and settlements are simulated locally in your browser. No real funds are held, moved or transferred. OPERATING PLATFORMS Global Pilgrim Trader Multi-asset execution terminal with live-style pricing, order tickets, position ledger and a symmetric simulation engine. OPEN TERMINAL Global Pilgrim Trading Markets overview, instrument specifications and the trading desk view for the group's brokerage operation. VIEW MARKETS Global Pilgrim Bank Accounts, transfers and settlement surfaces presented with the same typography and component system. ENTER BANKING Global Pilgrim Mining Operations dashboard for extraction, assay reporting and commodity settlement workflows. VIEW OPERATIONS Payments Payment collection interface. Provider integration is optional and disabled in this build. OPEN PAYMENTS Pilgrim Assistant Support surface for onboarding questions, document requests and account guidance. OPEN ASSISTANT YOUR WORKSPACE Sign in Authenticate against the local account store to reach your dashboard. SIGN IN My account Profile, verification status and account preferences for the signed-in user. OPEN ACCOUNT Owner console Approvals, balance adjustments and the system event stream. Owner password is claimed on first run. OPEN CONSOLE Integration harness Runs the backend's self-tests and reports pass/fail for each module in the build. RUN TESTS REFERENCE Regulatory & licensing Licence register and compliance disclosures. Licence entries are pending and are not represented as granted. READ DISCLOSURES Component library Every class in the design system, documented with its intended use and markup. READ DOCS Deployment notes Static hosting requirements, file layout 
+
+Errors: Console Errors (1):
+   • Failed to load resource: the server responded with a status of 404 (File not found) (http://localhost:8000/favicon.ico:0)
+
+Screenshot: /workspace/.screenshots/step_048.png
+Use see-image to view: /workspace/.screenshots/step_048.png
+=== END ===

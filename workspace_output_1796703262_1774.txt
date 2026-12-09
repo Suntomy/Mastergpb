@@ -1,0 +1,26 @@
+834:function showMessage(message, type) {
+835-    // Create message element
+836-    const messageDiv = document.createElement('div');
+837-    messageDiv.className = `message ${type}`;
+838-    messageDiv.textContent = message;
+839-    
+840-    // Add to page
+841-    document.body.appendChild(messageDiv);
+842-    
+843-    // Remove after 3 seconds
+844-    setTimeout(() => {
+845-        messageDiv.remove();
+846-    }, 3000);
+847-}
+848-
+849-function showDemo() {
+850-    alert('Demo mode coming soon! Register for a full account to access all features.');
+851-}
+852-
+853-// Event Listeners
+854-function initializeEventListeners() {
+855-    // Close modals when clicking outside
+856-    window.onclick = function(event) {
+857-        if (event.target.classList.contains('modal')) {
+858-            event.target.style.display = 'none';
+859-        }

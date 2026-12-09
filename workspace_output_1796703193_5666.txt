@@ -1,0 +1,11 @@
+Screenshot: /workspace/.screenshots/step_053.png
+Use see-image to view: /workspace/.screenshots/step_053.png
+=== END ===
+  [5] button "Logout"
+
+Accessibility tree:
+Page text: Global Pilgrim ADMIN ADMIN Dashboard Users Trades Payments Settings Olawale Abdul-Ganiyu Logout Admin Dashboard Owner: Olawale Abdul-Ganiyu | Account: 0022345678 TOTAL USERS 1 ACTIVE USERS 1 PENDING USERS 0 TOTAL BALANCE $0 TOTAL PROFIT $0 ACTIVE TRADES 0 SYSTEM TERMINAL GLOBAL PILGRIM TRADER TERMINAL ● ONLINE [SYSTEM] Initializing Global Pilgrim Trader Admin Panel... [SYSTEM] Owner: Olawale Abdul-Ganiyu [SYSTEM] Account: 0022345678 [SYSTEM] Contact: adeganglobal@gmail.com [SYSTEM] Phone: +2349030277275 [NETWORK] Connected to CSCS Capital Market [NETWORK] VPN Status: Active [API] Payment Gateway: Connected [SYSTEM] All systems operational [STATS] Dashboard statistics updated
+
+Screenshot: /workspace/.screenshots/step_054.png
+Use see-image to view: /workspace/.screenshots/step_054.png
+=== END ===

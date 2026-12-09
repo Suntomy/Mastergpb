@@ -1,0 +1,17 @@
+35:      <button class="btn-login" onclick="showLogin()">Sign in</button>
+36:      <button class="btn-register" onclick="showRegister()">Open account</button>
+54:      <button class="btn-primary" onclick="showRegister()">
+262:        <button class="btn-primary" onclick="showRegister()"><i class="fas fa-user-plus"></i> Create profile</button>
+263:        <button class="btn-secondary" onclick="showLogin()">Sign in</button>
+288:        <li><a href="#" onclick="showRegister();return false">Open account</a></li>
+295:        <li><a href="#" onclick="showLogin();return false">Client area</a></li>
+317:<div id="loginModal" class="modal">
+318:  <div class="modal-content">
+319:    <button class="close" onclick="closeModal('loginModal')" aria-label="Close">&times;</button>
+321:    <p class="modal-sub">Sign in to your Global Pilgrim Trader account.</p>
+337:        No account yet? <a href="#" onclick="closeModal('loginModal');showRegister();return false">Create one</a>
+344:<div id="registerModal" class="modal">
+345:  <div class="modal-content modal-content--wide">
+346:    <button class="close" onclick="closeModal('registerModal')" aria-label="Close">&times;</button>
+348:    <p class="modal-sub">Your profile is reviewed before funded trading is enabled.</p>
+381:        Already registered? <a href="#" onclick="closeModal('registerModal');showLogin();return false">Sign in</a>

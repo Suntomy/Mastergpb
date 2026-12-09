@@ -1,0 +1,47 @@
+                    logResult('Payment Gateway', 'ERROR - ' + error.message, 'error'), 
+                    'error'
+                );
+            }
+        }
+
+        async function testVPN() {
+            displayResult('vpnStatus', 'Testing VPN...', 'info');
+            
+            try {
+                const status = GPBWallet.getVPNStatus();
+                const result = `VPN Status: ${status.connected ? 'Connected' : 'Disconnected'} | IP: ${status.ipAddress} | Location: ${status.location}`;
+                displayResult('vpnStatus', 
+                    logResult('VPN Test', result, status.connected ? 'success' : 'error'), 
+                    status.connected ? 'success' : 'error'
+                );
+            } catch (error) {
+                displayResult('vpnStatus', 
+                    logResult('VPN Test', 'ERROR - ' + error.message, 'error'), 
+                    'error'
+                );
+            }
+        }
+
+        async function toggleVPN() {
+            try {
+                const currentStatus = GPBWallet.getVPNStatus();
+                if (currentStatus.connected) {
+                    await GPBWallet.disconnectVPN();
+                    displayResult('vpnStatus', 'VPN Disconnected', 'info');
+                } else {
+                    await GPBWallet.connectVPN();
+                    displayResult('vpnStatus', 'VPN Connected', 'success');
+                }
+            } catch (error) {
+                displayResult('vpnStatus', 'ERROR - ' + error.message, 'error');
+            }
+        }
+
+        async function runFullTestSuite() {
+            testResults = [];
+            displayResult('fullTestResult', 'Running full test suite...', 'info');
+
+            // Test 1: Connection
+            await testConnection();
+            await new Promise(resolve => setTimeout(resolve, 1000));
+

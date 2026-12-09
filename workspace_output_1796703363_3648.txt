@@ -1,0 +1,10 @@
+319:        const tradingData = this.getTradingData();
+345:        const tradingData = this.getTradingData();
+381:        const tradingData = this.getTradingData();
+393:        const tradingData = this.getTradingData();
+400:    getMetaTraderStatus() {
+401:        const tradingData = this.getTradingData();
+534:        const tradingData = this.getTradingData();
+601:        const tradingData = this.getTradingData();
+639:    getMarketData: () => db.getTradingData().marketData,
+643:    getMetaTraderStatus: () => db.getMetaTraderStatus(),

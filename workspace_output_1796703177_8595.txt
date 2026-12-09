@@ -1,0 +1,12 @@
+  [21] a "Terms of service" -> #
+  [22] a "Global Pilgrim Group" -> #about
+  [23] a "Adegan Global Enterprise" -> #about
+  [24] a "Licensing" -> #
+  [25] a "Privacy" -> #
+
+Accessibility tree:
+Page text: Global Pilgrim TRADER Home Markets Platform About Contact Sign in Open account MULTI-ASSET EXECUTION Trade the world's markets with institutional clarity. One terminal for foreign exchange, metals, indices and digital assets. Transparent pricing, disciplined risk controls and a portfolio view that tells you the truth about your exposure. Open an account Explore the terminal 60+ INSTRUMENTS 0.0 PIPS SPREAD FROM 24/5 MARKET ACCESS XAU XAU/USD GOLD SPOT 2,384.60 +0.84% BID 2,384.42 ASK 2,384.78 SPREAD 0.36 EUR/USD 1.0864 +0.21% GBP/USD 1.2712 −0.14% USD/JPY 157.42 +0.38% XAU/USD 2,384.42 +0.84% XAG/USD 29.14 −0.42% US30 39,842 +0.16% NAS100 18,244 +0.52% BTC/USD 67,412 −1.08% ETH/USD 3,512 +0.67% WTI 78.42 −0.31% EUR/USD 1.0864 +0.21% GBP/USD 1.2712 −0.14% USD/JPY 157.42 +0.38% XAU/USD 2,384.42 +0.84% XAG/USD 29.14 −0.42% US30 39,842 +0.16% NAS100 18,244 +0.52% BTC/USD 67,412 −1.08% ETH/USD 3,512 +0.67% WTI 78.42 −0.31% BUILT FOR SERIOUS TRADERS MetaTrader 4 MetaTrader 5 FIX 4.4 REST API WebSocket THE PLATFORM Everything you need to trade with discipline. No gimmicks, no inflated promises. A terminal that shows you the market as it is, with the tools to act on it and the records to review afterwards. Live market data Streaming bid and ask across FX majors, metals, indices and crypto, with configurable depth and timeframes. Risk-first execution Position sizing, stop-loss and take-profit are part of the ticket, not an afterthought. Every fill is recorded. Portfolio analytics Exposure by instrument and direction, realised and unrealised P&L, and a full ledger you can export. Terminal connectivity Bridge to MetaTrader 4 and 5, or integrate directly over FIX and REST for automated strategies. Account security Session control, device visibility and an auditable activity trail on every account action. Works everywhere A responsive terminal that behaves the same on a trading desk, a laptop and a phone. MARKETS Sixty instruments. One order ticket. Indicative pricing shown below
+
+Screenshot: /workspace/.screenshots/step_052.png
+Use see-image to view: /workspace/.screenshots/step_052.png
+=== END ===
